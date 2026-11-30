@@ -262,7 +262,7 @@ const webSlides: Slide[] = [
     alt: "Schools list and search",
     title: "Track & Evaluate Target Schools",
     description:
-      "Search, filter, and manage your school list with fit scores, division filters, and status tracking.",
+      "Search, filter, and manage your school list by division and recruiting status.",
   },
   {
     name: "dashboard-timeline",
