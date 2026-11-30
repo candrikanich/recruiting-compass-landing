@@ -1,13 +1,11 @@
 <template>
   <div class="min-h-screen">
     <HeroSection />
-    <StatsSection />
+    <ProblemSection />
     <FeaturesSection />
     <HowItWorksSection />
     <PlayerParentSection />
     <AppShowcaseSection />
-    <SportsGridSection />
-    <FeatureHighlightsSection />
     <FaqSection />
     <CtaSection />
     <FooterSection />
@@ -16,13 +14,11 @@
 
 <script setup lang="ts">
 import HeroSection from "~/components/sections/HeroSection.vue";
-import StatsSection from "~/components/sections/StatsSection.vue";
+import ProblemSection from "~/components/sections/ProblemSection.vue";
 import FeaturesSection from "~/components/sections/FeaturesSection.vue";
 import HowItWorksSection from "~/components/sections/HowItWorksSection.vue";
 import PlayerParentSection from "~/components/sections/PlayerParentSection.vue";
 import AppShowcaseSection from "~/components/sections/AppShowcaseSection.vue";
-import SportsGridSection from "~/components/sections/SportsGridSection.vue";
-import FeatureHighlightsSection from "~/components/sections/FeatureHighlightsSection.vue";
 import FaqSection from "~/components/sections/FaqSection.vue";
 import CtaSection from "~/components/sections/CtaSection.vue";
 import FooterSection from "~/components/sections/FooterSection.vue";
