@@ -7,41 +7,29 @@
       <div class="hero-blob hero-blob-2" />
       <div class="hero-blob hero-blob-3" />
     </div>
+
     <div
       class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center"
     >
-      <div class="fade-in mb-8 flex justify-center">
-        <BrandHorizontal
-          light
-          class="h-auto w-64 sm:w-80 lg:w-[26rem] max-w-full"
-        />
-      </div>
       <h1
-        class="hero-headline text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight fade-in delay-1 text-balance"
+        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight text-balance"
       >
-        Navigate Your Path to
+        College recruiting, organized
         <span
           class="block bg-gradient-to-r from-green-400 via-emerald-400 to-teal-400 bg-clip-text text-transparent"
         >
-          {{ displayedSport
-          }}<span
-            v-if="showCursor"
-            class="typewriter-cursor"
-            style="color: #86efac"
-            >|</span
-          >
-          Success
+          for athletes and their families
         </span>
       </h1>
       <p
-        class="text-lg sm:text-2xl text-green-100 mb-12 max-w-3xl mx-auto fade-in delay-2"
+        class="hero-subhead text-lg sm:text-2xl text-green-100 mb-12 max-w-3xl mx-auto text-balance"
       >
-        Every school, coach, conversation, and NCAA deadline in one place
-        &mdash; shared between parents and athletes. For 19 sports. No
-        recruiting service required.
+        Every school, coach, and NCAA deadline in one place, so you always know
+        where you stand and what to do next. For 19 sports. No recruiting
+        service required.
       </p>
       <div
-        class="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3"
+        class="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-1"
       >
         <a
           :href="signupHref"
@@ -52,14 +40,12 @@
         </a>
         <AppStoreBadge campaign="landing-hero" />
       </div>
-      <p class="mt-6 text-green-100 fade-in delay-4">
+      <p class="mt-6 text-green-100 fade-in delay-2">
         Founding Families get full access
         <strong class="text-white">free for life</strong>. No card required.
       </p>
 
-      <WaitlistForm class="fade-in delay-4" />
-
-      <p class="mt-16 text-green-200 text-sm fade-in delay-5">
+      <p class="mt-16 text-green-200 text-sm fade-in delay-3">
         {{
           iosLive
             ? "Available now on Web, iPhone & iPad"
@@ -71,70 +57,12 @@
 </template>
 
 <script setup lang="ts">
-import BrandHorizontal from "~/components/icons/BrandHorizontal.vue";
-import WaitlistForm from "~/components/WaitlistForm.vue";
 import AppStoreBadge from "~/components/AppStoreBadge.vue";
 import { ArrowRightIcon } from "~/components/landing-icons";
 import { iosLive } from "~/data/site";
 import { useSignupUrl } from "~/composables/useSignupUrl";
 
 const signupHref = useSignupUrl("landing-hero");
-
-const BASE_SPORTS = [
-  "Baseball",
-  "Basketball",
-  "Football",
-  "Softball",
-  "Soccer",
-  "Tennis",
-  "Lacrosse",
-];
-const SPORTS = computed(() => {
-  const shuffled = [...BASE_SPORTS].sort(() => Math.random() - 0.5);
-  return [...shuffled, "College Athletic"];
-});
-
-// Seed with the typewriter's final word so prerendered HTML, crawlers and link
-// previews read a sport-neutral H1; the typewriter (client-only) takes over after.
-const displayedSport = ref("College Athletic ");
-// Cursor hidden during SSR so prerendered H1 reads cleanly; enabled on mount.
-const showCursor = ref(false);
-
-onMounted(() => {
-  showCursor.value = true;
-  let sportIdx = 0;
-  let charIdx = 0;
-  let deleting = false;
-
-  const tick = () => {
-    const word = SPORTS.value[sportIdx]!;
-    if (deleting) {
-      charIdx--;
-      displayedSport.value = word.slice(0, charIdx);
-      if (charIdx === 0) {
-        deleting = false;
-        sportIdx++;
-      }
-      setTimeout(tick, 45);
-      return;
-    }
-    charIdx++;
-    displayedSport.value = word.slice(0, charIdx);
-    if (charIdx < word.length) {
-      setTimeout(tick, 85);
-      return;
-    }
-    if (sportIdx === SPORTS.value.length - 1) {
-      showCursor.value = false;
-      return;
-    }
-    setTimeout(() => {
-      deleting = true;
-      setTimeout(tick, 85);
-    }, 1000);
-  };
-  setTimeout(tick, 600);
-});
 </script>
 
 <style scoped>
@@ -143,24 +71,28 @@ onMounted(() => {
   width: 20rem;
   height: 20rem;
 }
+
 .hero-blob-1 {
   @apply bg-green-500;
   top: -10rem;
   left: -10rem;
   animation: blob1 20s ease-in-out infinite;
 }
+
 .hero-blob-2 {
   @apply bg-emerald-500;
   top: 10rem;
   right: -10rem;
   animation: blob2 25s ease-in-out infinite;
 }
+
 .hero-blob-3 {
   @apply bg-teal-500;
   bottom: -10rem;
   left: 33%;
   animation: blob3 15s ease-in-out infinite;
 }
+
 @keyframes blob1 {
   0%,
   100% {
@@ -173,6 +105,7 @@ onMounted(() => {
     transform: translate(0, 0);
   }
 }
+
 @keyframes blob2 {
   0%,
   100% {
@@ -185,6 +118,7 @@ onMounted(() => {
     transform: translate(0, 0);
   }
 }
+
 @keyframes blob3 {
   0%,
   100% {
@@ -197,25 +131,24 @@ onMounted(() => {
     transform: translate(0, 0);
   }
 }
+
 .fade-in {
   opacity: 0;
   animation: fadeInUp 0.8s ease forwards;
 }
+
 .fade-in.delay-1 {
   animation-delay: 0.2s;
 }
+
 .fade-in.delay-2 {
   animation-delay: 0.4s;
 }
+
 .fade-in.delay-3 {
   animation-delay: 0.6s;
 }
-.fade-in.delay-4 {
-  animation-delay: 1s;
-}
-.fade-in.delay-5 {
-  animation-delay: 1.4s;
-}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -226,16 +159,12 @@ onMounted(() => {
     transform: translateY(0);
   }
 }
-.typewriter-cursor {
-  animation: blink 0.7s step-end infinite;
-}
-@keyframes blink {
-  0%,
-  100% {
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-blob,
+  .fade-in {
+    animation: none;
     opacity: 1;
-  }
-  50% {
-    opacity: 0;
   }
 }
 </style>
