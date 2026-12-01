@@ -76,7 +76,7 @@ npm run preview          # Preview production build locally
 - **`assets/css/main.css`** — Tailwind entry point; design tokens (custom grays, fonts, border radius) live in its `@theme` block. There is no `tailwind.config.*`.
 - **`package.json`** — Dependencies and npm scripts
 - **`.env.example`** — Template for environment variables (Typeform Form ID, domain URLs, analytics)
-- **`.github/workflows/`** — GitHub Actions: CI (test/lint/type-check), staging auto-deploy on `develop`, manual production deploy
+- **`.github/workflows/`** — GitHub Actions: `ci.yml` checks pull requests; `deploy-prod.yml` deploys every push to `main` to production
 
 ### Data Flow & External Integrations
 
@@ -87,9 +87,8 @@ npm run preview          # Preview production build locally
 ### Build & Deployment Pipeline
 
 - **Local:** Nuxt dev server with HMR
-- **CI/CD:** GitHub Actions run type-check, lint, and build on push/PR; see `.github/workflows/`
-- **Staging:** Push to `develop` → test then auto-deploy to Vercel staging
-- **Production:** Manual "Deploy to Production" workflow deploys to Vercel production (with confirmation)
+- **CI:** every pull request to `main` runs the audit, lint, type check, tests and build ("Lint, Type Check & Build" is required to merge)
+- **Production:** every merge to `main` deploys to Vercel production automatically. There is no staging or QA site, so check visual changes locally (or on a phone over Wi-Fi) before merging; see `docs/VERCEL_SETUP.md`
 - **Output:** Static site built and deployed via Vercel
 
 ### Design System & Styling
@@ -138,7 +137,7 @@ npm run preview          # Preview production build locally
 - **Feature branches** — Create branches for changes; never push directly to `main`
 - **Conventional commits** — Use `feat:`, `fix:`, `docs:`, `style:`, `refactor:` prefixes in imperative mood
 - **Pre-commit validation** — Run `npm run lint:fix && npm run format && npm run type-check` before committing
-- **Deployment** — Staging: push to `develop`. Production: run "Deploy to Production" workflow in GitHub Actions (see `docs/VERCEL_SETUP.md`).
+- **Deployment** — Merging to `main` deploys to production straight away; there is no staging site (see `docs/VERCEL_SETUP.md`).
 
 ---
 

@@ -80,7 +80,7 @@ The site is configured for:
 
 ## Deployment
 
-This site is deployed to **Vercel** via GitHub Actions. Push to `develop` for staging; use the "Deploy to Production" workflow for production. See `docs/VERCEL_SETUP.md` for setup.
+This site is deployed to **Vercel** via GitHub Actions. Every merge to `main` deploys to production; there is no staging site. See `docs/VERCEL_SETUP.md`.
 
 ### Environment Variables Required
 
