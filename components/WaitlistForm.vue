@@ -2,7 +2,7 @@
   <div class="w-full max-w-md mx-auto mt-6">
     <div
       v-if="state === 'success'"
-      class="bg-white/10 backdrop-blur-sm border border-green-400/50 rounded-2xl px-6 py-4 text-center"
+      class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4 text-center"
     >
       <p class="text-white font-medium">
         ✅ You're in! Watch your inbox for this month's recruiting dates.
@@ -11,7 +11,7 @@
 
     <div
       v-else
-      class="bg-white/10 backdrop-blur-sm border border-green-400/50 rounded-2xl px-6 py-4"
+      class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4"
     >
       <p class="text-green-200 text-sm text-center mb-3 font-medium">
         📅 Get the month's key recruiting dates by email — no spam
@@ -27,7 +27,7 @@
           tabindex="-1"
           autocomplete="off"
           aria-hidden="true"
-          class="absolute -left-[9999px] h-px w-px opacity-0"
+          class="absolute left-[-9999px] h-px w-px opacity-0"
         />
         <input
           v-model="email"
@@ -35,7 +35,7 @@
           aria-label="Email address"
           placeholder="your@email.com"
           :disabled="state === 'loading'"
-          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-white/40 text-sm focus:outline-none focus:border-green-400/70 disabled:opacity-50"
+          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-white/40 text-sm focus:outline-hidden focus:border-green-400/70 disabled:opacity-50"
           @keydown.enter="submit"
         />
         <button

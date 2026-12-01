@@ -82,11 +82,10 @@ export default defineNuxtConfig({
   // CSS configuration
   css: ["~/assets/css/main.css"],
 
-  // PostCSS configuration
+  // Tailwind 4, set up the same way as the web app
   postcss: {
     plugins: {
-      tailwindcss: {},
-      autoprefixer: {},
+      "@tailwindcss/postcss": {},
     },
   },
 

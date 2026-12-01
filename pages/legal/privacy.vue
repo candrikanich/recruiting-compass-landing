@@ -8,7 +8,7 @@
         ← Back
       </NuxtLink>
       <div
-        class="bg-white rounded-lg shadow-sm p-8 prose prose-slate max-w-none"
+        class="bg-white rounded-lg shadow-xs p-8 prose prose-slate max-w-none"
       >
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
@@ -446,7 +446,7 @@
             If you have questions about this Privacy Policy or our privacy
             practices, please contact us at:
           </p>
-          <div class="bg-slate-50 p-4 rounded mt-4">
+          <div class="bg-slate-50 p-4 rounded-sm mt-4">
             <p>
               <strong>The Recruiting Compass LLC</strong><br />
               34125 Center Ridge Rd #1012<br />

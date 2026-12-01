@@ -1,6 +1,6 @@
 <template>
   <div
-    class="min-h-[100svh] bg-gradient-to-br from-green-950 via-green-900 to-emerald-900 text-white"
+    class="min-h-svh bg-linear-to-br from-green-950 via-green-900 to-emerald-900 text-white"
   >
     <main class="max-w-md mx-auto px-4 py-10 flex flex-col items-center">
       <NuxtLink
@@ -28,7 +28,7 @@
             :class="[
               'flex items-center gap-3 w-full rounded-2xl px-5 py-4 min-h-[60px] font-semibold transition-colors',
               link.id === primaryId
-                ? 'bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 shadow-lg'
+                ? 'bg-linear-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 shadow-lg'
                 : 'bg-white/10 hover:bg-white/20 border border-white/20',
             ]"
           >

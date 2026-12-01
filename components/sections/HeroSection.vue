@@ -1,6 +1,6 @@
 <template>
   <section
-    class="relative min-h-[100svh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-green-950 via-green-900 to-emerald-900"
+    class="relative min-h-svh flex items-center justify-center overflow-hidden bg-linear-to-br from-green-950 via-green-900 to-emerald-900"
   >
     <div class="absolute inset-0 overflow-hidden">
       <div class="hero-blob hero-blob-1" />
@@ -12,11 +12,11 @@
       class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center"
     >
       <h1
-        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight text-balance"
+        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight sm:leading-none text-balance"
       >
         College recruiting, organized
         <span
-          class="block bg-gradient-to-r from-green-400 via-emerald-400 to-teal-400 bg-clip-text text-transparent"
+          class="block bg-linear-to-r from-green-400 via-emerald-400 to-teal-400 bg-clip-text text-transparent"
         >
           for athletes and their families
         </span>
@@ -33,7 +33,7 @@
       >
         <a
           :href="signupHref"
-          class="inline-flex items-center justify-center bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white px-6 sm:px-8 py-4 sm:py-6 text-base sm:text-lg font-semibold rounded-full shadow-2xl hover:shadow-green-500/50 transition-all duration-300"
+          class="inline-flex items-center justify-center bg-linear-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white px-6 sm:px-8 py-4 sm:py-6 text-base sm:text-lg font-semibold rounded-full shadow-2xl hover:shadow-green-500/50 transition-all duration-300"
         >
           Start Free on the Web
           <ArrowRightIcon class="ml-2 w-5 h-5" />
@@ -66,6 +66,8 @@ const signupHref = useSignupUrl("landing-hero");
 </script>
 
 <style scoped>
+@reference "../../assets/css/main.css";
+
 .hero-blob {
   @apply absolute rounded-full mix-blend-multiply filter blur-xl opacity-20;
   width: 20rem;
