@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { appStoreUrl, webSignupUrl, APP_STORE_ID, SOCIAL } from "../data/site";
@@ -110,23 +110,66 @@ describe("launch copy", () => {
     expect(config).not.toContain("the.recruiting.com");
   });
 
-  it("sports grid lists the canonical 19 sports", () => {
-    const grid = read("components/sections/SportsGridSection.vue");
+  it("features list the canonical 19 sports", () => {
+    const features = read("components/sections/FeaturesSection.vue");
+    const faqSports = read("data/faqs.ts").toLowerCase();
     for (const sport of [
       "Wrestling",
       "Rowing",
       "Water Polo",
       "Cross Country",
+      "Beach Volleyball",
+      "Golf",
     ]) {
-      expect(grid).toContain(sport);
+      expect(features).toContain(`"${sport}"`);
+      expect(faqSports).toContain(sport.toLowerCase());
     }
-    expect(grid).not.toContain("(M)");
+    expect(features).not.toContain("(M)");
+  });
+});
+
+describe("landing page structure", () => {
+  const sectionOrder = () =>
+    [...read("pages/index.vue").matchAll(/<([A-Z]\w+Section) \/>/g)].map(
+      (m) => m[1],
+    );
+
+  it("leads with the problem, then the product, and ends on the signup CTA", () => {
+    expect(sectionOrder()).toEqual([
+      "HeroSection",
+      "ProblemSection",
+      "FeaturesSection",
+      "HowItWorksSection",
+      "PlayerParentSection",
+      "AppShowcaseSection",
+      "FaqSection",
+      "CtaSection",
+      "FooterSection",
+    ]);
   });
 
-  it("stats render real numbers without JavaScript", () => {
-    expect(read("components/sections/StatsSection.vue")).not.toContain(
-      "current: 0",
-    );
+  it("folds stats, extra highlights and the sports grid into features", () => {
+    for (const removed of [
+      "StatsSection",
+      "FeatureHighlightsSection",
+      "SportsGridSection",
+    ]) {
+      expect(
+        existsSync(join(dir, "..", `components/sections/${removed}.vue`)),
+        removed,
+      ).toBe(false);
+    }
+  });
+
+  // The FAQ explains we deliberately don't score athletic or opportunity fit;
+  // section copy must not promise one.
+  it("no section claims a fit score", () => {
+    const sectionsDir = join(dir, "..", "components/sections");
+    for (const file of readdirSync(sectionsDir)) {
+      expect(read(`components/sections/${file}`), file).not.toMatch(
+        /fit scores?/i,
+      );
+    }
   });
 });
 
