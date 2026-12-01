@@ -48,6 +48,11 @@ jobs:
         run: |
           vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
           vercel build --prod --token="$VERCEL_TOKEN"
+          built_id=$(jq -r '.deploymentId // empty' .vercel/output/config.json)
+          if [ "$built_id" != "$VERCEL_DEPLOYMENT_ID" ]; then
+            echo "::error::.vercel/output/config.json deploymentId is '${built_id}', expected '${VERCEL_DEPLOYMENT_ID}'; Skew Protection would be off"
+            exit 1
+          fi
           vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
@@ -57,9 +62,25 @@ jobs:
           # runner doesn't do; without this it builds node-server into .output/
           # and `vercel build` fails looking for the project's "dist" directory.
           NITRO_PRESET: vercel
+          # Custom deployment ID for Skew Protection (see nuxt.config.ts):
+          # unique per project, ≤32 chars, no "dpl_" prefix.
+          VERCEL_DEPLOYMENT_ID: gh-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Verify deployed assets
         run: node scripts/check-deployed-assets.mjs https://www.therecruitingcompass.com
+
+      # Warn rather than fail: the deploy is live and healthy at this point,
+      # and a missing cookie only means the next deploy's cutover is unguarded.
+      - name: Verify Skew Protection cookie
+        run: |
+          if curl -sS -o /dev/null -D - -H "Sec-Fetch-Dest: document" https://www.therecruitingcompass.com/ \
+            | grep -qi "^set-cookie: __vdpl=${VERCEL_DEPLOYMENT_ID};"; then
+            echo "✓ __vdpl=${VERCEL_DEPLOYMENT_ID} set on page loads"
+          else
+            echo "::warning::Page loads don't set __vdpl=${VERCEL_DEPLOYMENT_ID}; Skew Protection is not active for this deploy"
+          fi
+        env:
+          VERCEL_DEPLOYMENT_ID: gh-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Slack Notification - Success
         if: success()

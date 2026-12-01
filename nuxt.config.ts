@@ -71,6 +71,20 @@ export default defineNuxtConfig({
       crawlLinks: true,
       routes: ["/", "/links", "/legal/privacy", "/legal/terms"],
     },
+    // Vercel Skew Protection. Right after a prod deploy the CDN can still hand
+    // out the previous deploy's HTML, whose hashed /_nuxt/ assets the new
+    // deploy doesn't have, so the page renders unstyled (the #139 deploy).
+    // With a deployment ID, Nitro sets a __vdpl cookie on page loads and
+    // Vercel serves that page's assets from the deploy that rendered it.
+    // CI builds with `vercel build` before the deployment exists, so Vercel's
+    // own VERCEL_DEPLOYMENT_ID isn't set: the deploy workflow supplies one and
+    // it is pinned in .vercel/output/config.json for Vercel to adopt.
+    vercel: process.env.VERCEL_DEPLOYMENT_ID
+      ? {
+          skewProtection: true,
+          config: { deploymentId: process.env.VERCEL_DEPLOYMENT_ID },
+        }
+      : {},
   },
 
   // /links is a link-in-bio hub: keep it out of search and the sitemap so it
