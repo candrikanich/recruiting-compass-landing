@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> March 1, 2026
+          <strong>Last Updated:</strong> December 1, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -306,16 +306,19 @@
         </section>
 
         <section class="mb-8">
-          <h2>16. Fit Score Disclaimer</h2>
+          <h2>16. Fit Signals Disclaimer</h2>
           <p>
-            The Recruiting Compass calculates a "Fit Score" as an algorithmic
-            estimate to help athletes gauge potential compatibility with
-            schools. Fit Scores are based on user-entered data and publicly
-            available school information.
+            The Recruiting Compass shows fit signals to help athletes gauge
+            potential compatibility with schools: a personal fit rating based on
+            location, campus size, and cost preferences, and an academic
+            comparison of the athlete's SAT or ACT scores with a school's
+            published ranges. Fit signals are based on user-entered data and
+            publicly available school information. They do not assess athletic
+            ability or roster opportunity.
           </p>
           <p>
             <strong
-              >Fit Scores are not an official assessment, guarantee of
+              >Fit signals are not an official assessment, guarantee of
               admission, scholarship offer, or endorsement by any institution or
               athletic program.</strong
             >

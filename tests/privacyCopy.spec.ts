@@ -63,3 +63,10 @@ describe("privacy policy contact block", () => {
 function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
+
+// The app shows fit signals, not a numeric "Fit Score" (see termsCopy.spec.ts).
+describe("privacy policy fit wording", () => {
+  it("does not mention a Fit Score", () => {
+    expect(policyText).not.toMatch(/fit scores?/i);
+  });
+});
