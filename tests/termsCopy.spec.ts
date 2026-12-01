@@ -27,3 +27,19 @@ describe("terms of service contact block", () => {
     expect(source).not.toContain("Olmsted Township");
   });
 });
+
+// The app no longer calculates a numeric "Fit Score". It shows a personal-fit
+// pill (location, campus size, cost) and SAT/ACT academic signals, which still
+// need the not-a-guarantee disclaimer.
+describe("terms of service fit disclaimer", () => {
+  it("describes fit signals, not a Fit Score", () => {
+    expect(termsText).not.toMatch(/fit scores?/i);
+    expect(termsText).toContain("16. Fit Signals Disclaimer");
+  });
+
+  it("says fit signals are not a guarantee of admission", () => {
+    expect(termsText).toContain(
+      "Fit signals are not an official assessment, guarantee of admission, scholarship offer, or endorsement by any institution or athletic program.",
+    );
+  });
+});

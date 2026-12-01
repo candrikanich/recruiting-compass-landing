@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> November 12, 2026
+          <strong>Last Updated:</strong> December 1, 2026
         </p>
 
         <section class="mb-8">
@@ -79,11 +79,11 @@
             of birth, academic records (GPA, standardized test scores), and
             graduation year — may be considered sensitive under certain state
             privacy laws. We use this information solely to operate the Service
-            (for example, to enforce age eligibility and calculate Fit Scores)
-            and we never sell it or use it for targeted advertising. We are not
-            a school or educational agency, and the academic information you
-            enter is not a FERPA "education record"; it is data you voluntarily
-            provide and control.
+            (for example, to enforce age eligibility and show academic fit
+            signals) and we never sell it or use it for targeted advertising. We
+            are not a school or educational agency, and the academic information
+            you enter is not a FERPA "education record"; it is data you
+            voluntarily provide and control.
           </p>
 
           <h3>Data We Do Not Collect</h3>
@@ -127,9 +127,10 @@
             <li>To create and maintain your account</li>
             <li>To provide, maintain, and improve the Service</li>
             <li>
-              To calculate your Fit Score — an algorithmic estimate of school
-              compatibility based on your profile data and publicly available
-              school information
+              To show fit signals — how a school matches your location, campus
+              size, and cost preferences, and how your SAT or ACT scores compare
+              with its published ranges — based on your profile data and
+              publicly available school information
             </li>
             <li>
               To send transactional emails (account confirmations, family
