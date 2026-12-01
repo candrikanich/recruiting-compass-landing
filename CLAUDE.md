@@ -66,14 +66,14 @@ npm run preview          # Preview production build locally
 
 - **Nuxt 3.12.0** — Meta-framework for SSG and server-side rendering
 - **Vue 3.5.25** — Reactive component framework with `<script setup>` syntax
-- **Tailwind CSS 3.4.17** — Utility-first CSS with custom color scheme
+- **Tailwind CSS 4** — Utility-first CSS through `@tailwindcss/postcss`; the theme is a CSS `@theme` block (same setup as the web app)
 - **TypeScript 5.9.3** — Static type checking
 - **Nitro** — Nuxt's server engine (handles SSG prerendering)
 
 ### Configuration Files
 
 - **`nuxt.config.ts`** — Main configuration (SSG prerendering, CSS pipeline, app head metadata, runtime env vars)
-- **`tailwind.config.cjs`** — Design tokens: custom grays, fonts, spacing and border radius
+- **`assets/css/main.css`** — Tailwind entry point; design tokens (custom grays, fonts, border radius) live in its `@theme` block. There is no `tailwind.config.*`.
 - **`package.json`** — Dependencies and npm scripts
 - **`.env.example`** — Template for environment variables (Typeform Form ID, domain URLs, analytics)
 - **`.github/workflows/`** — GitHub Actions: CI (test/lint/type-check), staging auto-deploy on `develop`, manual production deploy
@@ -146,5 +146,5 @@ npm run preview          # Preview production build locally
 
 - **Type errors** — Run `npm run type-check` and address all errors before commit
 - **Build failures** — Check `.env` file has correct Typeform Form ID and domain URLs
-- **Style issues** — Check `tailwind.config.cjs` for missing utilities; ensure Tailwind scans all component files
+- **Style issues** — Check the `@theme` block in `assets/css/main.css`; Tailwind 4 finds class names automatically (add `@source` for files it misses)
 - **Deployment issues** — Check `docs/VERCEL_SETUP.md` and GitHub Actions secrets (VERCEL*TOKEN, VERCEL_PROJECT_ID*\*); verify Node 20 in workflow

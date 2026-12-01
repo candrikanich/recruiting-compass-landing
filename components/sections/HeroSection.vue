@@ -12,7 +12,7 @@
       class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center"
     >
       <h1
-        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight text-balance"
+        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight sm:leading-none text-balance"
       >
         College recruiting, organized
         <span
@@ -66,6 +66,8 @@ const signupHref = useSignupUrl("landing-hero");
 </script>
 
 <style scoped>
+@reference "../../assets/css/main.css";
+
 .hero-blob {
   @apply absolute rounded-full mix-blend-multiply filter blur-xl opacity-20;
   width: 20rem;

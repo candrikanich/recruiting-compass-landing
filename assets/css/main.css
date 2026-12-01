@@ -1,4 +1,12 @@
-@import 'tailwindcss';
+@import "tailwindcss" source(none);
+
+/* Same paths the v3 config scanned. Without source(none), v4 scans the whole
+   repo, including the separate design/ app, and the CSS nearly quadruples. */
+@source "../../components";
+@source "../../layouts";
+@source "../../pages";
+@source "../../plugins";
+@source "../../app.vue";
 
 @theme {
   --color-gray-50: #f9fafb;
@@ -19,14 +27,10 @@
   --radius-2xl: 1.5rem;
 }
 
-/*
-  The default border color has changed to `currentcolor` in Tailwind CSS v4,
-  so we've added these compatibility styles to make sure everything still
-  looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
-*/
+/* Tailwind 4 changed two defaults this site relies on: a bare `border` is now
+   `currentcolor` (was gray-200), and buttons show the arrow cursor (was the
+   pointer). These rules keep the v3 look; delete one only after giving every
+   element that depends on it an explicit class. */
 @layer base {
   *,
   ::after,
@@ -34,6 +38,11 @@
   ::backdrop,
   ::file-selector-button {
     border-color: var(--color-gray-200, currentcolor);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
   }
 }
 
