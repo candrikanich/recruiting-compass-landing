@@ -15,7 +15,7 @@
         <div
           v-for="feature in features"
           :key="feature.title"
-          class="bg-gradient-to-br from-gray-50 to-green-50 p-5 sm:p-6 rounded-2xl border border-gray-200 hover:border-green-300 hover:shadow-lg transition-all duration-300"
+          class="bg-linear-to-br from-gray-50 to-green-50 p-5 sm:p-6 rounded-2xl border border-gray-200 hover:border-green-300 hover:shadow-lg transition-all duration-300"
         >
           <div class="flex items-center gap-4 mb-2 sm:block">
             <div

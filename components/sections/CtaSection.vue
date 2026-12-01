@@ -40,7 +40,7 @@
         />
       </picture>
       <div
-        class="absolute inset-0 bg-gradient-to-r from-green-900/95 to-emerald-900/95"
+        class="absolute inset-0 bg-linear-to-r from-green-900/95 to-emerald-900/95"
       />
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -54,7 +54,7 @@
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
           <div
-            class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20"
+            class="bg-white/10 backdrop-blur-xs rounded-xl p-6 border border-white/20"
           >
             <GiftIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">Free for Life</h3>
@@ -64,7 +64,7 @@
             </p>
           </div>
           <div
-            class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20"
+            class="bg-white/10 backdrop-blur-xs rounded-xl p-6 border border-white/20"
           >
             <UsersIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">
@@ -77,7 +77,7 @@
             </p>
           </div>
           <div
-            class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20"
+            class="bg-white/10 backdrop-blur-xs rounded-xl p-6 border border-white/20"
           >
             <ClockIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">No Sales Calls</h3>

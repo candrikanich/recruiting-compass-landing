@@ -1,7 +1,7 @@
 <template>
   <section
     id="how-it-works"
-    class="py-14 sm:py-32 bg-gradient-to-br from-green-50 to-emerald-50"
+    class="py-14 sm:py-32 bg-linear-to-br from-green-50 to-emerald-50"
   >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
@@ -14,7 +14,7 @@
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative">
         <div
-          class="hidden md:block absolute top-24 h-0.5 bg-gradient-to-r from-green-300 via-emerald-400 to-teal-300"
+          class="hidden md:block absolute top-24 h-0.5 bg-linear-to-r from-green-300 via-emerald-400 to-teal-300"
           style="width: calc(100% - 200px); left: 100px"
         />
         <div
@@ -27,7 +27,7 @@
               {{ step.step }}
             </div>
             <div
-              class="relative bg-gradient-to-br from-green-600 to-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
+              class="relative bg-linear-to-br from-green-600 to-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
             >
               <component :is="step.icon" class="w-10 h-10 text-white" />
             </div>
