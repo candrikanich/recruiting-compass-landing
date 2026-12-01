@@ -59,7 +59,7 @@ npm run preview          # Preview production build locally
 - **`/pages/`** — File-based routing (currently only `index.vue` homepage)
 - **`/layouts/`** — `default.vue` wraps all pages with header, navigation, and footer
 - **`/components/`** — Reusable Vue components; `/icons/` contains SVG icon components
-- **`/assets/css/`** — Tailwind CSS with custom component classes (`.btn-primary`, `.btn-secondary`, `.btn-outline`)
+- **`/assets/css/`** — `main.css`: the Tailwind entry point, the theme, and a few base styles
 - **`/public/`** — Static assets (favicon, robots.txt, etc.)
 
 ### Technology Stack
@@ -73,7 +73,7 @@ npm run preview          # Preview production build locally
 ### Configuration Files
 
 - **`nuxt.config.ts`** — Main configuration (SSG prerendering, CSS pipeline, app head metadata, runtime env vars)
-- **`tailwind.config.cjs`** — Design tokens: primary blue theme, baseball orange accents, custom spacing/border-radius
+- **`tailwind.config.cjs`** — Design tokens: custom grays, fonts, spacing and border radius
 - **`package.json`** — Dependencies and npm scripts
 - **`.env.example`** — Template for environment variables (Typeform Form ID, domain URLs, analytics)
 - **`.github/workflows/`** — GitHub Actions: CI (test/lint/type-check), staging auto-deploy on `develop`, manual production deploy
@@ -94,8 +94,7 @@ npm run preview          # Preview production build locally
 
 ### Design System & Styling
 
-- **Colors:** Tailwind customization in `tailwind.config.cjs` defines primary blue, baseball orange, and custom grays
-- **Components:** Reusable button styles (`.btn-primary`, `.btn-secondary`, `.btn-outline`) in `assets/css/main.css`
+- **Colors:** Tailwind's default palette (mostly green/emerald/teal) plus the custom grays defined in the theme
 - **Icons:** SVG icon components in `components/icons/` (e.g., `CompassIcon.vue`)
 - **Responsive:** Mobile-first approach with Tailwind breakpoints
 
