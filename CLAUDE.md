@@ -146,5 +146,5 @@ npm run preview          # Preview production build locally
 
 - **Type errors** — Run `npm run type-check` and address all errors before commit
 - **Build failures** — Check `.env` file has correct Typeform Form ID and domain URLs
-- **Style issues** — Check the `@theme` block in `assets/css/main.css`; Tailwind 4 finds class names automatically (add `@source` for files it misses)
+- **Style issues** — Check the `@theme` block in `assets/css/main.css`; Tailwind only scans the `@source` folders listed in main.css, so add one for any new folder that holds classes, or those classes are silently left out
 - **Deployment issues** — Check `docs/VERCEL_SETUP.md` and GitHub Actions secrets (VERCEL*TOKEN, VERCEL_PROJECT_ID*\*); verify Node 20 in workflow
