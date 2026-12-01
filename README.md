@@ -43,8 +43,7 @@ landing/
 ├── public/                  # Static assets
 ├── app.vue                  # Root component
 ├── nuxt.config.ts           # Nuxt configuration
-├── package.json             # Dependencies
-└── tailwind.config.cjs      # Tailwind CSS configuration
+├── package.json             # Dependencies (Tailwind theme lives in assets/css/main.css)
 ```
 
 ## Configuration

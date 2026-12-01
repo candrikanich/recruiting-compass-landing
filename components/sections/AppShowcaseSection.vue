@@ -1,6 +1,6 @@
 <template>
   <section
-    class="py-14 sm:py-32 bg-gradient-to-br from-gray-900 via-green-900 to-emerald-900"
+    class="py-14 sm:py-32 bg-linear-to-br from-gray-900 via-green-900 to-emerald-900"
   >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
@@ -14,7 +14,7 @@
         </p>
       </div>
       <div
-        class="w-full max-w-md mx-auto mb-12 bg-white/10 backdrop-blur-sm p-1 rounded-full grid grid-cols-2 gap-0"
+        class="w-full max-w-md mx-auto mb-12 bg-white/10 backdrop-blur-xs p-1 rounded-full grid grid-cols-2 gap-0"
       >
         <button
           type="button"
@@ -120,7 +120,7 @@
             v-for="(slide, i) in webSlides"
             :key="i"
             :class="[
-              'bg-white/10 backdrop-blur-sm rounded-xl p-6 border transition-colors cursor-pointer',
+              'bg-white/10 backdrop-blur-xs rounded-xl p-6 border transition-colors cursor-pointer',
               i === webSlide
                 ? 'border-white/50 bg-white/20'
                 : 'border-white/20 hover:border-white/40',
@@ -141,7 +141,7 @@
               class="absolute top-3 left-1/2 -translate-x-1/2 w-32 h-6 bg-gray-900 rounded-b-2xl z-10"
             />
             <div
-              class="bg-white rounded-[2.5rem] overflow-hidden relative aspect-[9/19.5]"
+              class="bg-white rounded-[2.5rem] overflow-hidden relative aspect-9/19.5"
             >
               <picture>
                 <source
@@ -211,7 +211,7 @@
             v-for="(slide, i) in iosSlides"
             :key="i"
             :class="[
-              'bg-white/10 backdrop-blur-sm rounded-xl p-6 border transition-colors cursor-pointer',
+              'bg-white/10 backdrop-blur-xs rounded-xl p-6 border transition-colors cursor-pointer',
               i === iosSlide
                 ? 'border-white/50 bg-white/20'
                 : 'border-white/20 hover:border-white/40',

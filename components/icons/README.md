@@ -6,7 +6,7 @@ This directory contains reusable SVG icon components for the landing site.
 
 ```vue
 <template>
-  <CompassIcon class="w-6 h-6 text-primary-600" />
+  <CompassIcon class="w-6 h-6 text-green-600" />
 </template>
 
 <script setup>

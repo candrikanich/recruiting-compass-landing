@@ -13,7 +13,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
         <!-- For Players -->
         <div
-          class="bg-gradient-to-br from-gray-50 to-green-50 p-8 rounded-2xl border border-gray-200"
+          class="bg-linear-to-br from-gray-50 to-green-50 p-8 rounded-2xl border border-gray-200"
         >
           <div class="flex items-center gap-3 mb-6">
             <div
@@ -39,7 +39,7 @@
 
         <!-- For Parents -->
         <div
-          class="bg-gradient-to-br from-gray-50 to-green-50 p-8 rounded-2xl border border-gray-200"
+          class="bg-linear-to-br from-gray-50 to-green-50 p-8 rounded-2xl border border-gray-200"
         >
           <div class="flex items-center gap-3 mb-6">
             <div

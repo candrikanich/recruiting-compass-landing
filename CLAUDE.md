@@ -59,21 +59,21 @@ npm run preview          # Preview production build locally
 - **`/pages/`** — File-based routing (currently only `index.vue` homepage)
 - **`/layouts/`** — `default.vue` wraps all pages with header, navigation, and footer
 - **`/components/`** — Reusable Vue components; `/icons/` contains SVG icon components
-- **`/assets/css/`** — Tailwind CSS with custom component classes (`.btn-primary`, `.btn-secondary`, `.btn-outline`)
+- **`/assets/css/`** — `main.css`: the Tailwind entry point, the theme, and a few base styles
 - **`/public/`** — Static assets (favicon, robots.txt, etc.)
 
 ### Technology Stack
 
 - **Nuxt 3.12.0** — Meta-framework for SSG and server-side rendering
 - **Vue 3.5.25** — Reactive component framework with `<script setup>` syntax
-- **Tailwind CSS 3.4.17** — Utility-first CSS with custom color scheme
+- **Tailwind CSS 4** — Utility-first CSS through `@tailwindcss/postcss`; the theme is a CSS `@theme` block (same setup as the web app)
 - **TypeScript 5.9.3** — Static type checking
 - **Nitro** — Nuxt's server engine (handles SSG prerendering)
 
 ### Configuration Files
 
 - **`nuxt.config.ts`** — Main configuration (SSG prerendering, CSS pipeline, app head metadata, runtime env vars)
-- **`tailwind.config.cjs`** — Design tokens: primary blue theme, baseball orange accents, custom spacing/border-radius
+- **`assets/css/main.css`** — Tailwind entry point; design tokens (custom grays, fonts, border radius) live in its `@theme` block. There is no `tailwind.config.*`.
 - **`package.json`** — Dependencies and npm scripts
 - **`.env.example`** — Template for environment variables (Typeform Form ID, domain URLs, analytics)
 - **`.github/workflows/`** — GitHub Actions: CI (test/lint/type-check), staging auto-deploy on `develop`, manual production deploy
@@ -94,8 +94,7 @@ npm run preview          # Preview production build locally
 
 ### Design System & Styling
 
-- **Colors:** Tailwind customization in `tailwind.config.cjs` defines primary blue, baseball orange, and custom grays
-- **Components:** Reusable button styles (`.btn-primary`, `.btn-secondary`, `.btn-outline`) in `assets/css/main.css`
+- **Colors:** Tailwind's default palette (mostly green/emerald/teal) plus the custom grays defined in the theme
 - **Icons:** SVG icon components in `components/icons/` (e.g., `CompassIcon.vue`)
 - **Responsive:** Mobile-first approach with Tailwind breakpoints
 
@@ -147,5 +146,5 @@ npm run preview          # Preview production build locally
 
 - **Type errors** — Run `npm run type-check` and address all errors before commit
 - **Build failures** — Check `.env` file has correct Typeform Form ID and domain URLs
-- **Style issues** — Check `tailwind.config.cjs` for missing utilities; ensure Tailwind scans all component files
+- **Style issues** — Check the `@theme` block in `assets/css/main.css`; Tailwind only scans the `@source` folders listed in main.css, so add one for any new folder that holds classes, or those classes are silently left out
 - **Deployment issues** — Check `docs/VERCEL_SETUP.md` and GitHub Actions secrets (VERCEL*TOKEN, VERCEL_PROJECT_ID*\*); verify Node 20 in workflow

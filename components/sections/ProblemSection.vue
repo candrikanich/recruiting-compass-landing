@@ -10,7 +10,7 @@
         <div
           v-for="problem in problems"
           :key="problem.title"
-          class="bg-white p-6 rounded-2xl border-t-4 border-green-600 shadow-sm"
+          class="bg-white p-6 rounded-2xl border-t-4 border-green-600 shadow-xs"
         >
           <h3 class="text-lg font-semibold text-gray-900 mb-2">
             {{ problem.title }}
