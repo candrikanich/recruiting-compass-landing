@@ -71,9 +71,9 @@
               One Account per Family
             </h3>
             <p class="text-green-100 text-sm">
-              Parents and athletes share one workspace built around one athlete &mdash;
-              a parent with more than one athlete joins each athlete&rsquo;s family
-              and switches between them.
+              Parents and athletes share one workspace built around one athlete
+              &mdash; a parent with more than one athlete joins each
+              athlete&rsquo;s family and switches between them.
             </p>
           </div>
           <div
@@ -103,6 +103,10 @@
           $12.99/month for a player's family, and $49/year or $6.49/month for
           each sibling's family.
         </p>
+
+        <div class="mt-10 pt-4 border-t border-white/10">
+          <WaitlistForm />
+        </div>
       </div>
     </div>
   </section>
@@ -116,6 +120,7 @@ import {
   UsersIcon,
 } from "~/components/landing-icons";
 import AppStoreBadge from "~/components/AppStoreBadge.vue";
+import WaitlistForm from "~/components/WaitlistForm.vue";
 import { useSignupUrl } from "~/composables/useSignupUrl";
 
 const signupHref = useSignupUrl("landing-cta");

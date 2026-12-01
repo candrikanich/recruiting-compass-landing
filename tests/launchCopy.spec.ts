@@ -26,10 +26,41 @@ describe("launch copy", () => {
     }
   });
 
-  it("hero prerenders a sport-neutral headline", () => {
+  it("hero headline says what the product is and who it is for", () => {
     const hero = read("components/sections/HeroSection.vue");
-    expect(hero).not.toContain('ref("Baseball ")');
-    expect(hero).toContain('ref("College Athletic ")');
+    const h1 = hero.match(/<h1[\s\S]*?<\/h1>/)?.[0] ?? "";
+    expect(h1).toContain("College recruiting, organized");
+    expect(h1).toContain("for athletes and their families");
+    expect(hero).not.toContain("Navigate Your Path");
+    expect(hero).not.toContain("typewriter");
+  });
+
+  // The headline and subhead are what visitors read in their first seconds,
+  // so they paint immediately instead of waiting on an entrance animation.
+  it("hero headline and subhead render without a fade-in", () => {
+    const hero = read("components/sections/HeroSection.vue");
+    const h1Tag = hero.match(/<h1[^>]*>/)?.[0] ?? "";
+    const subTag = hero.match(/<p[^>]*hero-subhead[^>]*>/)?.[0] ?? "";
+    expect(h1Tag).not.toBe("");
+    expect(subTag).not.toBe("");
+    expect(h1Tag).not.toContain("fade-in");
+    expect(subTag).not.toContain("fade-in");
+  });
+
+  it("hero offers only signup actions; the email list sits in the closing CTA", () => {
+    expect(read("components/sections/HeroSection.vue")).not.toContain(
+      "WaitlistForm",
+    );
+    expect(read("components/sections/CtaSection.vue")).toContain(
+      "<WaitlistForm",
+    );
+  });
+
+  it("hero does not repeat the brand logo already in the header", () => {
+    expect(read("components/sections/HeroSection.vue")).not.toContain(
+      "BrandHorizontal",
+    );
+    expect(read("layouts/default.vue")).toContain("<BrandHorizontal");
   });
 
   it("timeline PDF lead magnet is hosted at /timeline.pdf", () => {
