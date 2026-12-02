@@ -70,3 +70,44 @@ describe("privacy policy fit wording", () => {
     expect(policyText).not.toMatch(/fit scores?/i);
   });
 });
+
+// Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
+describe("privacy policy copy: payment parties (landing#138)", () => {
+  it("is dated the day the payment-party disclosures were added", () => {
+    expect(policyText).toContain("Last Updated: December 2, 2026");
+  });
+
+  it.each([
+    "no payment processor",
+    "Financial data or payment card information",
+    "These providers process usage and device data on our behalf and are not permitted to use it for their own purposes.",
+    "and Resend remove you from our email list, and the account",
+  ])("no longer says: %s", (old) => {
+    expect(policyText).not.toContain(old);
+  });
+
+  it.each([
+    "Purchase and Subscription Data:",
+    "Payment card or bank details. We never see or store your payment card number. Apple handles billing for purchases made in the iOS app.",
+    "We use RevenueCat to manage subscriptions. It receives your account ID, your purchase history and subscription status, the purchase receipt, a device identifier, and your IP address, device model and operating system version. RevenueCat uses this data on our behalf to validate purchases and prevent fraud, to unlock your subscription, and to give us subscription analytics. It does not use it to track you or for advertising.",
+    "Apple is the billing party for purchases in the iOS app and handles payment under its own privacy policy.",
+    "Only parents and guardians can buy a subscription. Athletes do not create a RevenueCat customer record.",
+    "RevenueCat delete your customer record, and the account is not deleted until they have.",
+    "After your account is deleted we keep a record of subscription events (event type, dates, Apple's transaction ID and refund status), no longer linked to your account, so refunds and renewals stay correct.",
+    "Deleting your account deletes your RevenueCat customer record. It does not cancel an Apple subscription, so cancel it first in your Apple account settings ( how to cancel ).",
+    "Your export includes your subscription details. Your full purchase history and receipts are available from Apple.",
+    "Sentry, PostHog, and Vercel are not permitted to use it for their own purposes. RevenueCat uses purchase data only for the purposes described in Section 5 and does not use it to track you or for advertising.",
+  ])("states: %s", (sentence) => {
+    expect(policyText).toContain(sentence);
+  });
+
+  it("lists RevenueCat with the other third-party providers", () => {
+    expect(policyText).toMatch(
+      /We use the following third-party providers[^.]*RevenueCat/,
+    );
+  });
+
+  it("links to Apple's instructions for cancelling a subscription", () => {
+    expect(source).toContain("https://support.apple.com/en-us/118428");
+  });
+});
