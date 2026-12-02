@@ -74,7 +74,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day the payment-party disclosures were added", () => {
-    expect(policyText).toContain("Last Updated: December 2, 2026");
+    expect(policyText).toContain("Last Updated: December 1, 2026");
   });
 
   it.each([
