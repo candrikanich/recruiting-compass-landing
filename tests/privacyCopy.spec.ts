@@ -108,6 +108,8 @@ describe("privacy policy copy: payment parties (landing#138)", () => {
   });
 
   it("links to Apple's instructions for cancelling a subscription", () => {
-    expect(source).toContain("https://support.apple.com/en-us/118428");
+    expect(source).toMatch(
+      /<a\s+href="https:\/\/support\.apple\.com\/en-us\/118428"/,
+    );
   });
 });
