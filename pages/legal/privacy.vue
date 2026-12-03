@@ -68,6 +68,13 @@
               until the invitation is accepted, declined, or expires
             </li>
             <li>
+              <strong>Purchase and Subscription Data:</strong> If a parent buys
+              a subscription in the iOS app, we and RevenueCat receive your
+              purchase history, subscription status, and purchase receipt,
+              linked to your account. Only parents and guardians can buy a
+              subscription. Athletes do not create a RevenueCat customer record.
+            </li>
+            <li>
               <strong>Preference Data:</strong> Location preferences, school
               type preferences, and other customization settings
             </li>
@@ -90,8 +97,9 @@
           <ul>
             <li>Health, medical, or injury information</li>
             <li>
-              Financial data or payment card information (no payment processor
-              is currently in use)
+              Payment card or bank details. We never see or store your payment
+              card number. Apple handles billing for purchases made in the iOS
+              app.
             </li>
             <li>
               Social Security numbers or government-issued identification
@@ -214,7 +222,15 @@
               in operating our Service (e.g., hosting, email delivery), subject
               to confidentiality obligations. We use Resend to deliver email, to
               receive forwarded emails, and to maintain our marketing email
-              list.
+              list. We use RevenueCat to manage subscriptions. It receives your
+              account ID, your purchase history and subscription status, the
+              purchase receipt, a device identifier, and your IP address, device
+              model and operating system version. RevenueCat uses this data on
+              our behalf to validate purchases and prevent fraud, to unlock your
+              subscription, and to give us subscription analytics. It does not
+              use it to track you or for advertising. Apple is the billing party
+              for purchases in the iOS app and handles payment under its own
+              privacy policy.
             </li>
             <li>
               <strong>Family Unit Members:</strong> If you are part of a family
@@ -276,7 +292,11 @@
             <li>
               <strong>Deleted accounts:</strong> Following an account deletion
               request, your personal data is purged within 30 days. You may
-              cancel a deletion request within that 30-day window.
+              cancel a deletion request within that 30-day window. When the
+              account is deleted, we also have PostHog delete your analytics
+              profile, Resend remove you from our email list, and RevenueCat
+              delete your customer record, and the account is not deleted until
+              they have.
             </li>
             <li>
               <strong>Forwarded emails:</strong> We keep the full original email
@@ -285,6 +305,22 @@
               account like the rest of your data. Our email provider, Resend,
               also keeps a copy of each email it receives for 30 days, and that
               copy cannot be deleted sooner.
+            </li>
+            <li>
+              <strong>Purchase and subscription data:</strong> Kept while your
+              account is active. After your account is deleted we keep a record
+              of subscription events (event type, dates, Apple's transaction ID
+              and refund status), no longer linked to your account, so refunds
+              and renewals stay correct. Deleting your account deletes your
+              RevenueCat customer record. It does not cancel an Apple
+              subscription, so cancel it first in your Apple account settings
+              (<a
+                href="https://support.apple.com/en-us/118428"
+                class="text-blue-600 underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >how to cancel</a
+              >).
             </li>
             <li>
               <strong>Audit logs:</strong> Security- and account-related audit
@@ -362,8 +398,10 @@
 
           <p class="mt-4">
             You can export a portable copy of your data and delete your account
-            directly from your account settings (Data &amp; Privacy). To
-            exercise any other right, please contact us at
+            directly from your account settings (Data &amp; Privacy). Your
+            export includes your subscription details. Your full purchase
+            history and receipts are available from Apple. To exercise any other
+            right, please contact us at
             <a
               href="mailto:privacy@therecruitingcompass.com"
               class="text-blue-600 underline"
@@ -383,10 +421,14 @@
           <p>
             We use the following third-party providers to operate and improve
             the Service: <strong>Sentry</strong> (error monitoring),
-            <strong>PostHog</strong> (product analytics), and
+            <strong>PostHog</strong> (product analytics),
+            <strong>RevenueCat</strong> (subscription management), and
             <strong>Vercel Analytics and Speed Insights</strong> (performance
-            measurement). These providers process usage and device data on our
-            behalf and are not permitted to use it for their own purposes.
+            measurement). These providers process usage, purchase, and device
+            data on our behalf. Sentry, PostHog, and Vercel are not permitted to
+            use it for their own purposes. RevenueCat uses purchase data only
+            for the purposes described in Section 5 and does not use it to track
+            you or for advertising.
           </p>
         </section>
 
