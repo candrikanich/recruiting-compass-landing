@@ -1,4 +1,5 @@
 import { defineOrganization } from "nuxt-schema-org/schema";
+import { securityHeaders } from "./utils/securityHeaders";
 
 // www is the served host; the apex 30x-redirects to it, so canonical/og URLs must use www.
 const siteUrl =
@@ -73,9 +74,10 @@ export default defineNuxtConfig({
     },
   },
 
-  // /links is a link-in-bio hub: keep it out of search and the sitemap so it
-  // never competes with the home page.
   routeRules: {
+    "/**": { headers: securityHeaders },
+    // /links is a link-in-bio hub: keep it out of search and the sitemap so it
+    // never competes with the home page.
     "/links": { robots: false },
   },
 
