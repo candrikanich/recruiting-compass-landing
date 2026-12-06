@@ -112,5 +112,11 @@
     "package": "tar",
     "expires": "2027-01-15",
     "reason": "Same root cause as GHSA-25mm-r35j-6hgm (see that entry): tar 7.x is affected, the only fix is tar 8, and the sole consumer is nuxt-og-image -> nitropack -> @vercel/nft -> @mapbox/node-pre-gyp, a build-time file tracer that never extracts archives here. Verified 2026-12-02: after `npm run build`, .vercel/output (420 files) has no tar or @mapbox/node-pre-gyp package and no file references them."
+  },
+  {
+    "id": "GHSA-9239-v992-p74f",
+    "package": "tar",
+    "expires": "2027-01-15",
+    "reason": "Published 2026-12-05: DoS via unbounded memory allocation when extracting archives (bypasses maxDecompressionRatio). Same root cause as GHSA-25mm-r35j-6hgm (see that entry): every tar < 8.0.0 is affected, the only fix is tar 8, and the sole consumer is @mapbox/node-pre-gyp 2.0.3 (latest, requires tar ^7.4.0) via @vercel/nft, a build-time file tracer that never extracts archives here. Verified 2026-12-06: lockfile resolves tar 7.5.24 with node-pre-gyp as its only dependent."
   }
 ]
