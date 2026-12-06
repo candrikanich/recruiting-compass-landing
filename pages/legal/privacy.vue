@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 1, 2026
+          <strong>Last Updated:</strong> December 6, 2026
         </p>
 
         <section class="mb-8">
@@ -28,7 +28,7 @@
             Please read this Privacy Policy carefully. If you do not agree with
             our policies and practices, please do not use our Service. This
             Policy is incorporated by reference into our
-            <NuxtLink to="/legal/terms" class="text-blue-600 underline"
+            <NuxtLink to="/legal/terms" class="text-blue-600 hover:underline"
               >Terms and Conditions</NuxtLink
             >.
           </p>
@@ -38,7 +38,9 @@
           <h2>2. Information We Collect</h2>
           <p>We may collect information about you in a variety of ways:</p>
 
-          <h3>Information You Provide</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Information You Provide
+          </h3>
           <ul>
             <li>
               <strong>Registration Information:</strong> Name, email address,
@@ -48,8 +50,9 @@
             </li>
             <li>
               <strong>Profile Information:</strong> Profile photo, graduation
-              year, sport, position, GPA, standardized test scores, athletic
-              stats, and recruiting preferences
+              year, high school, sport, position, height and weight, GPA,
+              standardized test scores, athletic stats, and recruiting
+              preferences
             </li>
             <li>
               <strong>Recruiting Activity:</strong> Schools and college programs
@@ -80,7 +83,44 @@
             </li>
           </ul>
 
-          <h3>Sensitive Information</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Public Athlete Profile
+          </h3>
+          <p>
+            A player can publish a public profile page to share with college
+            coaches. A player aged 13 to 17 can publish it only after a parent
+            or guardian has confirmed the account. The page shows the
+            information the player chooses, such as name, photo, bio, high
+            school, graduation year, sport and position, height and weight,
+            GPA and test scores, athletic stats, awards, social media handles,
+            video links, and schools of interest. It never
+            shows the player's email address or phone number. Anyone with the
+            link can see the page. We ask search engines not to index it. The
+            player can unpublish it at any time.
+          </p>
+
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Information From Coaches and Other Visitors
+          </h3>
+          <ul>
+            <li>
+              <strong>Profile Views:</strong> When someone opens a public
+              profile, we record the time and their browser's user agent. If a
+              player shares a personal link with a specific coach, we also count
+              how many times that link is opened and show the player that count.
+            </li>
+            <li>
+              <strong>Contact Form:</strong> A coach or other visitor can
+              contact a player through the public profile. We collect the name,
+              email address, title, school or program, and message they enter,
+              along with their IP address and user agent to prevent spam. We
+              share the message with the player and the player's family unit.
+              The form is protected by Cloudflare Turnstile, which receives the
+              visitor's IP address and browser information to check for bots.
+            </li>
+          </ul>
+
+          <h3 class="mt-6 mb-3 text-lg font-semibold">Sensitive Information</h3>
           <p>
             Some of the profile information we collect — such as a minor's date
             of birth, academic records (GPA, standardized test scores), and
@@ -93,9 +133,15 @@
             voluntarily provide and control.
           </p>
 
-          <h3>Data We Do Not Collect</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Data We Do Not Collect
+          </h3>
           <ul>
-            <li>Health, medical, or injury information</li>
+            <li>
+              Medical records. We do not ask for health or medical information.
+              If you choose to write about an injury in a note or in a message
+              to a coach, we store it as part of that note or message.
+            </li>
             <li>
               Payment card or bank details. We never see or store your payment
               card number. Apple handles billing for purchases made in the iOS
@@ -107,7 +153,9 @@
             </li>
           </ul>
 
-          <h3>Automatically Collected Information</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Automatically Collected Information
+          </h3>
           <ul>
             <li>
               <strong>Log Data:</strong> IP address, browser type, pages
@@ -155,7 +203,7 @@
             <li>To prevent fraud and enhance security</li>
           </ul>
 
-          <h3>Marketing Emails</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">Marketing Emails</h3>
           <p>
             Marketing emails — recruiting tips, product updates, and offers from
             us — are optional. Only adult account holders can opt in: parents,
@@ -231,6 +279,11 @@
               use it to track you or for advertising. Apple is the billing party
               for purchases in the iOS app and handles payment under its own
               privacy policy.
+            </li>
+            <li>
+              <strong>Public Athlete Profile:</strong> If a player publishes a
+              public profile, the information described in Section 2 under
+              "Public Athlete Profile" is visible to anyone with the link
             </li>
             <li>
               <strong>Family Unit Members:</strong> If you are part of a family
@@ -316,7 +369,7 @@
               subscription, so cancel it first in your Apple account settings
               (<a
                 href="https://support.apple.com/en-us/118428"
-                class="text-blue-600 underline"
+                class="text-blue-600 hover:underline"
                 target="_blank"
                 rel="noopener noreferrer"
                 >how to cancel</a
@@ -342,7 +395,9 @@
             <li>Withdraw consent at any time</li>
           </ul>
 
-          <h3>California Residents (CCPA)</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            California Residents (CCPA)
+          </h3>
           <p>
             If you are a California resident, you have the following additional
             rights under the California Consumer Privacy Act:
@@ -367,7 +422,9 @@
             </li>
           </ul>
 
-          <h3>Residents of Other States</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Residents of Other States
+          </h3>
           <p>
             If you reside in a state with a comprehensive consumer privacy law
             (for example, Virginia, Colorado, Connecticut, Texas, Oregon, or
@@ -379,7 +436,7 @@
             of decisions that produce legal or similarly significant effects.
           </p>
 
-          <h3>Minors</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">Minors</h3>
           <p>
             For any user we know to be a minor (under 18), we do not sell their
             personal data, share it for cross-context behavioral advertising, or
@@ -388,7 +445,9 @@
             to provide the Service.
           </p>
 
-          <h3>Global Privacy Control (GPC)</h3>
+          <h3 class="mt-6 mb-3 text-lg font-semibold">
+            Global Privacy Control (GPC)
+          </h3>
           <p>
             We honor the Global Privacy Control (GPC) browser signal. If your
             browser or extension sends a GPC signal, we treat it as a valid
@@ -404,7 +463,7 @@
             right, please contact us at
             <a
               href="mailto:privacy@therecruitingcompass.com"
-              class="text-blue-600 underline"
+              class="text-blue-600 hover:underline"
               >privacy@therecruitingcompass.com</a
             >.
           </p>
@@ -422,7 +481,9 @@
             We use the following third-party providers to operate and improve
             the Service: <strong>Sentry</strong> (error monitoring),
             <strong>PostHog</strong> (product analytics),
-            <strong>RevenueCat</strong> (subscription management), and
+            <strong>RevenueCat</strong> (subscription management),
+            <strong>Cloudflare Turnstile</strong> (spam protection on the
+            public profile contact form), and
             <strong>Vercel Analytics and Speed Insights</strong> (performance
             measurement). These providers process usage, purchase, and device
             data on our behalf. Sentry, PostHog, and Vercel are not permitted to
@@ -455,7 +516,7 @@
             from a minor in error, please contact us at
             <a
               href="mailto:privacy@therecruitingcompass.com"
-              class="text-blue-600 underline"
+              class="text-blue-600 hover:underline"
               >privacy@therecruitingcompass.com</a
             >.
           </p>
@@ -489,7 +550,7 @@
             If you have questions about this Privacy Policy or our privacy
             practices, please contact us at:
           </p>
-          <div class="bg-slate-50 p-4 rounded-sm mt-4">
+          <div class="mt-4 rounded-sm bg-slate-50 p-4">
             <p>
               <strong>The Recruiting Compass LLC</strong><br />
               34125 Center Ridge Rd #1012<br />
@@ -497,13 +558,13 @@
               Privacy inquiries:
               <a
                 href="mailto:privacy@therecruitingcompass.com"
-                class="text-blue-600 underline"
+                class="text-blue-600 hover:underline"
                 >privacy@therecruitingcompass.com</a
               ><br />
               General support:
               <a
                 href="mailto:support@therecruitingcompass.com"
-                class="text-blue-600 underline"
+                class="text-blue-600 hover:underline"
                 >support@therecruitingcompass.com</a
               >
             </p>

@@ -43,3 +43,18 @@ describe("terms of service fit disclaimer", () => {
     );
   });
 });
+
+// The landing copy had fallen behind the web app's (no §22, no consent for
+// 13 to 17, no arbitration opt-out) while carrying the same date. It is now a
+// copy of recruiting-compass-web pages/legal/terms.vue; keep them identical.
+describe("terms of service matches the web app's", () => {
+  it.each([
+    "22. Subscriptions and Payments",
+    "Athletes aged 13 to 17 may use the Service only with the consent and supervision of a parent or legal guardian.",
+    "Your right to opt out:",
+    "Only a parent or guardian who is 18 or older can buy a subscription.",
+    "Last Updated: December 6, 2026",
+  ])("states: %s", (sentence) => {
+    expect(termsText).toContain(sentence);
+  });
+});
