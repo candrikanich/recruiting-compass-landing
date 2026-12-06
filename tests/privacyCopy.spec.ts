@@ -74,7 +74,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day the payment-party disclosures were added", () => {
-    expect(policyText).toContain("Last Updated: December 1, 2026");
+    expect(policyText).toContain("Last Updated: December 6, 2026");
   });
 
   it.each([
@@ -111,5 +111,16 @@ describe("privacy policy copy: payment parties (landing#138)", () => {
     expect(source).toMatch(
       /<a\s+href="https:\/\/support\.apple\.com\/en-us\/118428"/,
     );
+  });
+});
+
+// Mirrors recruiting-compass-web pages/legal/privacy.vue (public profile).
+describe("privacy policy copy: public profile and visitors", () => {
+  it.each([
+    "A player aged 13 to 17 can publish it only after a parent or guardian has confirmed the account.",
+    "It never shows the player's email address or phone number.",
+    "along with their IP address and user agent to prevent spam.",
+  ])("states: %s", (sentence) => {
+    expect(policyText).toContain(sentence);
   });
 });
