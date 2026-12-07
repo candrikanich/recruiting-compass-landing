@@ -11,11 +11,11 @@ const FOUNDING_PROMISE_FILES = [
   "components/sections/HeroSection.vue",
   "components/sections/CtaSection.vue",
   "pages/links.vue",
+  "data/faqs.ts",
 ];
 
 const USER_FACING_FILES = [
   ...FOUNDING_PROMISE_FILES,
-  "data/faqs.ts",
   "pages/index.vue",
   "pages/legal/terms.vue",
 ];
@@ -36,4 +36,35 @@ describe("founding window is one rule: through January 31, 2027", () => {
       expect(src).not.toMatch(/Dec(ember|\.)? 31/i);
     },
   );
+
+  // Each changed string is pinned on its own so reverting one cannot hide
+  // behind another that still carries the date.
+  it.each([
+    [
+      "components/sections/HeroSection.vue",
+      "Join by January 31, 2027 as a Founding Family and get full access",
+    ],
+    [
+      "pages/links.vue",
+      "Join by January 31, 2027 as a Founding Family and get full access",
+    ],
+    [
+      "components/sections/CtaSection.vue",
+      "Families who join by January 31, 2027 keep full access free for life.",
+    ],
+    [
+      "components/sections/CtaSection.vue",
+      "Join by January 31, 2027 and keep full access free for life.",
+    ],
+    [
+      "data/faqs.ts",
+      "Every family that signs up by January 31, 2027 keeps full access free for life",
+    ],
+  ])("%s contains: %s", (file, text) => {
+    expect(read(file)).toContain(text);
+  });
+
+  it("FAQ no longer promises free-for-life with an open-ended founding period", () => {
+    expect(read("data/faqs.ts")).not.toContain("during our founding period");
+  });
 });
