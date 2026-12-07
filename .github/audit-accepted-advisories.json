@@ -6,6 +6,12 @@
     "reason": "Every tar 7.x (>= 7.5.22) is affected; the only fix is tar 8.0.0, a new API (no callbacks or Node streams, no `sync` option). The only consumer is nuxt-og-image -> nitropack -> @vercel/nft -> @mapbox/node-pre-gyp 2.0.3 (latest, requires tar ^7.4.0), whose install/package/testpackage commands call tar 7's API, so an override to 8 breaks them. nft uses node-pre-gyp only to locate native binaries at build time; nothing here runs `node-pre-gyp install`, so the extraction path is never reached. Verified 2026-12-02: after `npm run build` with the Vercel preset, .vercel/output (420 files) has no tar or @mapbox/node-pre-gyp package and no file references them; the default-preset .output has none either. Re-check for a node-pre-gyp release on tar 8 (or nft dropping it) before extending."
   },
   {
+    "id": "GHSA-343g-5v7x-x325",
+    "package": "tar",
+    "expires": "2027-01-15",
+    "reason": "Same root cause as GHSA-25mm-r35j-6hgm (see that entry): tar 7.x is affected (uncapped linkpath drives quadratic getDirs in async path reservation, OOM DoS), the only fix is tar 8, and the sole consumer is nuxt-og-image -> nitropack -> @vercel/nft -> @mapbox/node-pre-gyp, a build-time file tracer that never extracts archives here. Verified 2026-12-07: package-lock.json has @mapbox/node-pre-gyp 2.0.3 (tar ^7.4.0) as the only dependent of tar (7.5.24). Mirrors recruiting-compass-web#2063."
+  },
+  {
     "id": "GHSA-3wwj-8j6r-q339",
     "package": "tar",
     "expires": "2027-01-15",
@@ -16,6 +22,12 @@
     "package": "tar",
     "expires": "2027-01-15",
     "reason": "Same root cause as GHSA-25mm-r35j-6hgm (see that entry): tar 7.x is affected, the only fix is tar 8, and the sole consumer is nuxt-og-image -> nitropack -> @vercel/nft -> @mapbox/node-pre-gyp, a build-time file tracer that never extracts archives here. Verified 2026-12-02: after `npm run build`, .vercel/output (420 files) has no tar or @mapbox/node-pre-gyp package and no file references them."
+  },
+  {
+    "id": "GHSA-5qxq-cgm8-6j7r",
+    "package": "tar",
+    "expires": "2027-01-15",
+    "reason": "Same root cause as GHSA-25mm-r35j-6hgm (see that entry): tar 7.x is affected (quadratic getDirs on deep symlink linkpaths during async extract, heap-exhaustion DoS), the only fix is tar 8, and the sole consumer is nuxt-og-image -> nitropack -> @vercel/nft -> @mapbox/node-pre-gyp, a build-time file tracer that never extracts archives here. Verified 2026-12-07: package-lock.json has @mapbox/node-pre-gyp 2.0.3 (tar ^7.4.0) as the only dependent of tar (7.5.24). Mirrors recruiting-compass-web#2063."
   },
   {
     "id": "GHSA-6wwr-g865-f46r",
