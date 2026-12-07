@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 6, 2026
+          <strong>Last Updated:</strong> December 7, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -543,7 +543,7 @@
             <strong>(c) Plans and prices.</strong> A subscription is priced by
             the number of players it covers, and each added player costs less
             than the first. As a guide, one player costs $99/year or
-            $12.99/month, and each added player adds $49/year or $6.49/month,
+            $12.99/month, and each added player adds $49/year or $6.50/month,
             rounded to the nearest App Store price. The top plan covers 4 or
             more players. If one of your players is already covered as a
             Founding Family, you pay only the added-player price for the

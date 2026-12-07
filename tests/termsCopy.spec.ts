@@ -53,7 +53,8 @@ describe("terms of service matches the web app's", () => {
     "Athletes aged 13 to 17 may use the Service only with the consent and supervision of a parent or legal guardian.",
     "Your right to opt out:",
     "Only a parent or guardian who is 18 or older can buy a subscription.",
-    "Last Updated: December 6, 2026",
+    "Last Updated: December 7, 2026",
+    "each added player adds $49/year or $6.50/month, rounded to the nearest App Store price.",
   ])("states: %s", (sentence) => {
     expect(termsText).toContain(sentence);
   });
