@@ -41,7 +41,7 @@ describe("prerendered FAQPage JSON-LD", () => {
 
   it("has the per-family price sentence and no first-player/additional-sibling wording", () => {
     expect(jsonLd).toContain(
-      "$99/year or $12.99/month for a player's family, and $49/year or $6.49/month for each sibling's family.",
+      "$99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.",
     );
     for (const pattern of forbidden) expect(jsonLd).not.toMatch(pattern);
   });
