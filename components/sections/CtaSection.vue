@@ -49,8 +49,8 @@
           Join as a Founding Family
         </h2>
         <p class="text-xl sm:text-2xl text-green-100 mb-8">
-          The Recruiting Compass is live. Families who join during our founding
-          period keep full access free for life.
+          The Recruiting Compass is live. Families who join by January 31, 2027
+          keep full access free for life.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
           <div
@@ -59,8 +59,8 @@
             <GiftIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">Free for Life</h3>
             <p class="text-green-100 text-sm">
-              Founding families keep full access free, forever. No card
-              required.
+              Join by January 31, 2027 and keep full access free for life. No
+              card required.
             </p>
           </div>
           <div

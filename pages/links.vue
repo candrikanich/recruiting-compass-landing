@@ -17,7 +17,7 @@
         Every school, coach and deadline in one place. 19 sports.
       </p>
       <p class="mt-3 text-sm text-green-100 text-center">
-        Founding Families get full access
+        Join by January 31, 2027 as a Founding Family and get full access
         <strong class="text-white">free for life</strong>. No card required.
       </p>
 
