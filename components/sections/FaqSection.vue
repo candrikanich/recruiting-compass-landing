@@ -11,7 +11,7 @@
       </div>
       <div class="space-y-4">
         <div
-          v-for="(faq, index) in faqs"
+          v-for="(faq, index) in visibleFaqs"
           :key="faq.id"
           class="bg-white rounded-lg border border-gray-200 overflow-hidden"
         >
@@ -38,7 +38,10 @@
 </template>
 
 <script setup lang="ts">
-import { faqs } from "~/data/faqs";
+import { faqsFor } from "~/data/faqs";
+import { useFoundingOpen } from "~/composables/useFoundingOpen";
 
+const foundingOpen = useFoundingOpen();
+const visibleFaqs = computed(() => faqsFor(foundingOpen.value));
 const faqOpen = ref<number>(-1);
 </script>

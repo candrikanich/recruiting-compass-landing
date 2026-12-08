@@ -22,8 +22,9 @@ import AppShowcaseSection from "~/components/sections/AppShowcaseSection.vue";
 import FaqSection from "~/components/sections/FaqSection.vue";
 import CtaSection from "~/components/sections/CtaSection.vue";
 import FooterSection from "~/components/sections/FooterSection.vue";
-import { faqs } from "~/data/faqs";
+import { faqsFor } from "~/data/faqs";
 import { iosLive, appStoreUrl } from "~/data/site";
+import { useFoundingOpen } from "~/composables/useFoundingOpen";
 
 useHead({
   title: "College Recruiting: Athletes & Parents",
@@ -36,6 +37,8 @@ useHead({
   ],
 });
 
+const foundingOpen = useFoundingOpen();
+
 useSchemaOrg([
   defineSoftwareApp({
     name: "The Recruiting Compass",
@@ -46,7 +49,7 @@ useSchemaOrg([
     ...(iosLive ? { downloadUrl: appStoreUrl("schema") } : {}),
   }),
   defineWebPage({ "@type": ["WebPage", "FAQPage"] }),
-  ...faqs.map((faq) =>
+  ...faqsFor(foundingOpen.value).map((faq) =>
     defineQuestion({ name: faq.question, acceptedAnswer: faq.answer }),
   ),
 ]);
