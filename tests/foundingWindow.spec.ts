@@ -1,6 +1,8 @@
 import { describe, it, expect, afterEach, vi } from "vitest";
+import { defineComponent, nextTick } from "vue";
 import { mountSuspended } from "@nuxt/test-utils/runtime";
-import { clearNuxtState } from "#imports";
+import { clearNuxtState, useState } from "#imports";
+import { useFoundingOpen } from "../composables/useFoundingOpen";
 import HeroSection from "../components/sections/HeroSection.vue";
 import CtaSection from "../components/sections/CtaSection.vue";
 import FaqSection from "../components/sections/FaqSection.vue";
@@ -47,7 +49,8 @@ describe("FAQ cost answer", () => {
     expect(answer).toContain(
       "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life",
     );
-    expect(answer).toContain("30-day free trial");
+    expect(answer).toContain("30-day free trial with no card required");
+    expect(answer).toContain("read-only until you subscribe");
     expect(answer).toContain("$49/year or $6.50/month");
     expect(answer).not.toContain("It's free right now");
     expect(answer).not.toContain("signs up by January 31, 2027");
@@ -75,7 +78,7 @@ describe("hero, CTA, links and FAQ switch on the cutoff", () => {
     ["links page", LinksPage],
   ])("%s: post-founding offer after the cutoff", async (_name, component) => {
     const text = await textAt(FIRST_CLOSED_MS, component);
-    expect(text).toContain("30-day free trial");
+    expect(text).toContain("30-day free trial, no card required");
     expect(text).not.toMatch(/join by january 31/i);
     expect(text).not.toContain("free for life");
   });
@@ -84,19 +87,67 @@ describe("hero, CTA, links and FAQ switch on the cutoff", () => {
     const text = await textAt(LAST_OPEN_MS, CtaSection);
     expect(text).toContain("Join as a Founding Family");
     expect(text).toContain("Join by January 31, 2027");
+    expect(text).toContain("Families who join by January 31, 2027 keep");
+    expect(text).toContain("Free for Life");
+    expect(text).toContain("After the founding period: 30-day free trial");
+    expect(text).not.toContain("30-Day Free Trial");
+    expect(text).not.toContain("Start your free trial");
   });
 
   it("CTA: post-founding offer after the cutoff", async () => {
     const text = await textAt(FIRST_CLOSED_MS, CtaSection);
     expect(text).toContain("Start your free trial");
-    expect(text).toContain("30-day free trial, then $99/year");
+    expect(text).toContain("Start with a 30-day free trial, no card required.");
+    expect(text).toContain("30-Day Free Trial");
+    expect(text).toContain(
+      "After the 30-day free trial, your account is read-only until you subscribe: $99/year",
+    );
+    expect(text).not.toContain("Free for Life");
+    expect(text).not.toContain("Families who join by");
     expect(text).not.toMatch(/join (as a founding family|by january 31)/i);
     expect(text).not.toContain("After the founding period");
+  });
+
+  it("FAQ section: open cost answer before the cutoff", async () => {
+    const text = await textAt(LAST_OPEN_MS, FaqSection);
+    expect(text).toContain("It's free right now.");
+    expect(text).not.toContain("Founding sign-up closed");
   });
 
   it("FAQ section: renders the closed cost answer after the cutoff", async () => {
     const text = await textAt(FIRST_CLOSED_MS, FaqSection);
     expect(text).toContain("Founding sign-up closed on January 31, 2027");
     expect(text).not.toContain("It's free right now");
+  });
+});
+
+describe("useFoundingOpen on a stale prerender", () => {
+  const closedClock = () =>
+    vi.useFakeTimers({ toFake: ["Date"], now: FIRST_CLOSED_MS });
+
+  it("computes the initial state from the clock, not a hardcoded value", async () => {
+    clearNuxtState("founding-open");
+    closedClock();
+    let initial: boolean | undefined;
+    await mountSuspended(
+      defineComponent({
+        setup() {
+          initial = useFoundingOpen().value;
+          return () => null;
+        },
+      }),
+    );
+    expect(initial).toBe(false);
+  });
+
+  it("flips open build-time state to closed after mount", async () => {
+    clearNuxtState("founding-open");
+    useState("founding-open", () => true);
+    closedClock();
+    const wrapper = await mountSuspended(HeroSection);
+    await nextTick();
+    const text = wrapper.text().replace(/\s+/g, " ");
+    expect(text).toContain("30-day free trial");
+    expect(text).not.toMatch(/join by january 31/i);
   });
 });

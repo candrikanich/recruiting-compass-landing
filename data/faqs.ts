@@ -9,7 +9,7 @@ import { iosLive } from "./site";
 // Once founding sign-up has closed, the cost answer is past tense. Wording for
 // the closed state is landing's own until web/iOS add it to the canonical FAQ.
 const postFoundingCostAnswer =
-  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, and so do sibling families added to a founding family by then. New families get a 30-day free trial, then pricing is per player: $99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
+  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, and so do sibling families added to a founding family by then. New families get a 30-day free trial with no card required. After it, the account becomes read-only until you subscribe: $99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
 
 // The FAQ as it reads while founding sign-up is open. Render with `faqsFor`.
 

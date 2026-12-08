@@ -55,8 +55,8 @@
           keep full access free for life.
         </p>
         <p v-else class="text-xl sm:text-2xl text-green-100 mb-8">
-          The Recruiting Compass is live. Start with a 30-day free trial, then
-          pricing is per player.
+          The Recruiting Compass is live. Start with a 30-day free trial, no
+          card required.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
           <div
@@ -71,8 +71,9 @@
               card required.
             </p>
             <p v-else class="text-green-100 text-sm">
-              Try full access free for 30 days. Founding families, who signed up
-              by January 31, 2027, keep it free for life.
+              Try full access free for 30 days, no card required. Founding
+              families, who signed up by January 31, 2027, keep it free for
+              life.
             </p>
           </div>
           <div
@@ -116,8 +117,9 @@
           each sibling's family.
         </p>
         <p v-else class="mt-6 text-green-200 text-sm">
-          30-day free trial, then $99/year or $12.99/month for a player's
-          family, and $49/year or $6.50/month for each sibling's family.
+          After the 30-day free trial, your account is read-only until you
+          subscribe: $99/year or $12.99/month for a player's family, and
+          $49/year or $6.50/month for each sibling's family.
         </p>
 
         <div class="mt-10 pt-4 border-t border-white/10">

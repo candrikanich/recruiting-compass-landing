@@ -22,8 +22,8 @@
       </p>
       <p v-else class="mt-3 text-sm text-green-100 text-center">
         Start with a
-        <strong class="text-white">30-day free trial</strong>, then pricing is
-        per player.
+        <strong class="text-white">30-day free trial</strong>, no card required,
+        then pricing is per player.
       </p>
 
       <ul class="mt-8 w-full space-y-3">

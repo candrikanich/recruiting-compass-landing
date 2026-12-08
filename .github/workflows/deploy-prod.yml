@@ -4,6 +4,8 @@ name: Deploy to Production
 on:
   push:
     branches: [main]
+  # Manual redeploy: re-prerenders the FAQPage JSON-LD after the 2027-02-01 founding cutoff.
+  workflow_dispatch:
 
 # Prevent overlapping production deploys; latest push wins.
 concurrency:
