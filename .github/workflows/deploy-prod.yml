@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
   # Manual redeploy: re-prerenders the FAQPage JSON-LD after the 2027-02-01 founding cutoff.
+  # Dispatch accepts any --ref, so the deploy job below is guarded to main.
   workflow_dispatch:
 
 # Prevent overlapping production deploys; latest push wins.
@@ -15,6 +16,7 @@ concurrency:
 jobs:
   deploy:
     name: Deploy to Production
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: production
     steps:
