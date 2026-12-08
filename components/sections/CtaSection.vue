@@ -46,21 +46,34 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-4xl mx-auto text-center">
         <h2 class="text-3xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-          Join as a Founding Family
+          {{
+            foundingOpen ? "Join as a Founding Family" : "Start your free trial"
+          }}
         </h2>
-        <p class="text-xl sm:text-2xl text-green-100 mb-8">
+        <p v-if="foundingOpen" class="text-xl sm:text-2xl text-green-100 mb-8">
           The Recruiting Compass is live. Families who join by January 31, 2027
           keep full access free for life.
+        </p>
+        <p v-else class="text-xl sm:text-2xl text-green-100 mb-8">
+          The Recruiting Compass is live. Start with a 30-day free trial, no
+          card required.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
           <div
             class="bg-white/10 backdrop-blur-xs rounded-xl p-6 border border-white/20"
           >
             <GiftIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
-            <h3 class="font-semibold text-white mb-2">Free for Life</h3>
-            <p class="text-green-100 text-sm">
+            <h3 class="font-semibold text-white mb-2">
+              {{ foundingOpen ? "Free for Life" : "30-Day Free Trial" }}
+            </h3>
+            <p v-if="foundingOpen" class="text-green-100 text-sm">
               Join by January 31, 2027 and keep full access free for life. No
               card required.
+            </p>
+            <p v-else class="text-green-100 text-sm">
+              Try full access free for 30 days, no card required. Founding
+              families, who signed up by January 31, 2027, keep it free for
+              life.
             </p>
           </div>
           <div
@@ -98,10 +111,15 @@
           </a>
           <AppStoreBadge campaign="landing-cta" />
         </div>
-        <p class="mt-6 text-green-200 text-sm">
+        <p v-if="foundingOpen" class="mt-6 text-green-200 text-sm">
           After the founding period: 30-day free trial, then $99/year or
           $12.99/month for a player's family, and $49/year or $6.50/month for
           each sibling's family.
+        </p>
+        <p v-else class="mt-6 text-green-200 text-sm">
+          After the 30-day free trial, your account is read-only until you
+          subscribe: $99/year or $12.99/month for a player's family, and
+          $49/year or $6.50/month for each sibling's family.
         </p>
 
         <div class="mt-10 pt-4 border-t border-white/10">
@@ -122,6 +140,8 @@ import {
 import AppStoreBadge from "~/components/AppStoreBadge.vue";
 import WaitlistForm from "~/components/WaitlistForm.vue";
 import { useSignupUrl } from "~/composables/useSignupUrl";
+import { useFoundingOpen } from "~/composables/useFoundingOpen";
 
+const foundingOpen = useFoundingOpen();
 const signupHref = useSignupUrl("landing-cta");
 </script>

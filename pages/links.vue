@@ -16,9 +16,14 @@
       <p class="mt-2 text-green-100 text-center">
         Every school, coach and deadline in one place. 19 sports.
       </p>
-      <p class="mt-3 text-sm text-green-100 text-center">
+      <p v-if="foundingOpen" class="mt-3 text-sm text-green-100 text-center">
         Join by January 31, 2027 as a Founding Family and get full access
         <strong class="text-white">free for life</strong>. No card required.
+      </p>
+      <p v-else class="mt-3 text-sm text-green-100 text-center">
+        Start with a
+        <strong class="text-white">30-day free trial</strong>, no card required,
+        then pricing is per player.
       </p>
 
       <ul class="mt-8 w-full space-y-3">
@@ -96,6 +101,7 @@ import {
 } from "~/components/landing-icons";
 import { SOCIAL, WEB_APP_URL, iosLive, isAppleMobile } from "~/data/site";
 import { useSignupUrl } from "~/composables/useSignupUrl";
+import { useFoundingOpen } from "~/composables/useFoundingOpen";
 import { useAppStoreUrl } from "~/composables/useAppStoreUrl";
 
 // Link-in-bio for every social profile. Each profile links here with its own
@@ -116,6 +122,7 @@ useHead({
 
 const route = useRoute();
 const router = useRouter();
+const foundingOpen = useFoundingOpen();
 const signupHref = useSignupUrl("links");
 const appStoreHref = useAppStoreUrl("links");
 const homeLink = computed(() => ({ path: "/", query: route.query }));

@@ -40,9 +40,14 @@
         </a>
         <AppStoreBadge campaign="landing-hero" />
       </div>
-      <p class="mt-6 text-green-100 fade-in delay-2">
+      <p v-if="foundingOpen" class="mt-6 text-green-100 fade-in delay-2">
         Join by January 31, 2027 as a Founding Family and get full access
         <strong class="text-white">free for life</strong>. No card required.
+      </p>
+      <p v-else class="mt-6 text-green-100 fade-in delay-2">
+        Start with a
+        <strong class="text-white">30-day free trial</strong>, no card required,
+        then pricing is per player.
       </p>
 
       <p class="mt-16 text-green-200 text-sm fade-in delay-3">
@@ -61,7 +66,9 @@ import AppStoreBadge from "~/components/AppStoreBadge.vue";
 import { ArrowRightIcon } from "~/components/landing-icons";
 import { iosLive } from "~/data/site";
 import { useSignupUrl } from "~/composables/useSignupUrl";
+import { useFoundingOpen } from "~/composables/useFoundingOpen";
 
+const foundingOpen = useFoundingOpen();
 const signupHref = useSignupUrl("landing-hero");
 </script>
 

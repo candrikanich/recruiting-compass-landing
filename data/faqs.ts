@@ -6,6 +6,11 @@ export interface Faq {
 
 import { iosLive } from "./site";
 
+// Once founding sign-up has closed, the cost answer is past tense. Wording for
+// the closed state is landing's own until web/iOS add it to the canonical FAQ.
+const postFoundingCostAnswer =
+  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, and so do sibling families added to a founding family by then. New families get a 30-day free trial with no card required. After it, the account becomes read-only until you subscribe: $99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
+
 // Canonical `availability` has Pre-launch and Live wording; the landing page
 // follows the iosLive switch so App Store approval is a one-line change.
 export function availabilityAnswer(live: boolean): string {
@@ -16,6 +21,7 @@ export function availabilityAnswer(live: boolean): string {
 
 // Mirrors the canonical FAQ in recruiting-compass-web components/Help/faqEntries.ts;
 // the in-app help FAQ on web and iOS uses the same ids and text.
+// The FAQ as it reads while founding sign-up is open. Render with `faqsFor`.
 export const faqs: Faq[] = [
   {
     id: "cost",
@@ -95,3 +101,11 @@ export const faqs: Faq[] = [
       "We intentionally don't — only a coach knows what they're looking for and what roster spots are open. A fabricated score would give false confidence. Talk to the coach directly for that read.",
   },
 ];
+
+export function faqsFor(foundingOpen: boolean): Faq[] {
+  return foundingOpen
+    ? faqs
+    : faqs.map((faq) =>
+        faq.id === "cost" ? { ...faq, answer: postFoundingCostAnswer } : faq,
+      );
+}
