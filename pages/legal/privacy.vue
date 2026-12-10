@@ -91,12 +91,12 @@
             coaches. A player aged 13 to 17 can publish it only after a parent
             or guardian has confirmed the account. The page shows the
             information the player chooses, such as name, photo, bio, high
-            school, graduation year, sport and position, height and weight,
-            GPA and test scores, athletic stats, awards, social media handles,
-            video links, and schools of interest. It never
-            shows the player's email address or phone number. Anyone with the
-            link can see the page. We ask search engines not to index it. The
-            player can unpublish it at any time.
+            school, graduation year, sport and position, height and weight, GPA
+            and test scores, athletic stats, awards, social media handles, video
+            links, and schools of interest. It never shows the player's email
+            address or phone number. Anyone with the link can see the page. We
+            ask search engines not to index it. The player can unpublish it at
+            any time.
           </p>
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">
@@ -125,12 +125,12 @@
             Some of the profile information we collect — such as a minor's date
             of birth, academic records (GPA, standardized test scores), and
             graduation year — may be considered sensitive under certain state
-            privacy laws. We use this information solely to operate the Service
-            (for example, to enforce age eligibility and show academic fit
-            signals) and we never sell it or use it for targeted advertising. We
-            are not a school or educational agency, and the academic information
-            you enter is not a FERPA "education record"; it is data you
-            voluntarily provide and control.
+            privacy laws. We use this information solely to operate and improve
+            the Service (for example, to enforce age eligibility and show
+            academic fit signals) and we never sell it or use it for targeted
+            advertising. We are not a school or educational agency, and the
+            academic information you enter is not a FERPA "education record"; it
+            is data you voluntarily provide and control.
           </p>
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">
@@ -145,7 +145,8 @@
             <li>
               Payment card or bank details. We never see or store your payment
               card number. Apple handles billing for purchases made in the iOS
-              app.
+              app. If you subscribe on our website, Stripe handles that payment,
+              and we still never see or store your card number.
             </li>
             <li>
               Social Security numbers or government-issued identification
@@ -278,7 +279,10 @@
               subscription, and to give us subscription analytics. It does not
               use it to track you or for advertising. Apple is the billing party
               for purchases in the iOS app and handles payment under its own
-              privacy policy.
+              privacy policy. If you subscribe on our website, we use Stripe to
+              process the payment. Stripe receives your payment details and
+              billing email address and handles them under its own privacy
+              policy. We do not store your card number.
             </li>
             <li>
               <strong>Address Suggestions:</strong> When you type an address
@@ -447,11 +451,15 @@
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">Minors</h3>
           <p>
-            For any user we know to be a minor (under 18), we do not sell their
-            personal data, share it for cross-context behavioral advertising, or
-            use it for targeted advertising or profiling. We limit our
-            collection and use of a minor's data to what is reasonably necessary
-            to provide the Service.
+            For any user we know to be under 18, we do not sell their personal
+            data, share it for cross-context behavioral advertising, use it for
+            targeted advertising, or use it for profiling in furtherance of
+            decisions that produce legal or similarly significant effects. We
+            limit our collection and use of a minor's data to what is reasonably
+            necessary to provide and improve the Service. We use product
+            analytics to understand how features are used. It is never used for
+            advertising, and you can turn it off in Settings → My Profile → Data
+            &amp; Privacy.
           </p>
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">
@@ -491,14 +499,20 @@
             the Service: <strong>Sentry</strong> (error monitoring),
             <strong>PostHog</strong> (product analytics),
             <strong>RevenueCat</strong> (subscription management),
-            <strong>Cloudflare Turnstile</strong> (spam protection on the
-            public profile contact form), and
+            <strong>Cloudflare Turnstile</strong> (spam protection on the public
+            profile contact form), and
             <strong>Vercel Analytics and Speed Insights</strong> (performance
             measurement). These providers process usage, purchase, and device
             data on our behalf. Sentry, PostHog, and Vercel are not permitted to
             use it for their own purposes. RevenueCat uses purchase data only
             for the purposes described in Section 5 and does not use it to track
             you or for advertising.
+          </p>
+          <p>
+            You can turn off product analytics at any time in Settings → My
+            Profile → Data &amp; Privacy. When it is off, we stop PostHog,
+            Vercel Analytics, Speed Insights and session replay for your
+            account. Error monitoring stays on.
           </p>
         </section>
 
