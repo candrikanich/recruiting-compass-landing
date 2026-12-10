@@ -39,6 +39,7 @@ describe("privacy policy copy", () => {
     "The form is for parents and guardians of high school athletes.",
     "Resend also receives the emails you forward to your family's Recruiting Compass address and passes them to us.",
     "Our email provider, Resend, also keeps a copy of each email it receives for 30 days, and that copy cannot be deleted sooner.",
+    "When you type an address into a form, we send the text you typed to Nominatim, a geocoding service run by the OpenStreetMap Foundation (nominatim.openstreetmap.org), to suggest matching addresses. We send only the text you type, not your name or account details. Suggestions may be cached for up to 24 hours under a hashed key, not under the address itself.",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
   });
@@ -73,8 +74,8 @@ describe("privacy policy fit wording", () => {
 
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
-  it("is dated the day the payment-party disclosures were added", () => {
-    expect(policyText).toContain("Last Updated: December 6, 2026");
+  it("is dated the day the address-suggestion disclosure was added", () => {
+    expect(policyText).toContain("Last Updated: December 10, 2026");
   });
 
   it.each([

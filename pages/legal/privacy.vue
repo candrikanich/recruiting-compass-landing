@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 6, 2026
+          <strong>Last Updated:</strong> December 10, 2026
         </p>
 
         <section class="mb-8">
@@ -279,6 +279,15 @@
               use it to track you or for advertising. Apple is the billing party
               for purchases in the iOS app and handles payment under its own
               privacy policy.
+            </li>
+            <li>
+              <strong>Address Suggestions:</strong> When you type an address
+              into a form, we send the text you typed to Nominatim, a geocoding
+              service run by the OpenStreetMap Foundation
+              (nominatim.openstreetmap.org), to suggest matching addresses. We
+              send only the text you type, not your name or account details.
+              Suggestions may be cached for up to 24 hours under a hashed key,
+              not under the address itself.
             </li>
             <li>
               <strong>Public Athlete Profile:</strong> If a player publishes a
