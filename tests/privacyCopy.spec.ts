@@ -39,6 +39,13 @@ describe("privacy policy copy", () => {
     "The form is for parents and guardians of high school athletes.",
     "Resend also receives the emails you forward to your family's Recruiting Compass address and passes them to us.",
     "Our email provider, Resend, also keeps a copy of each email it receives for 30 days, and that copy cannot be deleted sooner.",
+    "When you type an address into a form, we send the text you typed to Nominatim, a geocoding service run by the OpenStreetMap Foundation (nominatim.openstreetmap.org), to suggest matching addresses. We send only the text you type, not your name or account details. Suggestions may be cached for up to 24 hours under a hashed key, not under the address itself.",
+    "If you subscribe on our website, we use Stripe to process the payment. Stripe receives your payment details and billing email address and handles them under its own privacy policy. We do not store your card number.",
+    "Apple handles billing for purchases made in the iOS app. If you subscribe on our website, Stripe handles that payment, and we still never see or store your card number.",
+    "For any user we know to be under 18, we do not sell their personal data, share it for cross-context behavioral advertising, use it for targeted advertising, or use it for profiling in furtherance of decisions that produce legal or similarly significant effects.",
+    "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
+    "You can turn off product analytics at any time in Settings → My Profile → Data & Privacy. When it is off, we stop PostHog, Vercel Analytics, Speed Insights and session replay for your account. Error monitoring stays on.",
+    "We use this information solely to operate and improve the Service (for example, to enforce age eligibility and show academic fit signals)",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
   });
@@ -73,8 +80,8 @@ describe("privacy policy fit wording", () => {
 
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
-  it("is dated the day the payment-party disclosures were added", () => {
-    expect(policyText).toContain("Last Updated: December 6, 2026");
+  it("is dated the day the address-suggestion disclosure was added", () => {
+    expect(policyText).toContain("Last Updated: December 10, 2026");
   });
 
   it.each([
