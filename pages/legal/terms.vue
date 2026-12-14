@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 8, 2026
+          <strong>Last Updated:</strong> December 14, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -544,9 +544,11 @@
             the number of players it covers, and each added player costs less
             than the first. As a guide, one player costs $99/year or
             $12.99/month, and each added player adds $49/year or $6.50/month,
-            rounded to the nearest App Store price. The top plan covers 4 or
-            more players. If one of your players is already covered as a
-            Founding Family, you pay only the added-player price for the others.
+            rounded to the nearest App Store price. Plans cover one or two
+            players. For three or more players, email
+            support@therecruitingcompass.com and we will work out a plan with
+            you. If one of your players is already covered as a Founding
+            Family, you pay only the added-player price for the others.
             The plan, price, and billing period are shown before you confirm,
             and that is the price you pay.
           </p>
