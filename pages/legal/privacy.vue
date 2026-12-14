@@ -146,8 +146,8 @@
             <li>
               Payment card or bank details. We never see or store your payment
               card number. Apple handles billing for purchases made in the iOS
-              app. If you subscribe on our website, Stripe handles that payment,
-              and we still never see or store your card number.
+              app. If you subscribe on our website, Stripe and Link handle that
+              payment, and we still never see or store your card number.
             </li>
             <li>
               Social Security numbers or government-issued identification
@@ -284,11 +284,10 @@
               Apple is the billing party for purchases in the iOS app and
               handles payment under its own privacy policy. If you subscribe on
               our website, Stripe is the merchant of record and processes the
-              payment through Stripe Managed Payments, and Link, Stripe's
-              saved-payment option, may be offered at checkout. Stripe and Link
-              receive your payment details and billing email address and handle
-              them under their own privacy policies. We do not store your card
-              number.
+              payment through Stripe Managed Payments, and checkout runs through
+              Link, Stripe's secure checkout. Stripe and Link receive your
+              payment details and billing email address and handle them under
+              their own privacy policies. We do not store your card number.
             </li>
             <li>
               <strong>Address Suggestions:</strong> When you type an address
@@ -381,18 +380,18 @@
             <li>
               <strong>Purchase and subscription data:</strong> Kept while your
               account is active. After your account is deleted we keep a record
-              of subscription events (event type, dates, Apple's transaction ID
-              and refund status), no longer linked to your account, so refunds
-              and renewals stay correct. Deleting your account deletes your
-              RevenueCat customer record. It does not cancel an Apple
-              subscription, so cancel it first in your Apple account settings
-              (<a
+              of subscription events (event type, dates, the transaction ID from
+              Apple or Stripe, and refund status), no longer linked to your
+              account, so refunds and renewals stay correct. Deleting your
+              account deletes your RevenueCat customer record. It does not
+              cancel an Apple subscription or a website subscription, so cancel
+              it first in your Apple account settings (<a
                 href="https://support.apple.com/en-us/118428"
                 class="text-blue-600 hover:underline"
                 target="_blank"
                 rel="noopener noreferrer"
                 >how to cancel</a
-              >).
+              >) or, for a website subscription, through Link.
             </li>
             <li>
               <strong>Audit logs:</strong> Security- and account-related audit
@@ -462,10 +461,12 @@
             targeted advertising, or use it for profiling in furtherance of
             decisions that produce legal or similarly significant effects. We
             limit our collection and use of a minor's data to what is reasonably
-            necessary to provide and improve the Service. We use product
-            analytics to understand how features are used. It is never used for
-            advertising, and you can turn it off in Settings → My Profile → Data
-            &amp; Privacy.
+            necessary to provide and improve the Service. For players under 18,
+            athletic details and social links on the public profile are hidden
+            by default, and the player or family can turn them on. We use
+            product analytics to understand how features are used. It is never
+            used for advertising, and you can turn it off in Settings → My
+            Profile → Data &amp; Privacy.
           </p>
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">
@@ -482,8 +483,8 @@
             You can export a portable copy of your data and delete your account
             directly from your account settings (Data &amp; Privacy). Your
             export includes your subscription details. Your full purchase
-            history and receipts are available from Apple. To exercise any other
-            right, please contact us at
+            history and receipts are available from Apple, or from Link for
+            website purchases. To exercise any other right, please contact us at
             <a
               href="mailto:privacy@therecruitingcompass.com"
               class="text-blue-600 hover:underline"
