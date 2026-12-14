@@ -58,6 +58,7 @@ describe("terms of service matches the web app's", () => {
     "Plans cover one or two players. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
     'A family account created on or before January 31, 2027 (Eastern Time) is a "Founding Family." A family account created later also becomes a Founding Family when a parent or guardian joins it who, at that time, is a parent or guardian in a Founding Family they joined on or before that date.',
     "A Founding Family, as described in (a), stays free, including any players added to it.",
+    "You can cancel a website subscription at any time through Link, and from the Plan page of your account once that page supports website subscriptions.",
     "If you subscribe on our website, the purchase is handled by Stripe, as described below, and you are charged when you confirm the purchase.",
     "Who handles your payment. It depends on where you subscribe:",
     "iOS app: Apple is the seller and billing party. Your Apple ID is charged, and you manage, cancel, and ask for refunds through Apple.",
@@ -76,6 +77,7 @@ describe("terms of service matches the web app's", () => {
     "is processed by our payment processor",
     "A family account that has a parent or guardian who was a member of a family account on or before January 31, 2027",
     "Checkout may offer Link",
+    "at any time from the Plan page of your account",
     "We handle refunds for purchases made on our website.",
   ])("no longer says: %s", (old) => {
     expect(termsText).not.toContain(old);
