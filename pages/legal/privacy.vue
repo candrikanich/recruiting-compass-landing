@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 10, 2026
+          <strong>Last Updated:</strong> December 14, 2026
         </p>
 
         <section class="mb-8">
@@ -72,10 +72,11 @@
             </li>
             <li>
               <strong>Purchase and Subscription Data:</strong> If a parent buys
-              a subscription in the iOS app, we and RevenueCat receive your
-              purchase history, subscription status, and purchase receipt,
-              linked to your account. Only parents and guardians can buy a
-              subscription. Athletes do not create a RevenueCat customer record.
+              a subscription in the iOS app or on our website, we and RevenueCat
+              receive your purchase history, subscription status, and purchase
+              receipt, linked to your account. Only parents and guardians can
+              buy a subscription. Athletes do not create a RevenueCat customer
+              record.
             </li>
             <li>
               <strong>Preference Data:</strong> Location preferences, school
@@ -277,12 +278,17 @@
               model and operating system version. RevenueCat uses this data on
               our behalf to validate purchases and prevent fraud, to unlock your
               subscription, and to give us subscription analytics. It does not
-              use it to track you or for advertising. Apple is the billing party
-              for purchases in the iOS app and handles payment under its own
-              privacy policy. If you subscribe on our website, we use Stripe to
-              process the payment. Stripe receives your payment details and
-              billing email address and handles them under its own privacy
-              policy. We do not store your card number.
+              use it to track you or for advertising. RevenueCat also manages
+              subscription status for website purchases. For those it receives
+              purchase and subscription information, never your card number.
+              Apple is the billing party for purchases in the iOS app and
+              handles payment under its own privacy policy. If you subscribe on
+              our website, Stripe is the merchant of record and processes the
+              payment through Stripe Managed Payments, and Link, Stripe's
+              saved-payment option, may be offered at checkout. Stripe and Link
+              receive your payment details and billing email address and handle
+              them under their own privacy policies. We do not store your card
+              number.
             </li>
             <li>
               <strong>Address Suggestions:</strong> When you type an address
@@ -506,7 +512,9 @@
             data on our behalf. Sentry, PostHog, and Vercel are not permitted to
             use it for their own purposes. RevenueCat uses purchase data only
             for the purposes described in Section 5 and does not use it to track
-            you or for advertising.
+            you or for advertising. Apple (billing for iOS purchases) and
+            Stripe, including Link (billing for website purchases), handle
+            payment under their own privacy policies, as described in Section 5.
           </p>
           <p>
             You can turn off product analytics at any time in Settings → My

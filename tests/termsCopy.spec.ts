@@ -56,10 +56,26 @@ describe("terms of service matches the web app's", () => {
     "Last Updated: December 14, 2026",
     "each added player adds $49/year or $6.50/month, rounded to the nearest App Store price.",
     "Plans cover one or two players. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
-    "If you subscribe on our website, the purchase is processed by our payment processor, Stripe, and you are charged when you confirm the purchase.",
+    'A family account that has a parent or guardian who was a member of a family account on or before January 31, 2027 (Eastern Time) is a "Founding Family."',
+    "A family that has, or later gains, a Founding Family parent stays free, including any players added to it.",
+    "If you subscribe on our website, the purchase is handled by Stripe, as described below, and you are charged when you confirm the purchase.",
+    "Who handles your payment. It depends on where you subscribe:",
+    "iOS app: Apple is the seller and billing party. Your Apple ID is charged, and you manage, cancel, and ask for refunds through Apple.",
+    'Our website: Stripe, through Stripe Managed Payments, is the merchant of record: it sells you the subscription, charges your payment method, handles sales tax, and sends your receipts. Checkout may offer Link, Stripe\'s saved-payment option, and your purchase may appear as "Sold through Link." You can also contact Link support about a payment.',
+    "Subscription status: RevenueCat manages your subscription status for iOS and website subscriptions, so your plan works on both. It receives purchase and subscription information, never your card number.",
     "We handle refunds for purchases made on our website.",
-    "Whether you subscribe through our website or the App Store, we will give existing subscribers at least 30 days' notice before a price change takes effect.",
+    "We will give existing subscribers notice of a price change as required by law and, for App Store subscriptions, by Apple's rules. For subscriptions bought on our website, we will give at least 30 days' notice before a price change takes effect.",
   ])("states: %s", (sentence) => {
     expect(termsText).toContain(sentence);
+  });
+
+  it.each([
+    "you pay only the added-player price",
+    "Whether you subscribe through our website or the App Store",
+    "Apple may also ask you to agree to a price increase",
+    "is processed by our payment processor",
+    "A family account created on or before January 31, 2027",
+  ])("no longer says: %s", (old) => {
+    expect(termsText).not.toContain(old);
   });
 });

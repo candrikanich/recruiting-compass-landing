@@ -40,7 +40,7 @@ describe("privacy policy copy", () => {
     "Resend also receives the emails you forward to your family's Recruiting Compass address and passes them to us.",
     "Our email provider, Resend, also keeps a copy of each email it receives for 30 days, and that copy cannot be deleted sooner.",
     "When you type an address into a form, we send the text you typed to Nominatim, a geocoding service run by the OpenStreetMap Foundation (nominatim.openstreetmap.org), to suggest matching addresses. We send only the text you type, not your name or account details. Suggestions may be cached for up to 24 hours under a hashed key, not under the address itself.",
-    "If you subscribe on our website, we use Stripe to process the payment. Stripe receives your payment details and billing email address and handles them under its own privacy policy. We do not store your card number.",
+    "If you subscribe on our website, Stripe is the merchant of record and processes the payment through Stripe Managed Payments, and Link, Stripe's saved-payment option, may be offered at checkout. Stripe and Link receive your payment details and billing email address and handle them under their own privacy policies. We do not store your card number.",
     "Apple handles billing for purchases made in the iOS app. If you subscribe on our website, Stripe handles that payment, and we still never see or store your card number.",
     "For any user we know to be under 18, we do not sell their personal data, share it for cross-context behavioral advertising, use it for targeted advertising, or use it for profiling in furtherance of decisions that produce legal or similarly significant effects.",
     "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
@@ -80,8 +80,8 @@ describe("privacy policy fit wording", () => {
 
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
-  it("is dated the day the address-suggestion disclosure was added", () => {
-    expect(policyText).toContain("Last Updated: December 10, 2026");
+  it("is dated the day Apple, Stripe (with Link) and RevenueCat were named by platform (web#2158)", () => {
+    expect(policyText).toContain("Last Updated: December 14, 2026");
   });
 
   it.each([
@@ -98,6 +98,9 @@ describe("privacy policy copy: payment parties (landing#138)", () => {
     "Payment card or bank details. We never see or store your payment card number. Apple handles billing for purchases made in the iOS app.",
     "We use RevenueCat to manage subscriptions. It receives your account ID, your purchase history and subscription status, the purchase receipt, a device identifier, and your IP address, device model and operating system version. RevenueCat uses this data on our behalf to validate purchases and prevent fraud, to unlock your subscription, and to give us subscription analytics. It does not use it to track you or for advertising.",
     "Apple is the billing party for purchases in the iOS app and handles payment under its own privacy policy.",
+    "RevenueCat also manages subscription status for website purchases. For those it receives purchase and subscription information, never your card number.",
+    "If a parent buys a subscription in the iOS app or on our website, we and RevenueCat receive your purchase history, subscription status, and purchase receipt, linked to your account.",
+    "Apple (billing for iOS purchases) and Stripe, including Link (billing for website purchases), handle payment under their own privacy policies, as described in Section 5.",
     "Only parents and guardians can buy a subscription. Athletes do not create a RevenueCat customer record.",
     "RevenueCat delete your customer record, and the account is not deleted until they have.",
     "After your account is deleted we keep a record of subscription events (event type, dates, Apple's transaction ID and refund status), no longer linked to your account, so refunds and renewals stay correct.",

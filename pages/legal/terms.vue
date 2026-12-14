@@ -343,9 +343,7 @@
           <p>
             Upon termination, your right to use the Service will immediately
             cease. Your data will be handled in accordance with our
-            <NuxtLink
-              to="/legal/privacy"
-              class="text-blue-600 hover:underline"
+            <NuxtLink to="/legal/privacy" class="text-blue-600 hover:underline"
               >Privacy Policy</NuxtLink
             >
             retention schedule. You may also delete your own account at any time
@@ -453,9 +451,7 @@
             If any provision of these Terms is held to be invalid, illegal, or
             unenforceable, the remaining provisions shall continue in full force
             and effect. These Terms, together with the
-            <NuxtLink
-              to="/legal/privacy"
-              class="text-blue-600 hover:underline"
+            <NuxtLink to="/legal/privacy" class="text-blue-600 hover:underline"
               >Privacy Policy</NuxtLink
             >, constitute the entire agreement between you and The Recruiting
             Compass with respect to the Service and supersede all prior
@@ -528,12 +524,13 @@
         <section class="mb-8">
           <h2>22. Subscriptions and Payments</h2>
           <p>
-            <strong>(a) Founding Families.</strong> A family account created on
-            or before January 31, 2027 (Eastern Time) is a "Founding Family." A
-            Founding Family keeps full access at no charge for as long as the
-            family account stays active and we offer the Service. A family
-            account that is deleted and created again after January 31, 2027 is
-            not a Founding Family.
+            <strong>(a) Founding Families.</strong> A family account that has a
+            parent or guardian who was a member of a family account on or before
+            January 31, 2027 (Eastern Time) is a "Founding Family." A Founding
+            Family keeps full access at no charge for as long as the family
+            account stays active and we offer the Service. A family account that
+            is deleted and created again after January 31, 2027 is not a
+            Founding Family.
           </p>
           <p>
             <strong>(b) Who can subscribe.</strong> Only a parent or guardian
@@ -547,10 +544,10 @@
             rounded to the nearest App Store price. Plans cover one or two
             players. For three or more players, email
             support@therecruitingcompass.com and we will work out a plan with
-            you. If one of your players is already covered as a Founding
-            Family, you pay only the added-player price for the others.
-            The plan, price, and billing period are shown before you confirm,
-            and that is the price you pay.
+            you. A family that has, or later gains, a Founding Family parent
+            stays free, including any players added to it. The plan, price, and
+            billing period are shown before you confirm, and that is the price
+            you pay.
           </p>
           <p>
             <strong>(d) Automatic renewal.</strong> A subscription renews
@@ -567,11 +564,36 @@
             at least 24 hours before the current period ends.
           </p>
           <p>
-            If you subscribe on our website, the purchase is processed by our
-            payment processor, Stripe, and you are charged when you confirm the
+            If you subscribe on our website, the purchase is handled by Stripe,
+            as described below, and you are charged when you confirm the
             purchase. You can cancel a website subscription at any time from the
             Plan page of your account.
           </p>
+          <p>
+            <strong>Who handles your payment.</strong> It depends on where you
+            subscribe:
+          </p>
+          <ul>
+            <li>
+              <strong>iOS app:</strong> Apple is the seller and billing party.
+              Your Apple ID is charged, and you manage, cancel, and ask for
+              refunds through Apple.
+            </li>
+            <li>
+              <strong>Our website:</strong> Stripe, through Stripe Managed
+              Payments, is the merchant of record: it sells you the
+              subscription, charges your payment method, handles sales tax, and
+              sends your receipts. Checkout may offer Link, Stripe's
+              saved-payment option, and your purchase may appear as "Sold
+              through Link." You can also contact Link support about a payment.
+            </li>
+            <li>
+              <strong>Subscription status:</strong> RevenueCat manages your
+              subscription status for iOS and website subscriptions, so your
+              plan works on both. It receives purchase and subscription
+              information, never your card number.
+            </li>
+          </ul>
           <p>
             <strong>(f) Refunds.</strong> Refunds for App Store purchases are
             governed by Apple's policies, and you request them from Apple. We
@@ -590,11 +612,11 @@
             profile is not available until a subscription is active.
           </p>
           <p>
-            <strong>(h) Price changes.</strong> Whether you subscribe through
-            our website or the App Store, we will give existing subscribers at
-            least 30 days' notice before a price change takes effect. Apple may
-            also ask you to agree to a price increase before it applies to an
-            App Store subscription.
+            <strong>(h) Price changes.</strong> We will give existing
+            subscribers notice of a price change as required by law and, for App
+            Store subscriptions, by Apple's rules. For subscriptions bought on
+            our website, we will give at least 30 days' notice before a price
+            change takes effect.
           </p>
           <p>
             <strong>(i) Your data.</strong> We do not delete your data when a
