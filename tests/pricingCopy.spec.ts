@@ -16,7 +16,7 @@ const forbidden = [
 
 describe("pricing copy is consistent", () => {
   const faqAnswer =
-    "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per player: $99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
+    "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per player: $99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
 
   it("FAQ answer is the shared canonical copy", () => {
     expect(read("data/faqs.ts")).toContain(faqAnswer);
@@ -40,12 +40,19 @@ describe("pricing copy is consistent", () => {
     expect(read("data/faqs.ts")).toContain(dated);
   });
 
-  it("price copy is per family and free of forbidden wording in FAQ data and CTA", () => {
+  it("price copy covers one and two players and is free of forbidden wording in FAQ data and CTA", () => {
     const price =
-      "$99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
+      "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
     expect(read("data/faqs.ts")).toContain(price);
     const cta = read("components/sections/CtaSection.vue").replace(/\s+/g, " ");
-    expect(cta).toContain(price);
+    const ctaPrice =
+      "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players.";
+    expect(cta).toContain(ctaPrice);
+    expect(cta).not.toMatch(/\$49|sibling's family/);
+    // Both the founding-open and founding-closed variants carry the price.
+    const count = (text: string, part: string) => text.split(part).length - 1;
+    expect(count(read("data/faqs.ts"), price)).toBe(2);
+    expect(count(cta, ctaPrice)).toBe(2);
     for (const text of [read("data/faqs.ts"), cta]) {
       for (const pattern of forbidden) expect(text).not.toMatch(pattern);
     }
@@ -71,7 +78,9 @@ describe("pricing copy is consistent", () => {
     for (const file of ["data/faqs.ts", "components/sections/CtaSection.vue"]) {
       const src = read(file);
       expect(src).not.toContain("for the whole family");
-      expect(src).not.toMatch(/more than one athlete\.|can also track more than one athlete/);
+      expect(src).not.toMatch(
+        /more than one athlete\.|can also track more than one athlete/,
+      );
     }
   });
 

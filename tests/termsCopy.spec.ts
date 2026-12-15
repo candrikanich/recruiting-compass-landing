@@ -53,16 +53,15 @@ describe("terms of service matches the web app's", () => {
     "Athletes aged 13 to 17 may use the Service only with the consent and supervision of a parent or legal guardian.",
     "Your right to opt out:",
     "Only a parent or guardian who is 18 or older can buy a subscription.",
-    "Last Updated: December 14, 2026",
-    "each added player adds $49/year or $6.50/month, rounded to the nearest App Store price.",
-    "Plans cover one or two players. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
+    "Last Updated: December 15, 2026",
+    "A subscription is priced by the number of players it covers. One player costs $99/year or $12.99/month. Two players cost $147.99/year or $19.49/month. These are US prices. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
     'A family account created on or before January 31, 2027 (Eastern Time) is a "Founding Family." A family account created later also becomes a Founding Family when a parent or guardian joins it who, at that time, is a parent or guardian in a Founding Family they joined on or before that date.',
     "A Founding Family, as described in (a), stays free, including any players added to it.",
     "You can cancel a website subscription at any time through Link, and from the Plan page of your account once that page supports website subscriptions.",
     "If you subscribe on our website, the purchase is handled by Stripe, as described below, and you are charged when you confirm the purchase.",
     "Who handles your payment. It depends on where you subscribe:",
     "iOS app: Apple is the seller and billing party. Your Apple ID is charged, and you manage, cancel, and ask for refunds through Apple.",
-    'Our website: Your subscription to The Recruiting Compass is sold through Link, Stripe\'s secure checkout. Stripe, through Stripe Managed Payments, is the merchant of record: it charges your payment method, handles sales tax, and sends your receipts. Your receipt and card statement will show Link (for example, "LINK.COM*" followed by a descriptor). For help with a payment or refund, contact us at support@therecruitingcompass.com first. You can also contact Link support.',
+    'Our website, when available: Your subscription to The Recruiting Compass is sold through Link, Stripe\'s secure checkout. Stripe, through Stripe Managed Payments, is the merchant of record: it charges your payment method, handles sales tax, and sends your receipts. Your receipt and card statement will show Link (for example, "LINK.COM*" followed by a descriptor). For help with a payment or refund, contact us at support@therecruitingcompass.com first. You can also contact Link support.',
     "Subscription status: RevenueCat manages your subscription status for iOS and website subscriptions, so your plan works on both. It receives purchase and subscription information, never your card number.",
     "For purchases made on our website, contact us at support@therecruitingcompass.com and we will handle your refund. You can also contact Link support.",
     "We will give existing subscribers notice of a price change as required by law and, for App Store subscriptions, by Apple's rules. For subscriptions bought on our website, we will give at least 30 days' notice before a price change takes effect.",
@@ -81,5 +80,67 @@ describe("terms of service matches the web app's", () => {
     "We handle refunds for purchases made on our website.",
   ])("no longer says: %s", (old) => {
     expect(termsText).not.toContain(old);
+  });
+});
+
+// Terms round 2 (web#2212): the same sentences, word for word, as the web
+// app's termsRound2.spec.ts. Changing one here means changing it there.
+describe("terms of service round 2 matches the web app's (web#2212)", () => {
+  const rendered = termsText.replace(/ ([.,;:])/g, "$1");
+
+  it.each([
+    'By accessing and using The Recruiting Compass website, iOS app, and related services (the "Service")',
+    "Some states do not allow limits on implied warranties, so some of these limits may not apply to you.",
+    "Some states do not allow limits on certain damages or liability, so some of these limits may not apply to you.",
+    "For price changes, the notice terms in Section 22(h) control over this section.",
+    "Minors: A parent or guardian may opt a minor out of this arbitration agreement and class-action waiver in the same way, on the minor's behalf, within 30 days of first accepting these Terms for the minor.",
+    "Court for intellectual property. Either party may ask a court for an injunction to stop misuse of its intellectual property, without first going through informal resolution or arbitration.",
+    "If you delete your account, we delete your personal data within 30 days of your request. You can cancel the deletion during those 30 days. Information you added for a family that still has other members stays with that family. Deleting your account does not cancel an App Store subscription. Cancel it in your Apple ID settings first.",
+    "Public player profile. If your family publishes a player profile, anyone who has its link can see it, without an account. Publish only what you are comfortable sharing. A parent or the player can unpublish the profile in the app while your family account can make changes. Deleting the player's account also takes it down.",
+    "Contact form. A coach or other visitor can send a message through the contact form on a public player profile. We receive and store that message, and pass it to the player's family through the Service.",
+    "We send promotional emails, such as product updates, recruiting tips, and information about paid features, only to adults who opt in. We do not send them to anyone under 18. You can turn them on or off in your account settings, or use the unsubscribe link in any such email.",
+    "Reminders and digests are non-transactional emails. They include follow-up reminders, event alerts, deadline alerts, and the weekly digest. They are on until you turn them off. Deadline alerts and the weekly digest have switches in your account settings, and the weekly digest also has an unsubscribe link. Follow-up reminders and event alerts have no unsubscribe link. Turning off their switch under Settings → Notifications stops both the app notification and the email.",
+    "arising out of: (a) your breach of these Terms; (b) your misuse of the Service; or (c) your infringement of any intellectual property or other rights of any third party through your use of the Service.",
+    "Cancelling a website subscription takes effect at the end of the period you already paid for.",
+    "you can view and export your data but cannot add or change it.",
+    "(i) Your data. When a subscription lapses, your data stays. You can still view it, export it, or delete your account. Section 14 continues to apply.",
+    "(j) Closing your account. If we close your account without cause, we will refund the unused part of any website subscription you paid for. App Store refunds go through Apple.",
+    "23. Additional Terms for the iOS App These terms apply only if you use the iOS app.",
+    "Who the agreement is with: These Terms are between you and The Recruiting Compass LLC, not Apple. We are solely responsible for the iOS app and its content.",
+    "License: Your license to use the iOS app cannot be transferred. You may use it only on Apple-branded products that you own or control, as the App Store Usage Rules allow.",
+    "Support: We are responsible for support and maintenance of the iOS app. Apple has no duty to provide either.",
+    "Warranty: If the iOS app does not meet a warranty that applies, you may tell Apple, and Apple will refund the purchase price of the app, if any. Apple has no other warranty duty for the iOS app.",
+    "Claims: We, not Apple, are responsible for claims about the iOS app, such as product liability, legal or regulatory compliance, and consumer protection. We, not Apple, are also responsible for investigating and defending a third-party claim that the iOS app infringes intellectual property.",
+    'Export and sanctions: By using the iOS app, you confirm that you are not in a country the U.S. government has embargoed or designated as a "terrorist supporting" country, and that you are not on any U.S. government list of prohibited or restricted parties.',
+    "Contact: Questions, complaints, or claims about the iOS app go to The Recruiting Compass LLC, 34125 Center Ridge Rd #1012, North Ridgeville, OH 44039, or support@therecruitingcompass.com.",
+    "Other agreements: When you use the iOS app, you must also follow any other agreements that apply to you, such as your wireless data service agreement.",
+    "Apple as a third party: Apple and its subsidiaries are third-party beneficiaries of these Terms as they apply to the iOS app. Once you accept these Terms, Apple may enforce them against you.",
+    "24. Contact Information",
+  ])("states: %s", (sentence) => {
+    expect(rendered).toContain(sentence);
+  });
+
+  it.each([
+    "website and services",
+    "public athlete profile is not available",
+    "You may opt out of non-transactional emails",
+    "in any way connected with",
+    "your access to or use of the Service",
+    "23. Contact Information",
+    "Our website: Your subscription",
+    "You can also use the unsubscribe link in any such email.",
+    "no email switch",
+    "To stop them, contact support@therecruitingcompass.com",
+    "each added player costs less than the first",
+    "As a guide, one player costs",
+    "rounded to the nearest App Store price",
+    "$49/year",
+    "Deleting your account also takes it down.",
+  ])("no longer says: %s", (old) => {
+    expect(rendered).not.toContain(old);
+  });
+
+  it("never says TRC", () => {
+    expect(rendered).not.toMatch(/\bTRC\b/);
   });
 });

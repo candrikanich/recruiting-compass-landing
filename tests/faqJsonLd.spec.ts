@@ -22,7 +22,7 @@ const openSentence = dated;
 const closedSentence =
   "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life";
 const price =
-  "$99/year or $12.99/month for a player's family, and $49/year or $6.50/month for each sibling's family.";
+  "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
 
 // Each build runs with Date.now pinned (tests/helpers/fixedNow.mjs) so the
 // result does not depend on the day CI runs. Reads the prerendered page so a

@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 14, 2026
+          <strong>Last Updated:</strong> December 15, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -27,10 +27,10 @@
         <section class="mb-8">
           <h2>1. Agreement to Terms</h2>
           <p>
-            By accessing and using The Recruiting Compass website and services
-            (the "Service"), you agree to be bound by these Terms and
-            Conditions. If you do not agree to abide by the above, please do not
-            use this service.
+            By accessing and using The Recruiting Compass website, iOS app, and
+            related services (the "Service"), you agree to be bound by these
+            Terms and Conditions. If you do not agree to abide by the above,
+            please do not use this service.
           </p>
           <p>
             <strong>If you are under 18 years of age</strong>, you may use the
@@ -88,6 +88,10 @@
             non-infringement of intellectual property or other violation of
             rights.
           </p>
+          <p>
+            Some states do not allow limits on implied warranties, so some of
+            these limits may not apply to you.
+          </p>
         </section>
 
         <section class="mb-8">
@@ -107,6 +111,10 @@
             shall not exceed the greater of (a) $100.00 USD or (b) the total
             amount you paid to The Recruiting Compass in the twelve (12) months
             preceding the claim.
+          </p>
+          <p>
+            Some states do not allow limits on certain damages or liability, so
+            some of these limits may not apply to you.
           </p>
         </section>
 
@@ -148,6 +156,10 @@
             For minor, non-material changes (such as clarifications or
             formatting updates), the updated Terms are effective immediately
             upon posting.
+          </p>
+          <p>
+            For price changes, the notice terms in Section 22(h) control over
+            this section.
           </p>
         </section>
 
@@ -328,6 +340,18 @@
             include your name and the email address associated with your
             account. Opting out will not affect any other part of these Terms.
           </p>
+          <p>
+            <strong>Minors:</strong> A parent or guardian may opt a minor out of
+            this arbitration agreement and class-action waiver in the same way,
+            on the minor's behalf, within 30 days of first accepting these Terms
+            for the minor.
+          </p>
+          <p>
+            <strong>Court for intellectual property.</strong> Either party may
+            ask a court for an injunction to stop misuse of its intellectual
+            property, without first going through informal resolution or
+            arbitration.
+          </p>
           <!-- TODO(attorney): confirm arbitration seat, fee allocation, mass-arbitration handling, and that the 30-day opt-out mechanism is sufficient under AAA Consumer Rules / FAA. -->
         </section>
 
@@ -349,6 +373,14 @@
             retention schedule. You may also delete your own account at any time
             through your account settings.
           </p>
+          <p>
+            If you delete your account, we delete your personal data within 30
+            days of your request. You can cancel the deletion during those 30
+            days. Information you added for a family that still has other
+            members stays with that family. Deleting your account does not
+            cancel an App Store subscription. Cancel it in your Apple ID
+            settings first.
+          </p>
         </section>
 
         <section class="mb-8">
@@ -360,6 +392,20 @@
             Recruiting Compass a limited, non-exclusive license to store,
             display, and process your User Content solely to provide and improve
             the Service.
+          </p>
+          <p>
+            <strong>Public player profile.</strong> If your family publishes a
+            player profile, anyone who has its link can see it, without an
+            account. Publish only what you are comfortable sharing. A parent or
+            the player can unpublish the profile in the app while your family
+            account can make changes. Deleting the player's account also takes
+            it down.
+          </p>
+          <p>
+            <strong>Contact form.</strong> A coach or other visitor can send a
+            message through the contact form on a public player profile. We
+            receive and store that message, and pass it to the player's family
+            through the Service.
           </p>
           <p>
             School, program, and institutional data sourced from the U.S.
@@ -422,12 +468,21 @@
             active.
           </p>
           <p>
-            You may also receive non-transactional emails such as product
-            updates, recruiting tips and educational content, and (when
-            applicable) promotional information about paid features. You may opt
-            out of non-transactional emails at any time by clicking the
-            unsubscribe link in any such email or by updating your preferences
-            in your account settings.
+            We send promotional emails, such as product updates, recruiting
+            tips, and information about paid features, only to adults who opt
+            in. We do not send them to anyone under 18. You can turn them on or
+            off in your account settings, or use the unsubscribe link in any
+            such email.
+          </p>
+          <p>
+            Reminders and digests are non-transactional emails. They include
+            follow-up reminders, event alerts, deadline alerts, and the weekly
+            digest. They are on until you turn them off. Deadline alerts and the
+            weekly digest have switches in your account settings, and the weekly
+            digest also has an unsubscribe link. Follow-up reminders and event
+            alerts have no unsubscribe link. Turning off their switch under
+            Settings → Notifications stops both the app notification and the
+            email.
           </p>
         </section>
 
@@ -438,10 +493,9 @@
             Compass and its officers, directors, employees, contractors, and
             agents from and against any and all claims, liabilities, damages,
             losses, and expenses (including reasonable attorneys' fees) arising
-            out of or in any way connected with: (a) your access to or use of
-            the Service; (b) your violation of these Terms; or (c) your
-            infringement of any intellectual property or other rights of any
-            third party.
+            out of: (a) your breach of these Terms; (b) your misuse of the
+            Service; or (c) your infringement of any intellectual property or
+            other rights of any third party through your use of the Service.
           </p>
         </section>
 
@@ -540,11 +594,9 @@
           </p>
           <p>
             <strong>(c) Plans and prices.</strong> A subscription is priced by
-            the number of players it covers, and each added player costs less
-            than the first. As a guide, one player costs $99/year or
-            $12.99/month, and each added player adds $49/year or $6.50/month,
-            rounded to the nearest App Store price. Plans cover one or two
-            players. For three or more players, email
+            the number of players it covers. One player costs $99/year or
+            $12.99/month. Two players cost $147.99/year or $19.49/month. These
+            are US prices. For three or more players, email
             support@therecruitingcompass.com and we will work out a plan with
             you. A Founding Family, as described in (a), stays free, including
             any players added to it. The plan, price, and billing period are
@@ -569,7 +621,8 @@
             as described below, and you are charged when you confirm the
             purchase. You can cancel a website subscription at any time through
             Link, and from the Plan page of your account once that page supports
-            website subscriptions.
+            website subscriptions. Cancelling a website subscription takes
+            effect at the end of the period you already paid for.
           </p>
           <p>
             <strong>Who handles your payment.</strong> It depends on where you
@@ -582,14 +635,15 @@
               refunds through Apple.
             </li>
             <li>
-              <strong>Our website:</strong> Your subscription to The Recruiting
-              Compass is sold through Link, Stripe's secure checkout. Stripe,
-              through Stripe Managed Payments, is the merchant of record: it
-              charges your payment method, handles sales tax, and sends your
-              receipts. Your receipt and card statement will show Link (for
-              example, "LINK.COM*" followed by a descriptor). For help with a
-              payment or refund, contact us at support@therecruitingcompass.com
-              first. You can also contact Link support.
+              <strong>Our website, when available:</strong> Your subscription to
+              The Recruiting Compass is sold through Link, Stripe's secure
+              checkout. Stripe, through Stripe Managed Payments, is the merchant
+              of record: it charges your payment method, handles sales tax, and
+              sends your receipts. Your receipt and card statement will show
+              Link (for example, "LINK.COM*" followed by a descriptor). For help
+              with a payment or refund, contact us at
+              support@therecruitingcompass.com first. You can also contact Link
+              support.
             </li>
             <li>
               <strong>Subscription status:</strong> RevenueCat manages your
@@ -614,8 +668,7 @@
             at least 30 days. A trial needs no payment details and does not turn
             into a paid subscription by itself. When a trial or subscription
             ends, your family account becomes read-only: you can view and export
-            your data but cannot add or change it, and your public athlete
-            profile is not available until a subscription is active.
+            your data but cannot add or change it.
           </p>
           <p>
             <strong>(h) Price changes.</strong> We will give existing
@@ -625,13 +678,81 @@
             change takes effect.
           </p>
           <p>
-            <strong>(i) Your data.</strong> We do not delete your data when a
-            subscription lapses. Section 14 continues to apply.
+            <strong>(i) Your data.</strong> When a subscription lapses, your
+            data stays. You can still view it, export it, or delete your
+            account. Section 14 continues to apply.
+          </p>
+          <p>
+            <strong>(j) Closing your account.</strong> If we close your account
+            without cause, we will refund the unused part of any website
+            subscription you paid for. App Store refunds go through Apple.
           </p>
         </section>
 
         <section class="mb-8">
-          <h2>23. Contact Information</h2>
+          <h2>23. Additional Terms for the iOS App</h2>
+          <p>These terms apply only if you use the iOS app.</p>
+          <ul>
+            <li>
+              <strong>Who the agreement is with:</strong> These Terms are
+              between you and The Recruiting Compass LLC, not Apple. We are
+              solely responsible for the iOS app and its content.
+            </li>
+            <li>
+              <strong>License:</strong> Your license to use the iOS app cannot
+              be transferred. You may use it only on Apple-branded products that
+              you own or control, as the App Store Usage Rules allow.
+            </li>
+            <li>
+              <strong>Support:</strong> We are responsible for support and
+              maintenance of the iOS app. Apple has no duty to provide either.
+            </li>
+            <li>
+              <strong>Warranty:</strong> If the iOS app does not meet a warranty
+              that applies, you may tell Apple, and Apple will refund the
+              purchase price of the app, if any. Apple has no other warranty
+              duty for the iOS app.
+            </li>
+            <li>
+              <strong>Claims:</strong> We, not Apple, are responsible for claims
+              about the iOS app, such as product liability, legal or regulatory
+              compliance, and consumer protection. We, not Apple, are also
+              responsible for investigating and defending a third-party claim
+              that the iOS app infringes intellectual property.
+            </li>
+            <li>
+              <strong>Export and sanctions:</strong> By using the iOS app, you
+              confirm that you are not in a country the U.S. government has
+              embargoed or designated as a "terrorist supporting" country, and
+              that you are not on any U.S. government list of prohibited or
+              restricted parties.
+            </li>
+            <li>
+              <strong>Contact:</strong> Questions, complaints, or claims about
+              the iOS app go to The Recruiting Compass LLC, 34125 Center Ridge
+              Rd #1012, North Ridgeville, OH 44039, or
+              <a
+                href="mailto:support@therecruitingcompass.com"
+                class="text-blue-600 hover:underline"
+                >support@therecruitingcompass.com</a
+              >.
+            </li>
+            <li>
+              <strong>Other agreements:</strong> When you use the iOS app, you
+              must also follow any other agreements that apply to you, such as
+              your wireless data service agreement.
+            </li>
+            <li>
+              <strong>Apple as a third party:</strong> Apple and its
+              subsidiaries are third-party beneficiaries of these Terms as they
+              apply to the iOS app. Once you accept these Terms, Apple may
+              enforce them against you.
+            </li>
+          </ul>
+        </section>
+
+        <section class="mb-8">
+          <h2>24. Contact Information</h2>
           <p>
             If you have any questions about these Terms and Conditions, please
             contact us:

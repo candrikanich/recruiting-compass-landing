@@ -51,7 +51,7 @@ describe("FAQ cost answer", () => {
     );
     expect(answer).toContain("30-day free trial with no card required");
     expect(answer).toContain("read-only until you subscribe");
-    expect(answer).toContain("$49/year or $6.50/month");
+    expect(answer).toContain("$147.99/year or $19.49/month");
     expect(answer).not.toContain("It's free right now");
     expect(answer).not.toContain("signs up by January 31, 2027");
   });
