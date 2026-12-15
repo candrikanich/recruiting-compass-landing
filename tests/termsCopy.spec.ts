@@ -97,10 +97,10 @@ describe("terms of service round 2 matches the web app's (web#2212)", () => {
     "Minors: A parent or guardian may opt a minor out of this arbitration agreement and class-action waiver in the same way, on the minor's behalf, within 30 days of first accepting these Terms for the minor.",
     "Court for intellectual property. Either party may ask a court for an injunction to stop misuse of its intellectual property, without first going through informal resolution or arbitration.",
     "If you delete your account, we delete your personal data within 30 days of your request. You can cancel the deletion during those 30 days. Information you added for a family that still has other members stays with that family. Deleting your account does not cancel an App Store subscription. Cancel it in your Apple ID settings first.",
-    "Public player profile. If your family publishes a player profile, anyone who has its link can see it, without an account. Publish only what you are comfortable sharing. You can unpublish the profile in the app while your family account can make changes. Deleting your account also takes it down.",
+    "Public player profile. If your family publishes a player profile, anyone who has its link can see it, without an account. Publish only what you are comfortable sharing. A parent or the player can unpublish the profile in the app while your family account can make changes. Deleting the player's account also takes it down.",
     "Contact form. A coach or other visitor can send a message through the contact form on a public player profile. We receive and store that message, and pass it to the player's family through the Service.",
     "We send promotional emails, such as product updates, recruiting tips, and information about paid features, only to adults who opt in. We do not send them to anyone under 18. You can turn them on or off in your account settings, or use the unsubscribe link in any such email.",
-    "Reminders and digests, such as deadline alerts and the weekly digest, are non-transactional emails. They are on until you turn them off in your account settings. You can also use the unsubscribe link in any such email.",
+    "Reminders and digests are non-transactional emails. They include follow-up reminders, event alerts, deadline alerts, and the weekly digest. They are on until you turn them off. Deadline alerts and the weekly digest have switches in your account settings, and the weekly digest also has an unsubscribe link. Follow-up reminders and event alerts have no unsubscribe link and no email switch. To stop them, contact support@therecruitingcompass.com.",
     "arising out of: (a) your breach of these Terms; (b) your misuse of the Service; or (c) your infringement of any intellectual property or other rights of any third party through your use of the Service.",
     "Cancelling a website subscription takes effect at the end of the period you already paid for.",
     "you can view and export your data but cannot add or change it.",
@@ -108,11 +108,13 @@ describe("terms of service round 2 matches the web app's (web#2212)", () => {
     "(j) Closing your account. If we close your account without cause, we will refund the unused part of any website subscription you paid for. App Store refunds go through Apple.",
     "23. Additional Terms for the iOS App These terms apply only if you use the iOS app.",
     "Who the agreement is with: These Terms are between you and The Recruiting Compass LLC, not Apple. We are solely responsible for the iOS app and its content.",
+    "License: Your license to use the iOS app cannot be transferred. You may use it only on Apple-branded products that you own or control, as the App Store Usage Rules allow.",
     "Support: We are responsible for support and maintenance of the iOS app. Apple has no duty to provide either.",
     "Warranty: If the iOS app does not meet a warranty that applies, you may tell Apple, and Apple will refund the purchase price of the app, if any. Apple has no other warranty duty for the iOS app.",
     "Claims: We, not Apple, are responsible for claims about the iOS app, such as product liability, legal or regulatory compliance, and consumer protection. We, not Apple, are also responsible for investigating and defending a third-party claim that the iOS app infringes intellectual property.",
     'Export and sanctions: By using the iOS app, you confirm that you are not in a country the U.S. government has embargoed or designated as a "terrorist supporting" country, and that you are not on any U.S. government list of prohibited or restricted parties.',
     "Contact: Questions, complaints, or claims about the iOS app go to The Recruiting Compass LLC, 34125 Center Ridge Rd #1012, North Ridgeville, OH 44039, or support@therecruitingcompass.com.",
+    "Other agreements: When you use the iOS app, you must also follow any other agreements that apply to you, such as your wireless data service agreement.",
     "Apple as a third party: Apple and its subsidiaries are third-party beneficiaries of these Terms as they apply to the iOS app. Once you accept these Terms, Apple may enforce them against you.",
     "24. Contact Information",
   ])("states: %s", (sentence) => {
@@ -127,6 +129,8 @@ describe("terms of service round 2 matches the web app's (web#2212)", () => {
     "your access to or use of the Service",
     "23. Contact Information",
     "Our website: Your subscription",
+    "You can also use the unsubscribe link in any such email.",
+    "Deleting your account also takes it down.",
   ])("no longer says: %s", (old) => {
     expect(rendered).not.toContain(old);
   });

@@ -396,9 +396,10 @@
           <p>
             <strong>Public player profile.</strong> If your family publishes a
             player profile, anyone who has its link can see it, without an
-            account. Publish only what you are comfortable sharing. You can
-            unpublish the profile in the app while your family account can make
-            changes. Deleting your account also takes it down.
+            account. Publish only what you are comfortable sharing. A parent or
+            the player can unpublish the profile in the app while your family
+            account can make changes. Deleting the player's account also takes
+            it down.
           </p>
           <p>
             <strong>Contact form.</strong> A coach or other visitor can send a
@@ -474,10 +475,13 @@
             such email.
           </p>
           <p>
-            Reminders and digests, such as deadline alerts and the weekly
-            digest, are non-transactional emails. They are on until you turn
-            them off in your account settings. You can also use the unsubscribe
-            link in any such email.
+            Reminders and digests are non-transactional emails. They include
+            follow-up reminders, event alerts, deadline alerts, and the weekly
+            digest. They are on until you turn them off. Deadline alerts and the
+            weekly digest have switches in your account settings, and the weekly
+            digest also has an unsubscribe link. Follow-up reminders and event
+            alerts have no unsubscribe link and no email switch. To stop them,
+            contact support@therecruitingcompass.com.
           </p>
         </section>
 
@@ -696,6 +700,11 @@
               solely responsible for the iOS app and its content.
             </li>
             <li>
+              <strong>License:</strong> Your license to use the iOS app cannot
+              be transferred. You may use it only on Apple-branded products that
+              you own or control, as the App Store Usage Rules allow.
+            </li>
+            <li>
               <strong>Support:</strong> We are responsible for support and
               maintenance of the iOS app. Apple has no duty to provide either.
             </li>
@@ -728,6 +737,11 @@
                 class="text-blue-600 hover:underline"
                 >support@therecruitingcompass.com</a
               >.
+            </li>
+            <li>
+              <strong>Other agreements:</strong> When you use the iOS app, you
+              must also follow any other agreements that apply to you, such as
+              your wireless data service agreement.
             </li>
             <li>
               <strong>Apple as a third party:</strong> Apple and its

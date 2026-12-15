@@ -226,7 +226,9 @@
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">Other Emails We Send</h3>
           <p>
-            These emails are not marketing. Each one has an unsubscribe link.
+            These emails are not marketing. The weekly digest, the onboarding
+            reminder, and trial notices have an unsubscribe link. Follow-up
+            reminders and event alerts do not.
           </p>
           <ul>
             <li>
@@ -236,6 +238,13 @@
             <li>
               <strong>Weekly digest:</strong> Sent to players, on by default.
               Turn it off with the switch under Settings → Notifications.
+            </li>
+            <li>
+              <strong>Follow-up reminders and event alerts:</strong> Sent to
+              players, on by default. These emails have no unsubscribe link and
+              no email switch. The switches for them under Settings →
+              Notifications control app notifications only. To stop the emails,
+              contact support@therecruitingcompass.com.
             </li>
             <li>
               <strong>Onboarding reminder:</strong> One email, 3 to 7 days after
@@ -251,8 +260,9 @@
           </ul>
           <p>
             Players include those under 18, so these emails can reach minors.
-            Unsubscribing stops them. We still send emails about your account,
-            such as email verification and security notices.
+            Using an unsubscribe link stops the emails that carry one. We still
+            send emails about your account, such as email verification and
+            security notices.
           </p>
           <p>
             When you opt in or out, we record your choice, when you made it, and
