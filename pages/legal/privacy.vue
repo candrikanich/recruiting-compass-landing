@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 14, 2026
+          <strong>Last Updated:</strong> December 15, 2026
         </p>
 
         <section class="mb-8">
@@ -223,6 +223,37 @@
             alerts, and the weekly digest. Deadline alerts and the weekly digest
             have their own switches under Settings → Notifications.
           </p>
+
+          <h3 class="mt-6 mb-3 text-lg font-semibold">Other Emails We Send</h3>
+          <p>
+            These emails are not marketing. Each one has an unsubscribe link.
+          </p>
+          <ul>
+            <li>
+              <strong>Deadline alerts:</strong> Sent to players, on by default.
+              Turn them off with the switch under Settings → Notifications.
+            </li>
+            <li>
+              <strong>Weekly digest:</strong> Sent to players, on by default.
+              Turn it off with the switch under Settings → Notifications.
+            </li>
+            <li>
+              <strong>Onboarding reminder:</strong> One email, 3 to 7 days after
+              signup, to a player or parent who has finished less than half of
+              the getting-started checklist. It has no switch in Settings.
+            </li>
+            <li>
+              <strong>Trial notices:</strong> Sent when a family's free trial
+              starts, as it nears its end, and when it ends. They go to one
+              parent in the family, or to the first member added if the family
+              has no parent. They have no switch in Settings.
+            </li>
+          </ul>
+          <p>
+            Players include those under 18, so these emails can reach minors.
+            Unsubscribing stops them. We still send emails about your account,
+            such as email verification and security notices.
+          </p>
           <p>
             When you opt in or out, we record your choice, when you made it, and
             where you made it (for example, at signup, in Settings, or through
@@ -362,12 +393,13 @@
             </li>
             <li>
               <strong>Deleted accounts:</strong> Following an account deletion
-              request, your personal data is purged within 30 days. You may
-              cancel a deletion request within that 30-day window. When the
-              account is deleted, we also have PostHog delete your analytics
-              profile, Resend remove you from our email list, and RevenueCat
-              delete your customer record, and the account is not deleted until
-              they have.
+              request, your personal data is deleted within 30 days of your
+              request. You may cancel a deletion request within that 30-day
+              window. Information you added for a family that still has other
+              members stays with that family. When the account is deleted, we
+              also have PostHog delete your analytics profile, Resend remove you
+              from our email list, and RevenueCat delete your customer record,
+              and the account is not deleted until they have.
             </li>
             <li>
               <strong>Forwarded emails:</strong> We keep the full original email

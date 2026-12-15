@@ -81,7 +81,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day Apple, Stripe (with Link) and RevenueCat were named by platform (web#2158)", () => {
-    expect(policyText).toContain("Last Updated: December 14, 2026");
+    expect(policyText).toContain("Last Updated: December 15, 2026");
   });
 
   it.each([
@@ -132,5 +132,28 @@ describe("privacy policy copy: public profile and visitors", () => {
     "along with their IP address and user agent to prevent spam.",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
+  });
+});
+
+// Same sentences as the web app's privacyCopy.spec.ts (web#2212); keep identical.
+describe("privacy policy deletion and non-marketing emails match the web app's (web#2212)", () => {
+  it.each([
+    "your personal data is deleted within 30 days of your request.",
+    "Information you added for a family that still has other members stays with that family.",
+    "Other Emails We Send",
+    "These emails are not marketing. Each one has an unsubscribe link.",
+    "Deadline alerts: Sent to players, on by default. Turn them off with the switch under Settings → Notifications.",
+    "Weekly digest: Sent to players, on by default. Turn it off with the switch under Settings → Notifications.",
+    "Onboarding reminder: One email, 3 to 7 days after signup, to a player or parent who has finished less than half of the getting-started checklist. It has no switch in Settings.",
+    "Trial notices: Sent when a family's free trial starts, as it nears its end, and when it ends. They go to one parent in the family, or to the first member added if the family has no parent. They have no switch in Settings.",
+    "Players include those under 18, so these emails can reach minors. Unsubscribing stops them. We still send emails about your account, such as email verification and security notices.",
+  ])("states: %s", (sentence) => {
+    expect(policyText).toContain(sentence);
+  });
+
+  it("no longer says personal data is purged", () => {
+    expect(policyText).not.toContain(
+      "your personal data is purged within 30 days",
+    );
   });
 });
