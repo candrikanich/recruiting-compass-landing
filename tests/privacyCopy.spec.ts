@@ -140,6 +140,7 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
   it.each([
     "your personal data is deleted within 30 days of your request.",
     "Information you added for a family that still has other members stays with that family.",
+    "A parent or the player can unpublish it.",
     "Other Emails We Send",
     "These emails are not marketing. The weekly digest, the onboarding reminder, and trial notices have an unsubscribe link. Follow-up reminders and event alerts do not.",
     "Follow-up reminders and event alerts: Sent to players, on by default. These emails have no unsubscribe link and no email switch. The switches for them under Settings → Notifications control app notifications only. To stop the emails, contact support@therecruitingcompass.com.",
@@ -155,6 +156,10 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
   it("no longer promises an unsubscribe link in every email", () => {
     expect(policyText).not.toContain("Each one has an unsubscribe link.");
     expect(policyText).not.toContain("Unsubscribing stops them.");
+  });
+
+  it("no longer says only the player can unpublish", () => {
+    expect(policyText).not.toContain("The player can unpublish it");
   });
 
   it("no longer says personal data is purged", () => {

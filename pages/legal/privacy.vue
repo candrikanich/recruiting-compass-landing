@@ -96,8 +96,8 @@
             and test scores, athletic stats, awards, social media handles, video
             links, and schools of interest. It never shows the player's email
             address or phone number. Anyone with the link can see the page. We
-            ask search engines not to index it. The player can unpublish it at
-            any time.
+            ask search engines not to index it. A parent or the player can
+            unpublish it.
           </p>
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">
