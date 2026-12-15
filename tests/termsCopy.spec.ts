@@ -56,14 +56,15 @@ describe("terms of service matches the web app's", () => {
     "Last Updated: December 14, 2026",
     "each added player adds $49/year or $6.50/month, rounded to the nearest App Store price.",
     "Plans cover one or two players. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
-    'A family account that has a parent or guardian who was a member of a family account on or before January 31, 2027 (Eastern Time) is a "Founding Family."',
-    "A family that has, or later gains, a Founding Family parent stays free, including any players added to it.",
+    'A family account created on or before January 31, 2027 (Eastern Time) is a "Founding Family." A family account created later also becomes a Founding Family when a parent or guardian joins it who, at that time, is a parent or guardian in a Founding Family they joined on or before that date.',
+    "A Founding Family, as described in (a), stays free, including any players added to it.",
+    "You can cancel a website subscription at any time through Link, and from the Plan page of your account once that page supports website subscriptions.",
     "If you subscribe on our website, the purchase is handled by Stripe, as described below, and you are charged when you confirm the purchase.",
     "Who handles your payment. It depends on where you subscribe:",
     "iOS app: Apple is the seller and billing party. Your Apple ID is charged, and you manage, cancel, and ask for refunds through Apple.",
-    'Our website: Stripe, through Stripe Managed Payments, is the merchant of record: it sells you the subscription, charges your payment method, handles sales tax, and sends your receipts. Checkout may offer Link, Stripe\'s saved-payment option, and your purchase may appear as "Sold through Link." You can also contact Link support about a payment.',
+    'Our website: Your subscription to The Recruiting Compass is sold through Link, Stripe\'s secure checkout. Stripe, through Stripe Managed Payments, is the merchant of record: it charges your payment method, handles sales tax, and sends your receipts. Your receipt and card statement will show Link (for example, "LINK.COM*" followed by a descriptor). For help with a payment or refund, contact us at support@therecruitingcompass.com first. You can also contact Link support.',
     "Subscription status: RevenueCat manages your subscription status for iOS and website subscriptions, so your plan works on both. It receives purchase and subscription information, never your card number.",
-    "We handle refunds for purchases made on our website.",
+    "For purchases made on our website, contact us at support@therecruitingcompass.com and we will handle your refund. You can also contact Link support.",
     "We will give existing subscribers notice of a price change as required by law and, for App Store subscriptions, by Apple's rules. For subscriptions bought on our website, we will give at least 30 days' notice before a price change takes effect.",
   ])("states: %s", (sentence) => {
     expect(termsText).toContain(sentence);
@@ -74,7 +75,10 @@ describe("terms of service matches the web app's", () => {
     "Whether you subscribe through our website or the App Store",
     "Apple may also ask you to agree to a price increase",
     "is processed by our payment processor",
-    "A family account created on or before January 31, 2027",
+    "A family account that has a parent or guardian who was a member of a family account on or before January 31, 2027",
+    "Checkout may offer Link",
+    "at any time from the Plan page of your account",
+    "We handle refunds for purchases made on our website.",
   ])("no longer says: %s", (old) => {
     expect(termsText).not.toContain(old);
   });

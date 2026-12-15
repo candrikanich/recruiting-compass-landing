@@ -524,13 +524,15 @@
         <section class="mb-8">
           <h2>22. Subscriptions and Payments</h2>
           <p>
-            <strong>(a) Founding Families.</strong> A family account that has a
-            parent or guardian who was a member of a family account on or before
-            January 31, 2027 (Eastern Time) is a "Founding Family." A Founding
-            Family keeps full access at no charge for as long as the family
-            account stays active and we offer the Service. A family account that
-            is deleted and created again after January 31, 2027 is not a
-            Founding Family.
+            <strong>(a) Founding Families.</strong> A family account created on
+            or before January 31, 2027 (Eastern Time) is a "Founding Family." A
+            family account created later also becomes a Founding Family when a
+            parent or guardian joins it who, at that time, is a parent or
+            guardian in a Founding Family they joined on or before that date. A
+            Founding Family keeps full access at no charge for as long as the
+            family account stays active and we offer the Service. A family
+            account that is deleted and created again after January 31, 2027 is
+            not a Founding Family.
           </p>
           <p>
             <strong>(b) Who can subscribe.</strong> Only a parent or guardian
@@ -544,10 +546,9 @@
             rounded to the nearest App Store price. Plans cover one or two
             players. For three or more players, email
             support@therecruitingcompass.com and we will work out a plan with
-            you. A family that has, or later gains, a Founding Family parent
-            stays free, including any players added to it. The plan, price, and
-            billing period are shown before you confirm, and that is the price
-            you pay.
+            you. A Founding Family, as described in (a), stays free, including
+            any players added to it. The plan, price, and billing period are
+            shown before you confirm, and that is the price you pay.
           </p>
           <p>
             <strong>(d) Automatic renewal.</strong> A subscription renews
@@ -566,8 +567,9 @@
           <p>
             If you subscribe on our website, the purchase is handled by Stripe,
             as described below, and you are charged when you confirm the
-            purchase. You can cancel a website subscription at any time from the
-            Plan page of your account.
+            purchase. You can cancel a website subscription at any time through
+            Link, and from the Plan page of your account once that page supports
+            website subscriptions.
           </p>
           <p>
             <strong>Who handles your payment.</strong> It depends on where you
@@ -580,12 +582,14 @@
               refunds through Apple.
             </li>
             <li>
-              <strong>Our website:</strong> Stripe, through Stripe Managed
-              Payments, is the merchant of record: it sells you the
-              subscription, charges your payment method, handles sales tax, and
-              sends your receipts. Checkout may offer Link, Stripe's
-              saved-payment option, and your purchase may appear as "Sold
-              through Link." You can also contact Link support about a payment.
+              <strong>Our website:</strong> Your subscription to The Recruiting
+              Compass is sold through Link, Stripe's secure checkout. Stripe,
+              through Stripe Managed Payments, is the merchant of record: it
+              charges your payment method, handles sales tax, and sends your
+              receipts. Your receipt and card statement will show Link (for
+              example, "LINK.COM*" followed by a descriptor). For help with a
+              payment or refund, contact us at support@therecruitingcompass.com
+              first. You can also contact Link support.
             </li>
             <li>
               <strong>Subscription status:</strong> RevenueCat manages your
@@ -596,11 +600,13 @@
           </ul>
           <p>
             <strong>(f) Refunds.</strong> Refunds for App Store purchases are
-            governed by Apple's policies, and you request them from Apple. We
-            handle refunds for purchases made on our website. We do not give
-            prorated refunds for a partial billing period unless the law
-            requires one. Cancelling stops your next renewal; it does not refund
-            a period you have already paid for.
+            governed by Apple's policies, and you request them from Apple. For
+            purchases made on our website, contact us at
+            support@therecruitingcompass.com and we will handle your refund. You
+            can also contact Link support. We do not give prorated refunds for a
+            partial billing period unless the law requires one. Cancelling stops
+            your next renewal; it does not refund a period you have already paid
+            for.
           </p>
           <p>
             <strong>(g) Free trials and read-only access.</strong> A family

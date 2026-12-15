@@ -40,10 +40,10 @@ describe("privacy policy copy", () => {
     "Resend also receives the emails you forward to your family's Recruiting Compass address and passes them to us.",
     "Our email provider, Resend, also keeps a copy of each email it receives for 30 days, and that copy cannot be deleted sooner.",
     "When you type an address into a form, we send the text you typed to Nominatim, a geocoding service run by the OpenStreetMap Foundation (nominatim.openstreetmap.org), to suggest matching addresses. We send only the text you type, not your name or account details. Suggestions may be cached for up to 24 hours under a hashed key, not under the address itself.",
-    "If you subscribe on our website, Stripe is the merchant of record and processes the payment through Stripe Managed Payments, and Link, Stripe's saved-payment option, may be offered at checkout. Stripe and Link receive your payment details and billing email address and handle them under their own privacy policies. We do not store your card number.",
-    "Apple handles billing for purchases made in the iOS app. If you subscribe on our website, Stripe handles that payment, and we still never see or store your card number.",
+    "If you subscribe on our website, Stripe is the merchant of record and processes the payment through Stripe Managed Payments, and checkout runs through Link, Stripe's secure checkout. Stripe and Link receive your payment details and billing email address and handle them under their own privacy policies. We do not store your card number.",
+    "Apple handles billing for purchases made in the iOS app. If you subscribe on our website, Stripe and Link handle that payment, and we still never see or store your card number.",
     "For any user we know to be under 18, we do not sell their personal data, share it for cross-context behavioral advertising, use it for targeted advertising, or use it for profiling in furtherance of decisions that produce legal or similarly significant effects.",
-    "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
+    "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. For players under 18, athletic details and social links on the public profile are hidden by default, and the player or family can turn them on. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
     "You can turn off product analytics at any time in Settings → My Profile → Data & Privacy. When it is off, we stop PostHog, Vercel Analytics, Speed Insights and session replay for your account. Error monitoring stays on.",
     "We use this information solely to operate and improve the Service (for example, to enforce age eligibility and show academic fit signals)",
   ])("states: %s", (sentence) => {
@@ -103,9 +103,9 @@ describe("privacy policy copy: payment parties (landing#138)", () => {
     "Apple (billing for iOS purchases) and Stripe, including Link (billing for website purchases), handle payment under their own privacy policies, as described in Section 5.",
     "Only parents and guardians can buy a subscription. Athletes do not create a RevenueCat customer record.",
     "RevenueCat delete your customer record, and the account is not deleted until they have.",
-    "After your account is deleted we keep a record of subscription events (event type, dates, Apple's transaction ID and refund status), no longer linked to your account, so refunds and renewals stay correct.",
-    "Deleting your account deletes your RevenueCat customer record. It does not cancel an Apple subscription, so cancel it first in your Apple account settings ( how to cancel ).",
-    "Your export includes your subscription details. Your full purchase history and receipts are available from Apple.",
+    "After your account is deleted we keep a record of subscription events (event type, dates, the transaction ID from Apple or Stripe, and refund status), no longer linked to your account, so refunds and renewals stay correct.",
+    "Deleting your account deletes your RevenueCat customer record. It does not cancel an Apple subscription or a website subscription, so cancel it first in your Apple account settings ( how to cancel ) or, for a website subscription, through Link.",
+    "Your export includes your subscription details. Your full purchase history and receipts are available from Apple, or from Link for website purchases.",
     "Sentry, PostHog, and Vercel are not permitted to use it for their own purposes. RevenueCat uses purchase data only for the purposes described in Section 5 and does not use it to track you or for advertising.",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
