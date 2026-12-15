@@ -113,13 +113,13 @@
         </div>
         <p v-if="foundingOpen" class="mt-6 text-green-200 text-sm">
           After the founding period: 30-day free trial, then $99/year or
-          $12.99/month for a player's family, and $49/year or $6.50/month for
-          each sibling's family.
+          $12.99/month for one player, and $147.99/year or $19.49/month for two
+          players.
         </p>
         <p v-else class="mt-6 text-green-200 text-sm">
           After the 30-day free trial, your account is read-only until you
-          subscribe: $99/year or $12.99/month for a player's family, and
-          $49/year or $6.50/month for each sibling's family.
+          subscribe: $99/year or $12.99/month for one player, and $147.99/year
+          or $19.49/month for two players.
         </p>
 
         <div class="mt-10 pt-4 border-t border-white/10">

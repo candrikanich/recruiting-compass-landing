@@ -54,8 +54,7 @@ describe("terms of service matches the web app's", () => {
     "Your right to opt out:",
     "Only a parent or guardian who is 18 or older can buy a subscription.",
     "Last Updated: December 15, 2026",
-    "each added player adds $49/year or $6.50/month, rounded to the nearest App Store price.",
-    "Plans cover one or two players. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
+    "A subscription is priced by the number of players it covers. One player costs $99/year or $12.99/month. Two players cost $147.99/year or $19.49/month. These are US prices. For three or more players, email support@therecruitingcompass.com and we will work out a plan with you.",
     'A family account created on or before January 31, 2027 (Eastern Time) is a "Founding Family." A family account created later also becomes a Founding Family when a parent or guardian joins it who, at that time, is a parent or guardian in a Founding Family they joined on or before that date.',
     "A Founding Family, as described in (a), stays free, including any players added to it.",
     "You can cancel a website subscription at any time through Link, and from the Plan page of your account once that page supports website subscriptions.",
@@ -130,6 +129,10 @@ describe("terms of service round 2 matches the web app's (web#2212)", () => {
     "23. Contact Information",
     "Our website: Your subscription",
     "You can also use the unsubscribe link in any such email.",
+    "each added player costs less than the first",
+    "As a guide, one player costs",
+    "rounded to the nearest App Store price",
+    "$49/year",
     "Deleting your account also takes it down.",
   ])("no longer says: %s", (old) => {
     expect(rendered).not.toContain(old);

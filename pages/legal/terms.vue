@@ -593,11 +593,9 @@
           </p>
           <p>
             <strong>(c) Plans and prices.</strong> A subscription is priced by
-            the number of players it covers, and each added player costs less
-            than the first. As a guide, one player costs $99/year or
-            $12.99/month, and each added player adds $49/year or $6.50/month,
-            rounded to the nearest App Store price. Plans cover one or two
-            players. For three or more players, email
+            the number of players it covers. One player costs $99/year or
+            $12.99/month. Two players cost $147.99/year or $19.49/month. These
+            are US prices. For three or more players, email
             support@therecruitingcompass.com and we will work out a plan with
             you. A Founding Family, as described in (a), stays free, including
             any players added to it. The plan, price, and billing period are
