@@ -241,10 +241,9 @@
             </li>
             <li>
               <strong>Follow-up reminders and event alerts:</strong> Sent to
-              players, on by default. These emails have no unsubscribe link and
-              no email switch. The switches for them under Settings →
-              Notifications control app notifications only. To stop the emails,
-              contact support@therecruitingcompass.com.
+              players, on by default. They have no unsubscribe link. Turning off
+              their switch under Settings → Notifications stops both the app
+              notification and the email.
             </li>
             <li>
               <strong>Onboarding reminder:</strong> One email, 3 to 7 days after

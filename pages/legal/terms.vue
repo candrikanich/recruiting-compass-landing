@@ -480,8 +480,9 @@
             digest. They are on until you turn them off. Deadline alerts and the
             weekly digest have switches in your account settings, and the weekly
             digest also has an unsubscribe link. Follow-up reminders and event
-            alerts have no unsubscribe link and no email switch. To stop them,
-            contact support@therecruitingcompass.com.
+            alerts have no unsubscribe link. Turning off their switch under
+            Settings → Notifications stops both the app notification and the
+            email.
           </p>
         </section>
 
