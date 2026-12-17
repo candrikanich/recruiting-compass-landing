@@ -45,7 +45,7 @@
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-3xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+        <h2 class="text-3xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] text-white mb-6">
           {{
             foundingOpen ? "Join as a Founding Family" : "Start your free trial"
           }}
@@ -104,7 +104,7 @@
         >
           <a
             :href="signupHref"
-            class="inline-flex items-center justify-center bg-white text-green-900 hover:bg-green-50 px-10 py-5 text-xl font-semibold rounded-full shadow-2xl hover:shadow-white/50 transition-all duration-300"
+            class="inline-flex items-center justify-center bg-white text-green-900 hover:bg-green-50 px-10 py-5 text-xl font-semibold rounded-full shadow-2xl transition-all duration-300"
           >
             Start Free on the Web
             <ArrowRightIcon class="ml-2 w-6 h-6" />

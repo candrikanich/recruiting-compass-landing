@@ -2,7 +2,7 @@
   <section id="features" class="py-14 sm:py-32 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-10 sm:mb-16">
-        <h2 class="text-3xl sm:text-5xl font-bold text-gray-900 mb-4">
+        <h2 class="text-3xl sm:text-5xl font-bold leading-[1.15] text-gray-900 mb-4">
           Everything You Need in One Place
         </h2>
         <p class="text-xl text-gray-600 max-w-3xl mx-auto">

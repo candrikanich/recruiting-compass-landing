@@ -13,12 +13,18 @@
       v-else
       class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4"
     >
-      <p class="text-green-200 text-sm text-center mb-3 font-medium">
+      <p class="text-green-200 text-sm text-center mb-1 font-medium">
         📅 Get the month's key recruiting dates by email — no spam
       </p>
-      <p class="text-green-200/80 text-xs text-center -mt-2 mb-3">
+      <p class="text-green-200/80 text-xs text-center mb-3">
         For parents and guardians of high school athletes
       </p>
+      <label
+        for="waitlist-email"
+        class="block text-green-100 text-xs font-medium mb-1"
+      >
+        Email address
+      </label>
       <div class="flex gap-2">
         <input
           v-model="fax"
@@ -31,17 +37,17 @@
         />
         <input
           v-model="email"
+          id="waitlist-email"
           type="email"
-          aria-label="Email address"
           placeholder="your@email.com"
           :disabled="state === 'loading'"
-          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-white/40 text-sm focus:outline-hidden focus:border-green-400/70 disabled:opacity-50"
+          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-green-200 text-sm focus:outline-hidden focus:border-green-400/70 disabled:opacity-50"
           @keydown.enter="submit"
         />
         <button
           type="button"
           :disabled="!canSubmit"
-          class="bg-green-600 hover:bg-green-500 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors whitespace-nowrap"
+          class="bg-green-700 hover:bg-green-800 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors whitespace-nowrap"
           @click="submit"
         >
           <span
@@ -69,7 +75,7 @@
             </svg>
             Sending...
           </span>
-          <span v-else>Subscribe</span>
+          <span v-else>Get the dates</span>
         </button>
       </div>
       <p v-if="state === 'error'" class="text-red-300 text-xs mt-2 text-center">
