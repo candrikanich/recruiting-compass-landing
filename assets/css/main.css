@@ -25,6 +25,13 @@
 
   --radius-xl: 1rem;
   --radius-2xl: 1.5rem;
+
+  /* Only shadow-2xl is used, on the hero CTA and the app mockups. Layers: a
+     tight contact shadow, a mid shadow, and a wide ambient one in deep green
+     so it sits on the dark green sections instead of going muddy gray. */
+  --shadow-2xl:
+    0 1px 2px rgb(5 46 22 / 0.2), 0 8px 16px rgb(5 46 22 / 0.18),
+    0 24px 48px rgb(5 46 22 / 0.22);
 }
 
 /* Tailwind 4 changed two defaults this site relies on: a bare `border` is now
@@ -49,6 +56,11 @@
 @layer base {
   html {
     @apply overflow-x-hidden;
+  }
+
+  h1,
+  h2 {
+    line-height: 1.15;
   }
 
   @media (prefers-reduced-motion: no-preference) {
