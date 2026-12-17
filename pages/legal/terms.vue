@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 15, 2026
+          <strong>Last Updated:</strong> December 16, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -668,7 +668,9 @@
             at least 30 days. A trial needs no payment details and does not turn
             into a paid subscription by itself. When a trial or subscription
             ends, your family account becomes read-only: you can view and export
-            your data but cannot add or change it.
+            your data but cannot add or change it. Your public athlete profile
+            is hidden while your subscription is inactive and returns when you
+            renew. You can unpublish it at any time.
           </p>
           <p>
             <strong>(h) Price changes.</strong> We will give existing
