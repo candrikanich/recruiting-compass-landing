@@ -86,7 +86,7 @@ describe("pricing copy is consistent", () => {
 
   it("CTA card advertises free for life", () => {
     expect(read("components/sections/CtaSection.vue")).toContain(
-      "Free for Life",
+      "Free for life",
     );
   });
 });

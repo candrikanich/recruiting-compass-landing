@@ -20,18 +20,18 @@
             <BrandHorizontal />
           </div>
           <p class="text-gray-400 mb-4">
-            Navigate your College Athletics journey with confidence
+            Navigate your college athletics journey with confidence
           </p>
           <div class="flex justify-center space-x-6 text-sm text-gray-400">
             <a
               :href="`${WEB_APP_URL}/login`"
               class="hover:text-white transition-colors"
             >
-              Log In
+              Log in
             </a>
             <span>•</span>
             <a :href="signupHref" class="hover:text-white transition-colors">
-              Sign Up Free
+              Sign up free
             </a>
           </div>
         </div>

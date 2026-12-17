@@ -88,9 +88,10 @@ describe("hero, CTA, links and FAQ switch on the cutoff", () => {
     expect(text).toContain("Join as a Founding Family");
     expect(text).toContain("Join by January 31, 2027");
     expect(text).toContain("Families who join by January 31, 2027 keep");
-    expect(text).toContain("Free for Life");
+    expect(text).toContain("Free for life");
     expect(text).toContain("After the founding period: 30-day free trial");
-    expect(text).not.toContain("30-Day Free Trial");
+    // Only the "after the founding period" line, never the trial card title.
+    expect(text.match(/30-day free trial/gi)).toHaveLength(1);
     expect(text).not.toContain("Start your free trial");
   });
 
@@ -98,11 +99,11 @@ describe("hero, CTA, links and FAQ switch on the cutoff", () => {
     const text = await textAt(FIRST_CLOSED_MS, CtaSection);
     expect(text).toContain("Start your free trial");
     expect(text).toContain("Start with a 30-day free trial, no card required.");
-    expect(text).toContain("30-Day Free Trial");
+    expect(text).toContain("30-day free trial");
     expect(text).toContain(
       "After the 30-day free trial, your account is read-only until you subscribe: $99/year",
     );
-    expect(text).not.toContain("Free for Life");
+    expect(text).not.toContain("Free for life");
     expect(text).not.toContain("Families who join by");
     expect(text).not.toMatch(/join (as a founding family|by january 31)/i);
     expect(text).not.toContain("After the founding period");

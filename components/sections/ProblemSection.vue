@@ -4,7 +4,7 @@
       <h2
         class="text-3xl sm:text-5xl font-bold text-gray-900 mb-12 text-center text-balance"
       >
-        Recruiting Is a Second Job Nobody Trained You For
+        Recruiting is a second job nobody trained you for
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
         <div

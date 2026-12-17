@@ -2,8 +2,8 @@
   <section id="faq" class="py-14 sm:py-32 bg-gray-50">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
-        <h2 class="text-3xl sm:text-5xl font-bold text-gray-900 mb-4">
-          Frequently Asked Questions
+        <h2 class="text-3xl sm:text-5xl font-bold leading-[1.15] text-gray-900 mb-4">
+          Frequently asked questions
         </h2>
         <p class="text-xl text-gray-600">
           Everything you need to know about The Recruiting Compass

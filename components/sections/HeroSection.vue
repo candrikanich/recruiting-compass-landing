@@ -12,7 +12,7 @@
       class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center"
     >
       <h1
-        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight sm:leading-none text-balance"
+        class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight sm:leading-[1.1] text-balance"
       >
         College recruiting, organized
         <span
@@ -33,9 +33,9 @@
       >
         <a
           :href="signupHref"
-          class="inline-flex items-center justify-center bg-linear-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white px-6 sm:px-8 py-4 sm:py-6 text-base sm:text-lg font-semibold rounded-full shadow-2xl hover:shadow-green-500/50 transition-all duration-300"
+          class="inline-flex items-center justify-center bg-linear-to-r from-green-700 to-emerald-700 hover:from-green-800 hover:to-emerald-800 text-white px-6 sm:px-8 py-4 sm:py-5 text-base sm:text-xl font-semibold rounded-full shadow-2xl transition-all duration-300"
         >
-          Start Free on the Web
+          Start free on the web
           <ArrowRightIcon class="ml-2 w-5 h-5" />
         </a>
         <AppStoreBadge campaign="landing-hero" />
