@@ -5,7 +5,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
         <h2 class="text-3xl sm:text-5xl font-bold leading-[1.15] text-white mb-4">
-          Your Recruiting Command Center
+          Your recruiting command center
         </h2>
         <p class="text-xl text-green-100 max-w-3xl mx-auto">
           Access your personalized recruiting dashboard anywhere—on your desktop
@@ -252,7 +252,7 @@ const webSlides: Slide[] = [
     name: "dashboard-web",
     widths: [640, 960, 1266],
     alt: "Recruiting dashboard overview",
-    title: "Your Recruiting Command Center",
+    title: "Your recruiting command center",
     description:
       "See your entire recruiting journey at a glance — schools, coaches, interactions, and progress all in one place.",
   },
@@ -260,7 +260,7 @@ const webSlides: Slide[] = [
     name: "dashboard-schools",
     widths: [640, 960, 1266],
     alt: "Schools list and search",
-    title: "Track & Evaluate Target Schools",
+    title: "Track & evaluate target schools",
     description:
       "Search, filter, and manage your school list by division and recruiting status.",
   },
@@ -268,7 +268,7 @@ const webSlides: Slide[] = [
     name: "dashboard-timeline",
     widths: [640, 960, 1260],
     alt: "Recruiting timeline and milestones",
-    title: "Your 4-Year Recruiting Roadmap",
+    title: "Your 4-year recruiting roadmap",
     description:
       "Stay on track with a phase-by-phase timeline, prioritized action items, and milestone progress.",
   },
@@ -279,7 +279,7 @@ const iosSlides: Slide[] = [
     name: "dashboard-ios",
     widths: [400, 800],
     alt: "iOS dashboard overview",
-    title: "Your Dashboard, Always On Hand",
+    title: "Your dashboard, always on hand",
     description:
       "Check coaches, schools, interactions, and offers at a glance — wherever you are.",
   },
@@ -287,7 +287,7 @@ const iosSlides: Slide[] = [
     name: "ios-timeline",
     widths: [400, 800],
     alt: "iOS recruiting timeline",
-    title: "Stay On Track, Phase by Phase",
+    title: "Stay on track, phase by phase",
     description:
       "Follow your year-by-year roadmap and check off tasks as you go — right from your phone.",
   },
@@ -295,7 +295,7 @@ const iosSlides: Slide[] = [
     name: "ios-schools",
     widths: [400, 800],
     alt: "iOS schools list",
-    title: "Manage Your School List On the Go",
+    title: "Manage your school list on the go",
     description:
       "Filter, favorite, and track your target schools between classes or at the field.",
   },

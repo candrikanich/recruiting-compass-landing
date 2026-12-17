@@ -35,7 +35,7 @@
           :href="signupHref"
           class="inline-flex items-center justify-center bg-linear-to-r from-green-700 to-emerald-700 hover:from-green-800 hover:to-emerald-800 text-white px-6 sm:px-8 py-4 sm:py-5 text-base sm:text-xl font-semibold rounded-full shadow-2xl transition-all duration-300"
         >
-          Start Free on the Web
+          Start free on the web
           <ArrowRightIcon class="ml-2 w-5 h-5" />
         </a>
         <AppStoreBadge campaign="landing-hero" />

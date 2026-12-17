@@ -50,7 +50,7 @@
           </div>
         </div>
         <div>
-          <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+          <h3 class="font-semibold text-white mb-4">Quick links</h3>
           <ul class="space-y-2">
             <li>
               <a href="#features" class="hover:text-green-400 transition-colors"
@@ -61,7 +61,7 @@
               <a
                 href="#how-it-works"
                 class="hover:text-green-400 transition-colors"
-                >How It Works</a
+                >How it works</a
               >
             </li>
             <li>
@@ -73,14 +73,14 @@
               <a
                 :href="signupHref"
                 class="hover:text-green-400 transition-colors"
-                >Sign Up Free</a
+                >Sign up free</a
               >
             </li>
             <li>
               <a
                 :href="`${WEB_APP_URL}/login`"
                 class="hover:text-green-400 transition-colors"
-                >Log In</a
+                >Log in</a
               >
             </li>
             <li v-if="iosLive">
@@ -93,7 +93,7 @@
           </ul>
         </div>
         <div>
-          <h3 class="font-semibold text-white mb-4">Get in Touch</h3>
+          <h3 class="font-semibold text-white mb-4">Get in touch</h3>
           <ul class="space-y-2">
             <li class="flex items-center gap-2">
               <MailIcon class="w-4 h-4 shrink-0" />

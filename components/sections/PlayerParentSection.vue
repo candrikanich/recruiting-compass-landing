@@ -3,7 +3,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
         <h2 class="text-3xl sm:text-5xl font-bold leading-[1.15] text-gray-900 mb-4">
-          Built for Athletes and Families
+          Built for athletes and families
         </h2>
         <p class="text-xl text-gray-600 max-w-2xl mx-auto">
           Whether you're the one recruiting or the one helping — we've got you
@@ -22,7 +22,7 @@
               <TrophyIcon class="w-5 h-5 text-white" />
             </div>
             <h3 class="text-2xl font-bold text-gray-900">
-              Own Your Recruiting Process
+              Own your recruiting process
             </h3>
           </div>
           <ul class="space-y-4">
@@ -48,7 +48,7 @@
               <UsersIcon class="w-5 h-5 text-white" />
             </div>
             <h3 class="text-2xl font-bold text-gray-900">
-              See Everything. Help Without Hovering.
+              See everything. Help without hovering.
             </h3>
           </div>
           <ul class="space-y-4">

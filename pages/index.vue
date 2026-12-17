@@ -27,7 +27,7 @@ import { iosLive, appStoreUrl } from "~/data/site";
 import { useFoundingOpen } from "~/composables/useFoundingOpen";
 
 useHead({
-  title: "College Recruiting: Athletes & Parents",
+  title: "College recruiting: athletes & parents",
   meta: [
     {
       name: "description",

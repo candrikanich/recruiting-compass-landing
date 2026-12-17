@@ -3,7 +3,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-10 sm:mb-16">
         <h2 class="text-3xl sm:text-5xl font-bold leading-[1.15] text-gray-900 mb-4">
-          Everything You Need in One Place
+          Everything you need in one place
         </h2>
         <p class="text-xl text-gray-600 max-w-3xl mx-auto">
           Know where you stand with every school and coach, and what to do next.
@@ -33,7 +33,7 @@
 
       <div class="mt-16 text-center">
         <h3 class="text-xl sm:text-2xl font-semibold text-gray-900 mb-2">
-          Built for 19 Sports
+          Built for 19 sports
         </h3>
         <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
           Each with its own recruiting calendar, performance metrics, and NCAA
@@ -66,37 +66,37 @@ import {
 const features = [
   {
     icon: TargetIcon,
-    title: "Build Your School List, Then Work It",
+    title: "Build your school list, then work it",
     description:
       "Know exactly where you stand with every school. A 5-stage pipeline takes each one from Researching to Committed, with College Scorecard data — graduation rates, enrollment, costs — to compare them on the facts.",
   },
   {
     icon: UsersIcon,
-    title: "Know Every Coach and Where You Stand",
+    title: "Know every coach and where you stand",
     description:
       "See which coaches are engaging and which need a nudge, with response rates, days since last contact, follow-up reminders, and the full history for every coach.",
   },
   {
     icon: MessageSquareIcon,
-    title: "Send the Right Message at the Right Time",
+    title: "Send the right message at the right time",
     description:
       "Write to coaches with confidence. 30+ outreach templates cover intros, thank-yous, and visit follow-ups, and intro templates switch to a pre-window version until your sport's NCAA contact window opens.",
   },
   {
     icon: CalendarIcon,
-    title: "A 4-Year Roadmap, Not Just a To-Do List",
+    title: "A 4-year roadmap, not just a to-do list",
     description:
       "Always know what to do this month, from freshman year through signing day. Action items flag coaches who haven't replied, upcoming deadlines, and gaps in your profile, with guidance on NCAA eligibility, test prep, and financial aid.",
   },
   {
     icon: ClockIcon,
-    title: "Know When Coaches Can Contact You",
+    title: "Know when coaches can contact you",
     description:
       "Never reach out at the wrong time. 22 NCAA recruiting calendars, built from official NCAA PDFs, show contact, quiet, and dead periods for your sport and division.",
   },
   {
     icon: BarChartIcon,
-    title: "Log the Numbers That Get You Recruited",
+    title: "Log the numbers that get you recruited",
     description:
       "Give coaches the numbers they look for. Log 66+ sport-specific metrics, from 60-yard dash to GPA, lead with your best one, and share it all on a public profile that shows when coaches view it.",
   },

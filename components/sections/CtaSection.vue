@@ -64,7 +64,7 @@
           >
             <GiftIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">
-              {{ foundingOpen ? "Free for Life" : "30-Day Free Trial" }}
+              {{ foundingOpen ? "Free for life" : "30-day free trial" }}
             </h3>
             <p v-if="foundingOpen" class="text-green-100 text-sm text-left">
               Join by January 31, 2027 and keep full access free for life. No
@@ -81,7 +81,7 @@
           >
             <UsersIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">
-              One Account per Family
+              One account per family
             </h3>
             <p class="text-green-100 text-sm text-left">
               Parents and athletes share one workspace built around one athlete
@@ -93,7 +93,7 @@
             class="bg-white/10 backdrop-blur-xs rounded-xl p-6 border border-white/20"
           >
             <ClockIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
-            <h3 class="font-semibold text-white mb-2">No Sales Calls</h3>
+            <h3 class="font-semibold text-white mb-2">No sales calls</h3>
             <p class="text-green-100 text-sm text-left">
               Published pricing, no ads, and we never sell your data.
             </p>
@@ -106,7 +106,7 @@
             :href="signupHref"
             class="inline-flex items-center justify-center bg-white text-green-900 hover:bg-green-50 px-10 py-5 text-xl font-semibold rounded-full shadow-2xl transition-all duration-300"
           >
-            Start Free on the Web
+            Start free on the web
             <ArrowRightIcon class="ml-2 w-6 h-6" />
           </a>
           <AppStoreBadge campaign="landing-cta" />
