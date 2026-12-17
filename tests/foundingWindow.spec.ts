@@ -90,6 +90,8 @@ describe("hero, CTA, links and FAQ switch on the cutoff", () => {
     expect(text).toContain("Families who join by January 31, 2027 keep");
     expect(text).toContain("Free for life");
     expect(text).toContain("After the founding period: 30-day free trial");
+    // Only the "after the founding period" line, never the trial card title.
+    expect(text.match(/30-day free trial/gi)).toHaveLength(1);
     expect(text).not.toContain("Start your free trial");
   });
 
