@@ -66,11 +66,11 @@
             <h3 class="font-semibold text-white mb-2">
               {{ foundingOpen ? "Free for Life" : "30-Day Free Trial" }}
             </h3>
-            <p v-if="foundingOpen" class="text-green-100 text-sm">
+            <p v-if="foundingOpen" class="text-green-100 text-sm text-left">
               Join by January 31, 2027 and keep full access free for life. No
               card required.
             </p>
-            <p v-else class="text-green-100 text-sm">
+            <p v-else class="text-green-100 text-sm text-left">
               Try full access free for 30 days, no card required. Founding
               families, who signed up by January 31, 2027, keep it free for
               life.
@@ -83,7 +83,7 @@
             <h3 class="font-semibold text-white mb-2">
               One Account per Family
             </h3>
-            <p class="text-green-100 text-sm">
+            <p class="text-green-100 text-sm text-left">
               Parents and athletes share one workspace built around one athlete
               &mdash; a parent with more than one athlete joins each
               athlete&rsquo;s family and switches between them.
@@ -94,7 +94,7 @@
           >
             <ClockIcon class="w-10 h-10 text-green-300 mx-auto mb-3" />
             <h3 class="font-semibold text-white mb-2">No Sales Calls</h3>
-            <p class="text-green-100 text-sm">
+            <p class="text-green-100 text-sm text-left">
               Published pricing, no ads, and we never sell your data.
             </p>
           </div>
@@ -111,12 +111,12 @@
           </a>
           <AppStoreBadge campaign="landing-cta" />
         </div>
-        <p v-if="foundingOpen" class="mt-6 text-green-200 text-sm">
+        <p v-if="foundingOpen" class="mt-6 text-green-200 text-sm text-left sm:text-center max-w-xl mx-auto">
           After the founding period: 30-day free trial, then $99/year or
           $12.99/month for one player, and $147.99/year or $19.49/month for two
           players.
         </p>
-        <p v-else class="mt-6 text-green-200 text-sm">
+        <p v-else class="mt-6 text-green-200 text-sm text-left sm:text-center max-w-xl mx-auto">
           After the 30-day free trial, your account is read-only until you
           subscribe: $99/year or $12.99/month for one player, and $147.99/year
           or $19.49/month for two players.

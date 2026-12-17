@@ -16,11 +16,11 @@
       <p class="mt-2 text-green-100 text-center">
         Every school, coach and deadline in one place. 19 sports.
       </p>
-      <p v-if="foundingOpen" class="mt-3 text-sm text-green-100 text-center">
+      <p v-if="foundingOpen" class="mt-3 text-sm text-green-100 text-left sm:text-center">
         Join by January 31, 2027 as a Founding Family and get full access
         <strong class="text-white">free for life</strong>. No card required.
       </p>
-      <p v-else class="mt-3 text-sm text-green-100 text-center">
+      <p v-else class="mt-3 text-sm text-green-100 text-left sm:text-center">
         Start with a
         <strong class="text-white">30-day free trial</strong>, no card required,
         then pricing is per player.

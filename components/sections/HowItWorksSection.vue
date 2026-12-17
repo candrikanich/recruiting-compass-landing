@@ -35,7 +35,7 @@
           <h3 class="text-2xl font-bold text-gray-900 mb-3">
             {{ step.title }}
           </h3>
-          <p class="text-gray-600">{{ step.description }}</p>
+          <p class="text-gray-600 text-left">{{ step.description }}</p>
         </div>
       </div>
     </div>
