@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 16, 2026
+          <strong>Last Updated:</strong> December 20, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -477,12 +477,10 @@
           <p>
             Reminders and digests are non-transactional emails. They include
             follow-up reminders, event alerts, deadline alerts, and the weekly
-            digest. They are on until you turn them off. Deadline alerts and the
-            weekly digest have switches in your account settings, and the weekly
-            digest also has an unsubscribe link. Follow-up reminders and event
-            alerts have no unsubscribe link. Turning off their switch under
-            Settings → Notifications stops both the app notification and the
-            email.
+            digest. They are on until you turn them off. Each non-transactional
+            email has an unsubscribe link. You can also turn them off with their
+            switches under Settings → Notifications, which stops both the app
+            notification and the email.
           </p>
         </section>
 

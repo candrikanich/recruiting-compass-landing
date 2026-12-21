@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 15, 2026
+          <strong>Last Updated:</strong> December 20, 2026
         </p>
 
         <section class="mb-8">
@@ -226,9 +226,8 @@
 
           <h3 class="mt-6 mb-3 text-lg font-semibold">Other Emails We Send</h3>
           <p>
-            These emails are not marketing. The weekly digest, the onboarding
-            reminder, and trial notices have an unsubscribe link. Follow-up
-            reminders and event alerts do not.
+            These emails are not marketing. Each non-transactional email has an
+            unsubscribe link.
           </p>
           <ul>
             <li>
@@ -241,9 +240,8 @@
             </li>
             <li>
               <strong>Follow-up reminders and event alerts:</strong> Sent to
-              players, on by default. They have no unsubscribe link. Turning off
-              their switch under Settings → Notifications stops both the app
-              notification and the email.
+              players, on by default. Turning off their switch under Settings →
+              Notifications stops both the app notification and the email.
             </li>
             <li>
               <strong>Onboarding reminder:</strong> One email, 3 to 7 days after
