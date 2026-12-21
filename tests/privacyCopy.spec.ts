@@ -81,7 +81,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day Apple, Stripe (with Link) and RevenueCat were named by platform (web#2158)", () => {
-    expect(policyText).toContain("Last Updated: December 15, 2026");
+    expect(policyText).toContain("Last Updated: December 20, 2026");
   });
 
   it.each([
@@ -142,8 +142,8 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
     "Information you added for a family that still has other members stays with that family.",
     "A parent or the player can unpublish it.",
     "Other Emails We Send",
-    "These emails are not marketing. The weekly digest, the onboarding reminder, and trial notices have an unsubscribe link. Follow-up reminders and event alerts do not.",
-    "Follow-up reminders and event alerts: Sent to players, on by default. They have no unsubscribe link. Turning off their switch under Settings → Notifications stops both the app notification and the email.",
+    "These emails are not marketing. Each non-transactional email has an unsubscribe link.",
+    "Follow-up reminders and event alerts: Sent to players, on by default. Turning off their switch under Settings → Notifications stops both the app notification and the email.",
     "Deadline alerts: Sent to players, on by default. Turn them off with the switch under Settings → Notifications.",
     "Weekly digest: Sent to players, on by default. Turn it off with the switch under Settings → Notifications.",
     "Onboarding reminder: One email, 3 to 7 days after signup, to a player or parent who has finished less than half of the getting-started checklist. It has no switch in Settings.",
@@ -153,8 +153,9 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
     expect(policyText).toContain(sentence);
   });
 
-  it("no longer promises an unsubscribe link in every email", () => {
-    expect(policyText).not.toContain("Each one has an unsubscribe link.");
+  it("no longer says some non-marketing emails lack an unsubscribe link", () => {
+    expect(policyText).not.toContain("They have no unsubscribe link.");
+    expect(policyText).not.toContain("Follow-up reminders and event alerts do not.");
     expect(policyText).not.toContain("Unsubscribing stops them.");
   });
 
