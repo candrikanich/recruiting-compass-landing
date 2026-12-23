@@ -54,6 +54,7 @@
     "@types/node": "^26.6.11",
     "@typescript-eslint/parser": "^8.74.0",
     "@vue/test-utils": "^2.6.0",
+    "beasties": "^0.5.7",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-vue": "^10.12.1",

@@ -1,5 +1,6 @@
 import { defineOrganization } from "nuxt-schema-org/schema";
 import { securityHeaders } from "./utils/securityHeaders";
+import { clientAssetsRoot, inlineCriticalCss } from "./scripts/lib/criticalCss";
 
 // www is the served host; the apex 30x-redirects to it, so canonical/og URLs must use www.
 const siteUrl =
@@ -71,6 +72,20 @@ export default defineNuxtConfig({
     prerender: {
       crawlLinks: true,
       routes: ["/", "/links", "/legal/privacy", "/legal/terms"],
+    },
+    hooks: {
+      // First paint must not wait for the entry stylesheet (#177).
+      "prerender:generate": async (route, nitro) => {
+        if (
+          route.fileName?.endsWith(".html") &&
+          typeof route.contents === "string"
+        ) {
+          route.contents = await inlineCriticalCss(
+            route.contents,
+            clientAssetsRoot(nitro.options.publicAssets),
+          );
+        }
+      },
     },
   },
 
