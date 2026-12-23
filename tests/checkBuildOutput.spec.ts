@@ -17,6 +17,8 @@ const CRITICAL = "<style>*{box-sizing:border-box}.flex{display:flex}</style>";
 const SWITCH =
   '<script>document.querySelectorAll("link[data-defer-css]")</script>';
 
+const withAttr = (tag: string, attr: string) => `${tag.slice(0, -1)} ${attr}>`;
+
 const page = ({
   link = DEFERRED,
   fallback = FALLBACK,
@@ -35,13 +37,10 @@ describe("criticalCssFailures (#177)", () => {
 
   it.each([
     ["a plain stylesheet", PLAIN],
-    [
-      "print media without the switch marker",
-      PLAIN.replace(">", ' media="print">'),
-    ],
+    ["print media without the switch marker", withAttr(PLAIN, 'media="print"')],
     [
       "the switch marker without print media",
-      PLAIN.replace(">", " data-defer-css>"),
+      withAttr(PLAIN, "data-defer-css"),
     ],
     [
       "a file name that only contains 'disabled'",
@@ -60,7 +59,7 @@ describe("criticalCssFailures (#177)", () => {
   });
 
   it("reports an inline onload handler", () => {
-    const link = DEFERRED.replace(">", ` onload="this.media='all'">`);
+    const link = withAttr(DEFERRED, `onload="this.media='all'"`);
 
     expect(failuresFor({ link })).toContain("inline onload");
   });

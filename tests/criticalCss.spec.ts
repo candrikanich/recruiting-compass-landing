@@ -51,7 +51,7 @@ describe("inlineCriticalCss (#177)", () => {
     expect(deferred).toContain('media="print"');
     expect(deferred).toContain("data-defer-css");
     expect(out).not.toMatch(/\sonload\s*=/i);
-    expect([...out.matchAll(/<script>/g)]).toHaveLength(1);
+    expect([...out.matchAll(/<script>/gi)]).toHaveLength(1);
     expect(out).toContain('querySelectorAll("link[data-defer-css]")');
     expect(out).toMatch(
       /<noscript><link rel="stylesheet" href="\/_nuxt\/entry\.css"[^>]*><\/noscript>/,
