@@ -48,3 +48,6 @@ jobs:
 
       - name: Build project
         run: npm run build
+
+      - name: Check build output
+        run: node scripts/check-build-output.mjs
