@@ -394,17 +394,17 @@
             the Service.
           </p>
           <p>
-            <strong>Public player profile.</strong> If your family publishes a
-            player profile, anyone who has its link can see it, without an
+            <strong>Public athlete profile.</strong> If your family publishes an
+            athlete profile, anyone who has its link can see it, without an
             account. Publish only what you are comfortable sharing. A parent or
-            the player can unpublish the profile in the app while your family
-            account can make changes. Deleting the player's account also takes
+            the athlete can unpublish the profile in the app while your family
+            account can make changes. Deleting the athlete's account also takes
             it down.
           </p>
           <p>
             <strong>Contact form.</strong> A coach or other visitor can send a
-            message through the contact form on a public player profile. We
-            receive and store that message, and pass it to the player's family
+            message through the contact form on a public athlete profile. We
+            receive and store that message, and pass it to the athlete's family
             through the Service.
           </p>
           <p>
@@ -592,12 +592,12 @@
           </p>
           <p>
             <strong>(c) Plans and prices.</strong> A subscription is priced by
-            the number of players it covers. One player costs $99/year or
-            $12.99/month. Two players cost $147.99/year or $19.49/month. These
-            are US prices. For three or more players, email
+            the number of athletes it covers. One athlete costs $99/year or
+            $12.99/month. Two athletes cost $147.99/year or $19.49/month. These
+            are US prices. For three or more athletes, email
             support@therecruitingcompass.com and we will work out a plan with
             you. A Founding Family, as described in (a), stays free, including
-            any players added to it. The plan, price, and billing period are
+            any athletes added to it. The plan, price, and billing period are
             shown before you confirm, and that is the price you pay.
           </p>
           <p>

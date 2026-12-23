@@ -9,7 +9,7 @@ import { iosLive } from "./site";
 // Once founding sign-up has closed, the cost answer is past tense. Wording for
 // the closed state is landing's own until web/iOS add it to the canonical FAQ.
 const postFoundingCostAnswer =
-  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, and so do sibling families added to a founding family by then. New families get a 30-day free trial with no card required. After it, the account becomes read-only until you subscribe: $99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
+  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, and so do sibling families added to a founding family by then. New families get a 30-day free trial with no card required. After it, the account becomes read-only until you subscribe: $99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.";
 
 // Canonical `availability` has Pre-launch and Live wording; the landing page
 // follows the iosLive switch so App Store approval is a one-line change.
@@ -27,7 +27,7 @@ export const faqs: Faq[] = [
     id: "cost",
     question: "How much does The Recruiting Compass cost?",
     answer:
-      "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per player: $99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.",
+      "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per athlete: $99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.",
   },
   {
     id: "availability",
@@ -80,7 +80,7 @@ export const faqs: Faq[] = [
     id: "privacy",
     question: "Is my data private?",
     answer:
-      "Your recruiting data is private to your family, and we don't sell it. A public player profile only exists if you publish one, and you choose who gets the link. You can export your data or delete your account anytime — deletion is final after 30 days, and you can cancel it before then.",
+      "Your recruiting data is private to your family, and we don't sell it. A public athlete profile only exists if you publish one, and you choose who gets the link. You can export your data or delete your account anytime — deletion is final after 30 days, and you can cancel it before then.",
   },
   {
     id: "too-early",

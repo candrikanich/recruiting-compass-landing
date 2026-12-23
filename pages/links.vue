@@ -23,7 +23,7 @@
       <p v-else class="mt-3 text-sm text-green-100 text-left sm:text-center">
         Start with a
         <strong class="text-white">30-day free trial</strong>, no card required,
-        then pricing is per player.
+        then pricing is per athlete.
       </p>
 
       <ul class="mt-8 w-full space-y-3">
