@@ -13,9 +13,9 @@ const readerText = (page: object): string =>
     .replace(/\s+/g, " ");
 
 describe.each([
-  ["terms", TermsPage],
-  ["privacy", PrivacyPage],
-])("rendered %s page: unsubscribe wording (#2268)", (_name, page) => {
+  ["terms", TermsPage, "December 23, 2026"],
+  ["privacy", PrivacyPage, "December 20, 2026"],
+])("rendered %s page: unsubscribe wording (#2268)", (_name, page, updated) => {
   let text = "";
   beforeAll(() => {
     text = readerText(page);
@@ -25,8 +25,8 @@ describe.each([
     expect(text).toContain(SENTENCE);
   });
 
-  it("shows the December 20, 2026 date", () => {
-    expect(text).toContain("Last Updated: December 20, 2026");
+  it("shows its own Last Updated date", () => {
+    expect(text).toContain(`Last Updated: ${updated}`);
   });
 
   it("no longer says any email has no unsubscribe link", () => {
