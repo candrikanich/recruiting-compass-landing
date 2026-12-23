@@ -51,8 +51,6 @@ export const inlineCriticalCss = async (
     // Nuxt's inline styles hold the only copy of the @font-face rules; pruning
     // them would drop faces that text rendered after hydration needs.
     reduceInlineStyles: false,
-    // Its own <style>: the page's other inline styles keep their own place in the cascade.
-    mergeStylesheets: false,
     logLevel: "warn",
   });
   const inlined = (await beasties.process(html)).replace(
