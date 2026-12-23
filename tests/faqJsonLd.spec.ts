@@ -11,8 +11,8 @@ const dated =
   "Sibling families added to a founding family by January 31, 2027 are free for life too.";
 
 const forbidden = [
-  /sibling players?/i,
-  /first player/i,
+  /sibling (players?|athletes?)/i,
+  /first (player|athlete)/i,
   /additional sibling/i,
   /every member/i,
   /billed per family/i,
@@ -22,7 +22,7 @@ const openSentence = dated;
 const closedSentence =
   "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life";
 const price =
-  "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
+  "$99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.";
 
 // Each build runs with Date.now pinned (tests/helpers/fixedNow.mjs) so the
 // result does not depend on the day CI runs. Reads the prerendered page so a

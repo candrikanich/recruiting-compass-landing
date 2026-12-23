@@ -7,8 +7,8 @@ const dir = dirname(fileURLToPath(import.meta.url));
 const read = (p: string) => readFileSync(join(dir, "..", p), "utf8");
 
 const forbidden = [
-  /sibling players?/i,
-  /first player/i,
+  /sibling (players?|athletes?)/i,
+  /first (player|athlete)/i,
   /additional sibling/i,
   /every member/i,
   /billed per family/i,
@@ -16,7 +16,7 @@ const forbidden = [
 
 describe("pricing copy is consistent", () => {
   const faqAnswer =
-    "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per player: $99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
+    "It's free right now. Every family that signs up by January 31, 2027 keeps full access free for life — no card, no catch. Sibling families added to a founding family by January 31, 2027 are free for life too. After the founding window closes, new families get a 30-day free trial, then pricing is per athlete: $99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.";
 
   it("FAQ answer is the shared canonical copy", () => {
     expect(read("data/faqs.ts")).toContain(faqAnswer);
@@ -35,18 +35,18 @@ describe("pricing copy is consistent", () => {
       "components/sections/HeroSection.vue",
     ]) {
       expect(read(file)).not.toContain(stale);
-      expect(read(file)).not.toMatch(/sibling players?/i);
+      expect(read(file)).not.toMatch(/sibling (players?|athletes?)/i);
     }
     expect(read("data/faqs.ts")).toContain(dated);
   });
 
-  it("price copy covers one and two players and is free of forbidden wording in FAQ data and CTA", () => {
+  it("price copy covers one and two athletes and is free of forbidden wording in FAQ data and CTA", () => {
     const price =
-      "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
+      "$99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.";
     expect(read("data/faqs.ts")).toContain(price);
     const cta = read("components/sections/CtaSection.vue").replace(/\s+/g, " ");
     const ctaPrice =
-      "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players.";
+      "$99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes.";
     expect(cta).toContain(ctaPrice);
     expect(cta).not.toMatch(/\$49|sibling's family/);
     // Both the founding-open and founding-closed variants carry the price.
@@ -74,7 +74,7 @@ describe("pricing copy is consistent", () => {
     }
   });
 
-  it("pricing is per player and no copy says one account tracks several athletes", () => {
+  it("pricing is per athlete and no copy says one account tracks several athletes", () => {
     for (const file of ["data/faqs.ts", "components/sections/CtaSection.vue"]) {
       const src = read(file);
       expect(src).not.toContain("for the whole family");
