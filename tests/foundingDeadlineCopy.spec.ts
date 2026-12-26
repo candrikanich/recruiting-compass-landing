@@ -50,19 +50,34 @@ describe("founding window is one rule: through January 31, 2027", () => {
     ],
     [
       "components/sections/CtaSection.vue",
-      "Families who join by January 31, 2027 keep full access free for life.",
+      "Families who join by January 31, 2027 keep full access free for life, for as long as the family account stays active and we offer the service.",
     ],
     [
       "components/sections/CtaSection.vue",
-      "Join by January 31, 2027 and keep full access free for life.",
+      "Join by January 31, 2027. No card required. It stays free for as long as your family account stays active and we offer the service.",
     ],
     [
       "data/faqs.ts",
-      "Every family that signs up by January 31, 2027 keeps full access free for life",
+      "Every family that signs up by January 31, 2027 keeps full access free for life, for as long as the family account stays active and we offer the service.",
     ],
   ])("%s contains: %s", (file, text) => {
     expect(read(file)).toContain(text);
   });
+
+  it.each(FOUNDING_PROMISE_FILES)(
+    "%s never says free for life without the Terms 22(a) condition (web#2465)",
+    (file) => {
+      const text = read(file).replace(/<[^>]+>/g, "");
+      const claims = text.match(/free for life(?!")/g) ?? [];
+      const conditioned =
+        text.match(
+          /free for life, for as long as (the|your) family account stays active and we offer the service/g,
+        ) ?? [];
+      expect(claims.length).toBeGreaterThan(0);
+      expect(conditioned).toHaveLength(claims.length);
+      expect(text).not.toMatch(/no catch/i);
+    },
+  );
 
   it("FAQ no longer promises free-for-life with an open-ended founding period", () => {
     expect(read("data/faqs.ts")).not.toContain("during our founding period");
