@@ -67,11 +67,11 @@ describe("founding window is one rule: through January 31, 2027", () => {
   it.each(FOUNDING_PROMISE_FILES)(
     "%s never says free for life without the Terms 22(a) condition (web#2465)",
     (file) => {
-      const text = read(file).replace(/<[^>]+>/g, "");
+      const text = read(file);
       const claims = text.match(/free for life(?!")/g) ?? [];
       const conditioned =
         text.match(
-          /free for life, for as long as (the|your) family account stays active and we offer the service/g,
+          /free for life(<\/strong>)?, for as long as (the|your) family account stays active and we offer the service/g,
         ) ?? [];
       expect(claims.length).toBeGreaterThan(0);
       expect(conditioned).toHaveLength(claims.length);
