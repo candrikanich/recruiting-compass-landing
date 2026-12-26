@@ -42,7 +42,8 @@
       </div>
       <p v-if="foundingOpen" class="mt-6 text-green-100 fade-in delay-2">
         Join by January 31, 2027 as a Founding Family and get full access
-        <strong class="text-white">free for life</strong>. No card required.
+        <strong class="text-white">free for life</strong>, for as long as your
+        family account stays active and we offer the service. No card required.
       </p>
       <p v-else class="mt-6 text-green-100 fade-in delay-2">
         Start with a
