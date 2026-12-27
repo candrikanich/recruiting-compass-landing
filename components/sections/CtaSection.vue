@@ -52,7 +52,8 @@
         </h2>
         <p v-if="foundingOpen" class="text-xl sm:text-2xl text-green-100 mb-8">
           The Recruiting Compass is live. Families who join by January 31, 2027
-          keep full access free for life.
+          keep full access free for life, for as long as the family account
+          stays active and we offer the service.
         </p>
         <p v-else class="text-xl sm:text-2xl text-green-100 mb-8">
           The Recruiting Compass is live. Start with a 30-day free trial, no
@@ -67,13 +68,14 @@
               {{ foundingOpen ? "Free for life" : "30-day free trial" }}
             </h3>
             <p v-if="foundingOpen" class="text-green-100 text-sm text-left">
-              Join by January 31, 2027 and keep full access free for life. No
-              card required.
+              Join by January 31, 2027. No card required. It stays free for as
+              long as your family account stays active and we offer the service.
             </p>
             <p v-else class="text-green-100 text-sm text-left">
               Try full access free for 30 days, no card required. Founding
               families, who signed up by January 31, 2027, keep it free for
-              life.
+              life, for as long as the family account stays active and we offer
+              the service.
             </p>
           </div>
           <div
