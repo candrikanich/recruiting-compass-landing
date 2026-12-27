@@ -95,6 +95,13 @@
         <div>
           <h3 class="font-semibold text-white mb-4">Get in touch</h3>
           <ul class="space-y-2">
+            <li>
+              <a
+                :href="`${WEB_APP_URL}/about`"
+                class="hover:text-green-400 transition-colors"
+                >About us</a
+              >
+            </li>
             <li class="flex items-center gap-2">
               <MailIcon class="w-4 h-4 shrink-0" />
               <a
