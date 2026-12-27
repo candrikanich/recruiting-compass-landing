@@ -11,7 +11,7 @@
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-        <!-- For Players -->
+        <!-- For Athletes -->
         <div
           class="bg-linear-to-br from-gray-50 to-green-50 p-8 rounded-2xl border border-gray-200"
         >

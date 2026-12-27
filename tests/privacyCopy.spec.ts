@@ -30,7 +30,7 @@ describe("privacy policy copy", () => {
 
   it.each([
     "We do not sell or share your personal information with third parties for their own advertising or marketing purposes.",
-    "Only adult account holders can opt in: parents, and players who are 18 or older.",
+    "Only adult account holders can opt in: parents, and athletes who are 18 or older.",
     "Users under 18 are not offered marketing email and do not receive it.",
     "We do not use open or click tracking in our emails.",
     "If you enter your email address there, we add it to our email list and send you that email until you unsubscribe.",
@@ -43,7 +43,7 @@ describe("privacy policy copy", () => {
     "If you subscribe on our website, Stripe is the merchant of record and processes the payment through Stripe Managed Payments, and checkout runs through Link, Stripe's secure checkout. Stripe and Link receive your payment details and billing email address and handle them under their own privacy policies. We do not store your card number.",
     "Apple handles billing for purchases made in the iOS app. If you subscribe on our website, Stripe and Link handle that payment, and we still never see or store your card number.",
     "For any user we know to be under 18, we do not sell their personal data, share it for cross-context behavioral advertising, use it for targeted advertising, or use it for profiling in furtherance of decisions that produce legal or similarly significant effects.",
-    "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. For players under 18, athletic details and social links on the public profile are hidden by default, and the player or family can turn them on. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
+    "We limit our collection and use of a minor's data to what is reasonably necessary to provide and improve the Service. For athletes under 18, athletic details and social links on the public profile are hidden by default, and the athlete or family can turn them on. We use product analytics to understand how features are used. It is never used for advertising, and you can turn it off in Settings → My Profile → Data & Privacy.",
     "You can turn off product analytics at any time in Settings → My Profile → Data & Privacy. When it is off, we stop PostHog, Vercel Analytics, Speed Insights and session replay for your account. Error monitoring stays on.",
     "We use this information solely to operate and improve the Service (for example, to enforce age eligibility and show academic fit signals)",
   ])("states: %s", (sentence) => {
@@ -81,7 +81,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day Apple, Stripe (with Link) and RevenueCat were named by platform (web#2158)", () => {
-    expect(policyText).toContain("Last Updated: December 20, 2026");
+    expect(policyText).toContain("Last Updated: December 23, 2026");
   });
 
   it.each([
@@ -127,8 +127,8 @@ describe("privacy policy copy: payment parties (landing#138)", () => {
 // Mirrors recruiting-compass-web pages/legal/privacy.vue (public profile).
 describe("privacy policy copy: public profile and visitors", () => {
   it.each([
-    "A player aged 13 to 17 can publish it only after a parent or guardian has confirmed the account.",
-    "It never shows the player's email address or phone number.",
+    "An athlete aged 13 to 17 can publish it only after a parent or guardian has confirmed the account.",
+    "It never shows the athlete's email address or phone number.",
     "along with their IP address and user agent to prevent spam.",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
@@ -140,27 +140,30 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
   it.each([
     "your personal data is deleted within 30 days of your request.",
     "Information you added for a family that still has other members stays with that family.",
-    "A parent or the player can unpublish it.",
+    "A parent or the athlete can unpublish it.",
     "Other Emails We Send",
     "These emails are not marketing. Each non-transactional email has an unsubscribe link.",
-    "Follow-up reminders and event alerts: Sent to players, on by default. Turning off their switch under Settings → Notifications stops both the app notification and the email.",
-    "Deadline alerts: Sent to players, on by default. Turn them off with the switch under Settings → Notifications.",
-    "Weekly digest: Sent to players, on by default. Turn it off with the switch under Settings → Notifications.",
-    "Onboarding reminder: One email, 3 to 7 days after signup, to a player or parent who has finished less than half of the getting-started checklist. It has no switch in Settings.",
+    "Follow-up reminders and event alerts: Sent to athletes, on by default. Turning off their switch under Settings → Notifications stops both the app notification and the email.",
+    "Deadline alerts: Sent to athletes, on by default. Turn them off with the switch under Settings → Notifications.",
+    "Weekly digest: Sent to athletes, on by default. Turn it off with the switch under Settings → Notifications.",
+    "Onboarding reminder: One email, 3 to 7 days after signup, to an athlete or parent who has finished less than half of the getting-started checklist. It has no switch in Settings.",
     "Trial notices: Sent when a family's free trial starts, as it nears its end, and when it ends. They go to one parent in the family, or to the first member added if the family has no parent. They have no switch in Settings.",
-    "Players include those under 18, so these emails can reach minors. Using an unsubscribe link stops the emails that carry one. We still send emails about your account, such as email verification and security notices.",
+    "Athletes include those under 18, so these emails can reach minors. Using an unsubscribe link stops the emails that carry one. We still send emails about your account, such as email verification and security notices.",
   ])("states: %s", (sentence) => {
     expect(policyText).toContain(sentence);
   });
 
   it("no longer says some non-marketing emails lack an unsubscribe link", () => {
     expect(policyText).not.toContain("They have no unsubscribe link.");
-    expect(policyText).not.toContain("Follow-up reminders and event alerts do not.");
+    expect(policyText).not.toContain(
+      "Follow-up reminders and event alerts do not.",
+    );
     expect(policyText).not.toContain("Unsubscribing stops them.");
   });
 
-  it("no longer says only the player can unpublish", () => {
+  it("no longer says only the athlete can unpublish", () => {
     expect(policyText).not.toContain("The player can unpublish it");
+    expect(policyText).not.toContain("The athlete can unpublish it");
   });
 
   it("no longer says the Settings switches leave follow-up and event emails on", () => {

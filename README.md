@@ -93,7 +93,7 @@ This site is deployed to **Vercel** via GitHub Actions. Every merge to `main` de
 - ✅ Mobile responsive design
 - ✅ SEO optimized
 - ✅ Typeform integration
-- ✅ Family-focused messaging (players and parents)
+- ✅ Family-focused messaging (athletes and parents)
 - ✅ Cross-domain CTAs to main app
 - ✅ Static site generation for fast loading
 

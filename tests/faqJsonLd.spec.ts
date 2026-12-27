@@ -8,11 +8,11 @@ import { pathToFileURL } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dated =
-  "Sibling families added to a founding family by January 31, 2027 are free for life too.";
+  "A parent who joined by that date and is still in a founding family can add another athlete's family later, and it's free on the same terms.";
 
 const forbidden = [
-  /sibling players?/i,
-  /first player/i,
+  /sibling (players?|athletes?)/i,
+  /first (player|athlete)/i,
   /additional sibling/i,
   /every member/i,
   /billed per family/i,
@@ -20,9 +20,9 @@ const forbidden = [
 
 const openSentence = dated;
 const closedSentence =
-  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life";
+  "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, for as long as the family account stays active and we offer the service.";
 const price =
-  "$99/year or $12.99/month for one player, and $147.99/year or $19.49/month for two players. These are US prices. For three or more players, email support@therecruitingcompass.com.";
+  "$99/year or $12.99/month for one athlete, and $147.99/year or $19.49/month for two athletes. These are US prices. For three or more athletes, email support@therecruitingcompass.com.";
 
 // Each build runs with Date.now pinned (tests/helpers/fixedNow.mjs) so the
 // result does not depend on the day CI runs. Reads the prerendered page so a
@@ -69,8 +69,6 @@ describe.each([
   });
 
   it("does not contain the undated or 'players' wording", () => {
-    expect(jsonLd).not.toContain(
-      "Sibling families you add to a founding family",
-    );
+    expect(jsonLd).not.toMatch(/sibling families|no catch/i);
   });
 });

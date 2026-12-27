@@ -47,7 +47,7 @@ describe("FAQ cost answer", () => {
   it("after close: past tense, existing founding families stay free for life", () => {
     const answer = cost(false);
     expect(answer).toContain(
-      "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life",
+      "Founding sign-up closed on January 31, 2027. Families who signed up by then keep full access free for life, for as long as the family account stays active and we offer the service.",
     );
     expect(answer).toContain("30-day free trial with no card required");
     expect(answer).toContain("read-only until you subscribe");
