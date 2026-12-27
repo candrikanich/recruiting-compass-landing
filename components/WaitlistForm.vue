@@ -1,17 +1,22 @@
 <template>
   <div class="w-full max-w-md mx-auto mt-6">
-    <div
-      v-if="state === 'success'"
-      class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4 text-center"
-    >
-      <p class="text-white font-medium">
-        ✅ You're in! Watch your inbox for this month's recruiting dates.
-      </p>
+    <!-- Always rendered: screen readers only announce changes to a live region they already know. -->
+    <div role="status">
+      <div
+        v-if="state === 'success'"
+        class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4 text-center"
+      >
+        <p class="text-white font-medium">
+          ✅ You're in! Watch your inbox for this month's recruiting dates.
+        </p>
+      </div>
     </div>
 
-    <div
-      v-else
+    <form
+      v-if="state !== 'success'"
+      novalidate
       class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4"
+      @submit.prevent="submit"
     >
       <p class="text-green-200 text-sm text-center mb-1 font-medium">
         📅 Get the month's key recruiting dates by email — no spam
@@ -39,16 +44,20 @@
           v-model="email"
           id="waitlist-email"
           type="email"
+          name="email"
+          autocomplete="email"
           placeholder="your@email.com"
-          :disabled="state === 'loading'"
-          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-green-200 text-sm focus:outline-hidden focus:border-green-400/70 disabled:opacity-50"
-          @keydown.enter="submit"
+          :readonly="state === 'loading'"
+          :aria-invalid="emailInvalid || undefined"
+          :aria-describedby="
+            state === 'error' ? 'waitlist-email-error' : undefined
+          "
+          class="flex-1 min-w-0 bg-white/15 border border-white/20 rounded-lg px-3 py-2 text-white placeholder-green-200 text-sm focus:outline-hidden focus:border-green-400/70 read-only:opacity-50"
         />
         <button
-          type="button"
+          type="submit"
           :disabled="!canSubmit"
           class="bg-green-700 hover:bg-green-800 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors whitespace-nowrap"
-          @click="submit"
         >
           <span
             v-if="state === 'loading'"
@@ -78,10 +87,15 @@
           <span v-else>Get the dates</span>
         </button>
       </div>
-      <p v-if="state === 'error'" class="text-red-300 text-xs mt-2 text-center">
+      <p
+        v-if="state === 'error'"
+        id="waitlist-email-error"
+        role="alert"
+        class="text-red-300 text-xs mt-2 text-center"
+      >
         {{ errorMessage }}
       </p>
-    </div>
+    </form>
   </div>
 </template>
 
@@ -95,6 +109,7 @@ const email = ref("");
 const fax = ref("");
 const state = ref<State>("idle");
 const errorMessage = ref("");
+const emailInvalid = ref(false);
 // Client-only plugin: absent while prerendering, present by the time a visitor submits.
 const { $analytics } = useNuxtApp();
 
@@ -102,10 +117,20 @@ const canSubmit = computed(
   () => state.value !== "loading" && email.value.trim().length > 0,
 );
 
+// Written here rather than read from the response, so no raw server value can show.
+function messageFor(status: number | undefined): string {
+  if (status === undefined)
+    return "We couldn't connect. Check your internet connection and try again.";
+  if (status === 400)
+    return "Enter a valid email address, like name@example.com.";
+  return "Something went wrong. Please try again.";
+}
+
 async function submit() {
   if (!canSubmit.value) return;
   state.value = "loading";
   errorMessage.value = "";
+  emailInvalid.value = false;
 
   try {
     await $fetch("/api/waitlist", {
@@ -116,9 +141,9 @@ async function submit() {
     $analytics?.capture("waitlist_subscribed");
   } catch (err) {
     state.value = "error";
-    const fetchErr = err as FetchError;
-    errorMessage.value =
-      fetchErr?.data?.error ?? "Something went wrong. Please try again.";
+    const status = (err as FetchError).statusCode;
+    emailInvalid.value = status === 400;
+    errorMessage.value = messageFor(status);
   }
 }
 </script>
