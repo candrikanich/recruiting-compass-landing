@@ -118,6 +118,10 @@ describe("recruiting dates form", () => {
     const wrapper = await submit("parent@example.com");
 
     expect(wrapper.get('[role="status"]').text()).toContain("You're in!");
+    // The email goes out on the 1st, not on signup.
+    expect(wrapper.get('[role="status"]').text()).toContain(
+      "Your next recruiting dates email arrives on the 1st.",
+    );
     expect(wrapper.find("form").exists()).toBe(false);
   });
 
