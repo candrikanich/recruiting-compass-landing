@@ -7,7 +7,7 @@
         class="bg-white/10 backdrop-blur-xs border border-green-400/50 rounded-2xl px-6 py-4 text-center"
       >
         <p class="text-white font-medium">
-          ✅ You're in! Watch your inbox for this month's recruiting dates.
+          ✅ You're in! Your next recruiting dates email arrives on the 1st.
         </p>
       </div>
     </div>
