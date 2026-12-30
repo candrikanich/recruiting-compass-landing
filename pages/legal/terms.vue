@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 23, 2026
+          <strong>Last Updated:</strong> December 29, 2026
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -236,13 +236,13 @@
           <p>
             <strong>Athletes aged 13 to 17</strong> may use the Service only
             with the consent and supervision of a parent or legal guardian. A
-            parent or guardian must agree to these Terms on the minor's behalf —
-            either by creating the family unit and inviting the minor, or by
-            consenting to the minor's account at registration. The parent or
-            guardian is the responsible party for the minor's account and use of
-            the Service, and any agreement to arbitration or other provisions in
-            these Terms is entered into by that parent or guardian on the
-            minor's behalf.
+            parent or guardian must agree to these Terms on the minor's behalf
+            by confirming the minor's account, either through the link we email
+            them or in the app, or by inviting the minor to their family from an
+            account with a verified email address. The parent or guardian is the
+            responsible party for the minor's account and use of the Service,
+            and any agreement to arbitration or other provisions in these Terms
+            is entered into by that parent or guardian on the minor's behalf.
           </p>
           <p>
             If you are a parent or guardian and believe your child under 13 has
