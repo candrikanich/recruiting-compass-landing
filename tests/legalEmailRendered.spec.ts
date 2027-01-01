@@ -14,7 +14,7 @@ const readerText = (page: object): string =>
 
 describe.each([
   ["terms", TermsPage, "December 29, 2026"],
-  ["privacy", PrivacyPage, "December 23, 2026"],
+  ["privacy", PrivacyPage, "January 1, 2027"],
 ])("rendered %s page: unsubscribe wording (#2268)", (_name, page, updated) => {
   let text = "";
   beforeAll(() => {
