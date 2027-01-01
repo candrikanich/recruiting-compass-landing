@@ -13,7 +13,7 @@
         <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <!-- UPDATE THIS DATE WHENEVER THE PRIVACY POLICY IS MODIFIED -->
         <p class="text-slate-600 mb-8">
-          <strong>Last Updated:</strong> December 23, 2026
+          <strong>Last Updated:</strong> January 1, 2027
         </p>
 
         <section class="mb-8">
@@ -402,9 +402,9 @@
             </li>
             <li>
               <strong>Deleted accounts:</strong> Following an account deletion
-              request, your personal data is deleted within 30 days of your
-              request. You may cancel a deletion request within that 30-day
-              window. Information you added for a family that still has other
+              request, your personal data is deleted within 31 days of your
+              request. You may cancel a deletion request during the first 30
+              days. Information you added for a family that still has other
               members stays with that family. When the account is deleted, we
               also have PostHog delete your analytics profile, Resend remove you
               from our email list, and RevenueCat delete your customer record,
@@ -435,9 +435,23 @@
               >) or, for a website subscription, through Link.
             </li>
             <li>
-              <strong>Audit logs:</strong> Security- and account-related audit
-              logs are retained for up to one year for fraud prevention and
-              legal compliance purposes
+              <strong>Public profile visits:</strong> We delete the record of
+              each visit after 12 months. The number of times a personal link
+              was opened stays with the profile.
+            </li>
+            <li>
+              <strong>Contact form:</strong> We erase the visitor's IP address
+              and user agent after 30 days. The message stays while the
+              athlete's account exists.
+            </li>
+            <li>
+              <strong>Help page feedback:</strong> We delete it after 24 months.
+            </li>
+            <li>
+              <strong>Audit logs:</strong> We keep security- and account-related
+              audit logs for up to one year, and records of actions our
+              administrators take for up to two years, for fraud prevention and
+              legal compliance purposes.
             </li>
           </ul>
         </section>

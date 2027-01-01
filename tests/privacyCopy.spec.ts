@@ -81,7 +81,7 @@ describe("privacy policy fit wording", () => {
 // Mirrors web#1911 (recruiting-compass-web tests/unit/pages/legal/privacyCopy.spec.ts).
 describe("privacy policy copy: payment parties (landing#138)", () => {
   it("is dated the day Apple, Stripe (with Link) and RevenueCat were named by platform (web#2158)", () => {
-    expect(policyText).toContain("Last Updated: December 23, 2026");
+    expect(policyText).toContain("Last Updated: January 1, 2027");
   });
 
   it.each([
@@ -138,7 +138,8 @@ describe("privacy policy copy: public profile and visitors", () => {
 // Same sentences as the web app's privacyCopy.spec.ts (web#2212); keep identical.
 describe("privacy policy deletion and non-marketing emails match the web app's (web#2212)", () => {
   it.each([
-    "your personal data is deleted within 30 days of your request.",
+    "your personal data is deleted within 31 days of your request.",
+    "You may cancel a deletion request during the first 30 days.",
     "Information you added for a family that still has other members stays with that family.",
     "A parent or the athlete can unpublish it.",
     "Other Emails We Send",
@@ -178,5 +179,18 @@ describe("privacy policy deletion and non-marketing emails match the web app's (
     expect(policyText).not.toContain(
       "your personal data is purged within 30 days",
     );
+  });
+});
+
+// The scheduled job that keeps these promises is web's
+// server/api/cron/data-retention.get.ts. Change both together.
+describe("privacy policy copy: retention limits (web#2484)", () => {
+  it.each([
+    "Public profile visits: We delete the record of each visit after 12 months. The number of times a personal link was opened stays with the profile.",
+    "Contact form: We erase the visitor's IP address and user agent after 30 days. The message stays while the athlete's account exists.",
+    "Help page feedback: We delete it after 24 months.",
+    "Audit logs: We keep security- and account-related audit logs for up to one year, and records of actions our administrators take for up to two years, for fraud prevention and legal compliance purposes.",
+  ])("states: %s", (sentence) => {
+    expect(policyText).toContain(sentence);
   });
 });
