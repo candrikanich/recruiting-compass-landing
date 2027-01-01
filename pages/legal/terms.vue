@@ -15,7 +15,7 @@
         </h1>
         <!-- UPDATE THIS DATE WHENEVER TERMS ARE MODIFIED -->
         <p class="text-slate-600 mb-4">
-          <strong>Last Updated:</strong> December 29, 2026
+          <strong>Last Updated:</strong> January 1, 2027
         </p>
         <p class="text-slate-600 mb-8">
           Please also review our
@@ -374,9 +374,9 @@
             through your account settings.
           </p>
           <p>
-            If you delete your account, we delete your personal data within 30
-            days of your request. You can cancel the deletion during those 30
-            days. Information you added for a family that still has other
+            If you delete your account, we delete your personal data within 31
+            days of your request. You can cancel the deletion during the first
+            30 days. Information you added for a family that still has other
             members stays with that family. Deleting your account does not
             cancel an App Store subscription. Cancel it in your Apple ID
             settings first.

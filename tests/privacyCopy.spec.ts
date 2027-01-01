@@ -138,7 +138,8 @@ describe("privacy policy copy: public profile and visitors", () => {
 // Same sentences as the web app's privacyCopy.spec.ts (web#2212); keep identical.
 describe("privacy policy deletion and non-marketing emails match the web app's (web#2212)", () => {
   it.each([
-    "your personal data is deleted within 30 days of your request.",
+    "your personal data is deleted within 31 days of your request.",
+    "You may cancel a deletion request during the first 30 days.",
     "Information you added for a family that still has other members stays with that family.",
     "A parent or the athlete can unpublish it.",
     "Other Emails We Send",

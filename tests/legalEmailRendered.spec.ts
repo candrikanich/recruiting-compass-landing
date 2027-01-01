@@ -13,7 +13,7 @@ const readerText = (page: object): string =>
     .replace(/\s+/g, " ");
 
 describe.each([
-  ["terms", TermsPage, "December 29, 2026"],
+  ["terms", TermsPage, "January 1, 2027"],
   ["privacy", PrivacyPage, "January 1, 2027"],
 ])("rendered %s page: unsubscribe wording (#2268)", (_name, page, updated) => {
   let text = "";
